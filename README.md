@@ -1,4 +1,4 @@
-# UNSW-NB15: Member B CTGAN control experiment
+# UNSW-NB15-CTGAN
 
 This directory contains the fixed-config CTGAN control for Member A's grouped training/validation split. The formal configuration is seed 42, 50 epochs, batch size 500, pac 10; one joint model uses all 140,174 training rows. The official test set is excluded. A separate two-epoch smoke run precedes formal training.
 
