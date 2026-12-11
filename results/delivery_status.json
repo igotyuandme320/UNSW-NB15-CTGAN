@@ -1,0 +1,11 @@
+{
+  "formal_epochs_completed": 50,
+  "quota_complete": false,
+  "actual_synthetic_rows": 3344,
+  "actual_augmented_rows": 143518,
+  "shortfall": 648,
+  "input_integrity_checked": true,
+  "baseline_predictions_verified": true,
+  "official_test_used": false,
+  "local_manifest_entries": 82
+}

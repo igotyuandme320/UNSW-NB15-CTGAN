@@ -1,0 +1,8 @@
+{
+  "gan_training_seconds": 1009.681863249978,
+  "sampling_seconds": 27.776048625004478,
+  "quality_seconds": 2.1633144579827785,
+  "transform_seconds": 0.16245374991558492,
+  "rf_training_seconds": 18.834289000020362,
+  "prediction_seconds": 0.046676083002239466
+}

@@ -1,0 +1,11 @@
+attack_cat,Original,Synthetic,Augmented
+Analysis,1577,1577,3154
+Backdoor,1403,1403,2806
+DoS,9712,0,9712
+Exploits,26693,0,26693
+Fuzzers,14437,0,14437
+Generic,31960,0,31960
+Normal,44809,0,44809
+Reconnaissance,8571,0,8571
+Shellcode,904,346,1250
+Worms,108,18,126

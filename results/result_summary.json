@@ -1,0 +1,28 @@
+{
+  "ctgan_macro_f1": 0.5592937817933621,
+  "ctgan_accuracy": 0.8246936047999545,
+  "target_four_mean_f1": 0.2934726667020808,
+  "comparisons": [
+    {
+      "baseline": "Original",
+      "ctgan_macro_f1": 0.5592937817933621,
+      "baseline_macro_f1": 0.5564581236279499,
+      "macro_f1_delta_percentage_points": 0.2835658165412202,
+      "target_four_f1_delta_percentage_points": 0.1673312304814711
+    },
+    {
+      "baseline": "Class Weight",
+      "ctgan_macro_f1": 0.5592937817933621,
+      "baseline_macro_f1": 0.5730256958418879,
+      "macro_f1_delta_percentage_points": -1.3731914048525806,
+      "target_four_f1_delta_percentage_points": -0.3941246711595736
+    },
+    {
+      "baseline": "SMOTENC",
+      "ctgan_macro_f1": 0.5592937817933621,
+      "baseline_macro_f1": 0.5502030442027995,
+      "macro_f1_delta_percentage_points": 0.909073759056256,
+      "target_four_f1_delta_percentage_points": 0.9311630660216896
+    }
+  ]
+}
