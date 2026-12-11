@@ -1,0 +1,10 @@
+local/
+.venv*/
+__pycache__/
+*.pyc
+*.joblib
+*.pkl
+*.pt
+*.zip
+.DS_Store
+
