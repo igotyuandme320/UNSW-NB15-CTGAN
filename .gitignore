@@ -7,4 +7,13 @@ __pycache__/
 *.pt
 *.zip
 .DS_Store
+data/
+models/
+*synthetic*.csv
+train_*.csv
+predictions.csv
+candidates_*.csv
+*.log
+.env
+.env.*
 
