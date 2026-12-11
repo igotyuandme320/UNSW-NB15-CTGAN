@@ -6,6 +6,10 @@ This directory contains the fixed-config CTGAN control for Member A's grouped tr
 
 Actual scores and limitations are in [docs/RESULTS.md](docs/RESULTS.md) and the [Chinese summary](docs/RESULTS_CN.md). Machine-readable comparison, per-class results, confusion matrices, quality audits, training losses, versions and timings are in [results/](results/).
 
+## Member C handoff
+
+The [Member C handoff guide](handoff/member_c/README.md) links the [downloadable results Release](https://github.com/igotyuandme320/UNSW-NB15-CTGAN/releases/tag/member-c-handoff-v1). The bundle contains accepted synthetic rows, paired pre-repair rows, validation label predictions, aggregate results and runnable code. Use the separate evaluation dependency lock to rebuild the augmented training set from A's supplied inputs and verify all predictions without training CTGAN again. Actual quota shortfalls remain explicit. Real traffic rows, full augmented training tables and models stay outside Git and the Release.
+
 ## Reproduce from Member A's ZIP
 
 Requirements: Python 3.12, [uv](https://docs.astral.sh/uv/), adequate disk/memory, and the original `GAN_NIDS_Member_A.zip` obtained separately. The original ZIP is never edited. From this directory, run:

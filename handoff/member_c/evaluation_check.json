@@ -1,0 +1,16 @@
+{
+  "bundle_entries_verified": 69,
+  "bundle_sha256": "69928a78fbefdaffebc73d1ed2c8b6fea1943dcaf326f612cca90da7d62386ee",
+  "a_input_hashes_verified": true,
+  "rebuilt_augmented_sha256": "037f14f1cdf1f280b859c05c4cad4943235355bbce861ab7553146b974a07c86",
+  "synthetic_rows": 3344,
+  "augmented_rows": 143518,
+  "predictions_equal_all_rows": true,
+  "validation_rows": 35167,
+  "metrics_equal_within_1e_12": true,
+  "quota_complete": false,
+  "gan_retrained": false,
+  "rf_training_seconds": 19.00485991605092,
+  "prediction_seconds": 0.03828583308495581,
+  "note": "Independent handoff acceptance check; original benchmark outputs and timings were not overwritten."
+}
