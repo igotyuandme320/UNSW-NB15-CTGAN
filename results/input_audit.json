@@ -1,0 +1,52 @@
+{
+  "official_test_extracted_or_used": false,
+  "hashes": {
+    "train": "3f87998c35ffdac7b2e525cb0db1517d1052f018544b2637fbcb7cc8b6892265",
+    "validation": "0fa6ca2cbc333b2c1bdb2d684d64801c82c05a9513f978b418469d06230ce7d1"
+  },
+  "exact_feature_overlap_rows": 0,
+  "train": {
+    "shape": [
+      140174,
+      44
+    ],
+    "class_counts": {
+      "Normal": 44809,
+      "Generic": 31960,
+      "Exploits": 26693,
+      "Fuzzers": 14437,
+      "DoS": 9712,
+      "Reconnaissance": 8571,
+      "Analysis": 1577,
+      "Backdoor": 1403,
+      "Shellcode": 904,
+      "Worms": 108
+    },
+    "unique_feature_groups": 80829,
+    "duplicate_feature_excess": 59345,
+    "conflicting_label_groups": 1400,
+    "rows_in_conflicting_label_groups": 24141
+  },
+  "validation": {
+    "shape": [
+      35167,
+      44
+    ],
+    "class_counts": {
+      "Normal": 11191,
+      "Generic": 8040,
+      "Exploits": 6700,
+      "Fuzzers": 3747,
+      "DoS": 2552,
+      "Reconnaissance": 1920,
+      "Analysis": 423,
+      "Backdoor": 343,
+      "Shellcode": 229,
+      "Worms": 22
+    },
+    "unique_feature_groups": 20211,
+    "duplicate_feature_excess": 14956,
+    "conflicting_label_groups": 372,
+    "rows_in_conflicting_label_groups": 6387
+  }
+}

@@ -1,0 +1,1235 @@
+method,attack_cat,feature,value,count,fraction
+Real training,Analysis,proto,unas,564,0.35764109067850347
+Real training,Analysis,proto,tcp,428,0.2714013950538998
+Real training,Analysis,proto,ospf,55,0.03487634749524413
+Real training,Analysis,proto,sctp,15,0.009511731135066582
+Real training,Analysis,proto,any,13,0.008243500317057704
+Real training,Analysis,proto,rsvp,9,0.0057070386810399495
+Real training,Analysis,proto,gre,8,0.0050729232720355105
+Real training,Analysis,proto,ipv6,6,0.003804692454026633
+Real training,Analysis,proto,pim,6,0.003804692454026633
+Real training,Analysis,proto,ib,6,0.003804692454026633
+Real training,Analysis,proto,br-sat-mon,5,0.0031705770450221942
+Real training,Analysis,proto,etherip,5,0.0031705770450221942
+Real training,Analysis,proto,ippc,5,0.0031705770450221942
+Real training,Analysis,proto,stp,5,0.0031705770450221942
+Real training,Analysis,proto,iso-ip,5,0.0031705770450221942
+Real training,Analysis,proto,idpr,5,0.0031705770450221942
+Real training,Analysis,proto,leaf-2,5,0.0031705770450221942
+Real training,Analysis,proto,ip,5,0.0031705770450221942
+Real training,Analysis,proto,sprite-rpc,5,0.0031705770450221942
+Real training,Analysis,proto,crtp,5,0.0031705770450221942
+Real training,Analysis,proto,ipx-n-ip,5,0.0031705770450221942
+Real training,Analysis,proto,ipv6-route,5,0.0031705770450221942
+Real training,Analysis,proto,kryptolan,5,0.0031705770450221942
+Real training,Analysis,proto,ddx,5,0.0031705770450221942
+Real training,Analysis,proto,sccopmce,5,0.0031705770450221942
+Real training,Analysis,proto,cphb,5,0.0031705770450221942
+Real training,Analysis,proto,l2tp,5,0.0031705770450221942
+Real training,Analysis,proto,tlsp,5,0.0031705770450221942
+Real training,Analysis,proto,wb-mon,5,0.0031705770450221942
+Real training,Analysis,proto,wb-expak,5,0.0031705770450221942
+Real training,Analysis,proto,vines,5,0.0031705770450221942
+Real training,Analysis,proto,fc,5,0.0031705770450221942
+Real training,Analysis,proto,dcn,5,0.0031705770450221942
+Real training,Analysis,proto,pipe,5,0.0031705770450221942
+Real training,Analysis,proto,sep,5,0.0031705770450221942
+Real training,Analysis,proto,sat-mon,5,0.0031705770450221942
+Real training,Analysis,proto,wsn,5,0.0031705770450221942
+Real training,Analysis,proto,smp,5,0.0031705770450221942
+Real training,Analysis,proto,sdrp,5,0.0031705770450221942
+Real training,Analysis,proto,narp,5,0.0031705770450221942
+Real training,Analysis,proto,argus,5,0.0031705770450221942
+Real training,Analysis,proto,leaf-1,5,0.0031705770450221942
+Real training,Analysis,proto,cpnx,5,0.0031705770450221942
+Real training,Analysis,proto,bbn-rcc,5,0.0031705770450221942
+Real training,Analysis,proto,irtp,5,0.0031705770450221942
+Real training,Analysis,proto,snp,4,0.0025364616360177552
+Real training,Analysis,proto,qnx,4,0.0025364616360177552
+Real training,Analysis,proto,ptp,4,0.0025364616360177552
+Real training,Analysis,proto,sm,4,0.0025364616360177552
+Real training,Analysis,proto,compaq-peer,4,0.0025364616360177552
+Real training,Analysis,proto,bna,4,0.0025364616360177552
+Real training,Analysis,proto,iatp,4,0.0025364616360177552
+Real training,Analysis,proto,ipcomp,4,0.0025364616360177552
+Real training,Analysis,proto,rvd,4,0.0025364616360177552
+Real training,Analysis,proto,ipip,4,0.0025364616360177552
+Real training,Analysis,proto,tcf,4,0.0025364616360177552
+Real training,Analysis,proto,gmtp,4,0.0025364616360177552
+Real training,Analysis,proto,aris,4,0.0025364616360177552
+Real training,Analysis,proto,idpr-cmtp,4,0.0025364616360177552
+Real training,Analysis,proto,sps,4,0.0025364616360177552
+Real training,Analysis,proto,iplt,4,0.0025364616360177552
+Real training,Analysis,proto,xtp,4,0.0025364616360177552
+Real training,Analysis,proto,netblt,4,0.0025364616360177552
+Real training,Analysis,proto,pup,4,0.0025364616360177552
+Real training,Analysis,proto,il,4,0.0025364616360177552
+Real training,Analysis,proto,aes-sp3-d,4,0.0025364616360177552
+Real training,Analysis,proto,trunk-1,4,0.0025364616360177552
+Real training,Analysis,proto,fire,4,0.0025364616360177552
+Real training,Analysis,proto,srp,4,0.0025364616360177552
+Real training,Analysis,proto,encap,4,0.0025364616360177552
+Real training,Analysis,proto,ax.25,4,0.0025364616360177552
+Real training,Analysis,proto,mobile,4,0.0025364616360177552
+Real training,Analysis,proto,idrp,4,0.0025364616360177552
+Real training,Analysis,proto,ipcv,4,0.0025364616360177552
+Real training,Analysis,proto,rdp,4,0.0025364616360177552
+Real training,Analysis,proto,nvp,4,0.0025364616360177552
+Real training,Analysis,proto,xns-idp,4,0.0025364616360177552
+Real training,Analysis,proto,mtp,4,0.0025364616360177552
+Real training,Analysis,proto,ipv6-no,4,0.0025364616360177552
+Real training,Analysis,proto,ggp,4,0.0025364616360177552
+Real training,Analysis,proto,pvp,4,0.0025364616360177552
+Real training,Analysis,proto,chaos,4,0.0025364616360177552
+Real training,Analysis,proto,egp,4,0.0025364616360177552
+Real training,Analysis,proto,swipe,4,0.0025364616360177552
+Real training,Analysis,proto,pri-enc,4,0.0025364616360177552
+Real training,Analysis,proto,dgp,4,0.0025364616360177552
+Real training,Analysis,proto,nsfnet-igp,4,0.0025364616360177552
+Real training,Analysis,proto,iso-tp4,4,0.0025364616360177552
+Real training,Analysis,proto,xnet,4,0.0025364616360177552
+Real training,Analysis,proto,eigrp,4,0.0025364616360177552
+Real training,Analysis,proto,st2,4,0.0025364616360177552
+Real training,Analysis,proto,3pc,4,0.0025364616360177552
+Real training,Analysis,proto,uti,4,0.0025364616360177552
+Real training,Analysis,proto,prm,4,0.0025364616360177552
+Real training,Analysis,proto,emcon,4,0.0025364616360177552
+Real training,Analysis,proto,tp++,4,0.0025364616360177552
+Real training,Analysis,proto,crudp,4,0.0025364616360177552
+Real training,Analysis,proto,secure-vmtp,3,0.0019023462270133164
+Real training,Analysis,proto,trunk-2,3,0.0019023462270133164
+Real training,Analysis,proto,skip,3,0.0019023462270133164
+Real training,Analysis,proto,ipv6-opts,3,0.0019023462270133164
+Real training,Analysis,proto,mhrp,3,0.0019023462270133164
+Real training,Analysis,proto,hmp,3,0.0019023462270133164
+Real training,Analysis,proto,ifmp,3,0.0019023462270133164
+Real training,Analysis,proto,ipv6-frag,3,0.0019023462270133164
+Real training,Analysis,proto,cbt,3,0.0019023462270133164
+Real training,Analysis,proto,sun-nd,3,0.0019023462270133164
+Real training,Analysis,proto,a/n,3,0.0019023462270133164
+Real training,Analysis,proto,mfe-nsp,3,0.0019023462270133164
+Real training,Analysis,proto,sat-expak,3,0.0019023462270133164
+Real training,Analysis,proto,isis,3,0.0019023462270133164
+Real training,Analysis,proto,ddp,3,0.0019023462270133164
+Real training,Analysis,proto,i-nlsp,3,0.0019023462270133164
+Real training,Analysis,proto,pgm,3,0.0019023462270133164
+Real training,Analysis,proto,ttp,3,0.0019023462270133164
+Real training,Analysis,proto,micp,3,0.0019023462270133164
+Real training,Analysis,proto,visa,3,0.0019023462270133164
+Real training,Analysis,proto,mux,3,0.0019023462270133164
+Real training,Analysis,proto,merit-inp,3,0.0019023462270133164
+Real training,Analysis,proto,ipnip,3,0.0019023462270133164
+Real training,Analysis,proto,cftp,2,0.0012682308180088776
+Real training,Analysis,proto,vmtp,2,0.0012682308180088776
+Real training,Analysis,proto,pnni,2,0.0012682308180088776
+Real training,Analysis,proto,larp,2,0.0012682308180088776
+Real training,Analysis,proto,igp,2,0.0012682308180088776
+Real training,Analysis,proto,zero,2,0.0012682308180088776
+Real training,Analysis,proto,vrrp,2,0.0012682308180088776
+Real training,Analysis,proto,scps,1,0.0006341154090044388
+Real training,Analysis,service,-,1149,0.7285986049461002
+Real training,Analysis,service,http,422,0.26759670259987317
+Real training,Analysis,service,smtp,6,0.003804692454026633
+Real training,Analysis,state,INT,1126,0.7140139505389981
+Real training,Analysis,state,FIN,428,0.2714013950538998
+Real training,Analysis,state,REQ,18,0.011414077362079899
+Real training,Analysis,state,CON,5,0.0031705770450221942
+Real training,Backdoor,proto,unas,490,0.34925160370634356
+Real training,Backdoor,proto,tcp,225,0.16037063435495366
+Real training,Backdoor,proto,ospf,109,0.07769066286528867
+Real training,Backdoor,proto,sctp,49,0.03492516037063435
+Real training,Backdoor,proto,udp,24,0.017106200997861726
+Real training,Backdoor,proto,any,12,0.008553100498930863
+Real training,Backdoor,proto,ipv6,10,0.007127583749109052
+Real training,Backdoor,proto,pim,9,0.006414825374198147
+Real training,Backdoor,proto,gre,9,0.006414825374198147
+Real training,Backdoor,proto,rsvp,8,0.005702066999287242
+Real training,Backdoor,proto,sep,7,0.004989308624376337
+Real training,Backdoor,proto,sun-nd,6,0.0042765502494654314
+Real training,Backdoor,proto,mobile,6,0.0042765502494654314
+Real training,Backdoor,proto,swipe,6,0.0042765502494654314
+Real training,Backdoor,proto,br-sat-mon,5,0.003563791874554526
+Real training,Backdoor,proto,tcf,5,0.003563791874554526
+Real training,Backdoor,proto,wb-expak,5,0.003563791874554526
+Real training,Backdoor,proto,ddx,5,0.003563791874554526
+Real training,Backdoor,proto,sprite-rpc,5,0.003563791874554526
+Real training,Backdoor,proto,sccopmce,5,0.003563791874554526
+Real training,Backdoor,proto,qnx,5,0.003563791874554526
+Real training,Backdoor,proto,sat-mon,5,0.003563791874554526
+Real training,Backdoor,proto,compaq-peer,5,0.003563791874554526
+Real training,Backdoor,proto,vines,5,0.003563791874554526
+Real training,Backdoor,proto,sdrp,5,0.003563791874554526
+Real training,Backdoor,proto,ipx-n-ip,5,0.003563791874554526
+Real training,Backdoor,proto,l2tp,5,0.003563791874554526
+Real training,Backdoor,proto,sm,5,0.003563791874554526
+Real training,Backdoor,proto,smp,5,0.003563791874554526
+Real training,Backdoor,proto,crtp,5,0.003563791874554526
+Real training,Backdoor,proto,idpr,5,0.003563791874554526
+Real training,Backdoor,proto,cphb,5,0.003563791874554526
+Real training,Backdoor,proto,stp,5,0.003563791874554526
+Real training,Backdoor,proto,ipcomp,5,0.003563791874554526
+Real training,Backdoor,proto,gmtp,5,0.003563791874554526
+Real training,Backdoor,proto,il,5,0.003563791874554526
+Real training,Backdoor,proto,ipv6-route,5,0.003563791874554526
+Real training,Backdoor,proto,kryptolan,5,0.003563791874554526
+Real training,Backdoor,proto,cpnx,5,0.003563791874554526
+Real training,Backdoor,proto,ib,5,0.003563791874554526
+Real training,Backdoor,proto,pipe,5,0.003563791874554526
+Real training,Backdoor,proto,fc,5,0.003563791874554526
+Real training,Backdoor,proto,mhrp,4,0.002851033499643621
+Real training,Backdoor,proto,pup,4,0.002851033499643621
+Real training,Backdoor,proto,ippc,4,0.002851033499643621
+Real training,Backdoor,proto,ax.25,4,0.002851033499643621
+Real training,Backdoor,proto,leaf-2,4,0.002851033499643621
+Real training,Backdoor,proto,ifmp,4,0.002851033499643621
+Real training,Backdoor,proto,tp++,4,0.002851033499643621
+Real training,Backdoor,proto,bbn-rcc,4,0.002851033499643621
+Real training,Backdoor,proto,etherip,4,0.002851033499643621
+Real training,Backdoor,proto,trunk-1,4,0.002851033499643621
+Real training,Backdoor,proto,crudp,4,0.002851033499643621
+Real training,Backdoor,proto,iplt,4,0.002851033499643621
+Real training,Backdoor,proto,narp,4,0.002851033499643621
+Real training,Backdoor,proto,ipip,4,0.002851033499643621
+Real training,Backdoor,proto,bna,4,0.002851033499643621
+Real training,Backdoor,proto,iso-ip,4,0.002851033499643621
+Real training,Backdoor,proto,tlsp,4,0.002851033499643621
+Real training,Backdoor,proto,argus,4,0.002851033499643621
+Real training,Backdoor,proto,dcn,4,0.002851033499643621
+Real training,Backdoor,proto,uti,4,0.002851033499643621
+Real training,Backdoor,proto,encap,4,0.002851033499643621
+Real training,Backdoor,proto,ip,4,0.002851033499643621
+Real training,Backdoor,proto,ipcv,4,0.002851033499643621
+Real training,Backdoor,proto,pvp,4,0.002851033499643621
+Real training,Backdoor,proto,mtp,4,0.002851033499643621
+Real training,Backdoor,proto,pri-enc,4,0.002851033499643621
+Real training,Backdoor,proto,xtp,4,0.002851033499643621
+Real training,Backdoor,proto,idrp,4,0.002851033499643621
+Real training,Backdoor,proto,dgp,4,0.002851033499643621
+Real training,Backdoor,proto,eigrp,4,0.002851033499643621
+Real training,Backdoor,proto,snp,4,0.002851033499643621
+Real training,Backdoor,proto,idpr-cmtp,4,0.002851033499643621
+Real training,Backdoor,proto,sps,4,0.002851033499643621
+Real training,Backdoor,proto,rvd,4,0.002851033499643621
+Real training,Backdoor,proto,ipv6-no,4,0.002851033499643621
+Real training,Backdoor,proto,wb-mon,4,0.002851033499643621
+Real training,Backdoor,proto,irtp,4,0.002851033499643621
+Real training,Backdoor,proto,aes-sp3-d,4,0.002851033499643621
+Real training,Backdoor,proto,wsn,4,0.002851033499643621
+Real training,Backdoor,proto,leaf-1,4,0.002851033499643621
+Real training,Backdoor,proto,ptp,4,0.002851033499643621
+Real training,Backdoor,proto,iatp,4,0.002851033499643621
+Real training,Backdoor,proto,fire,4,0.002851033499643621
+Real training,Backdoor,proto,netblt,4,0.002851033499643621
+Real training,Backdoor,proto,nsfnet-igp,4,0.002851033499643621
+Real training,Backdoor,proto,srp,4,0.002851033499643621
+Real training,Backdoor,proto,prm,3,0.0021382751247327157
+Real training,Backdoor,proto,xns-idp,3,0.0021382751247327157
+Real training,Backdoor,proto,hmp,3,0.0021382751247327157
+Real training,Backdoor,proto,chaos,3,0.0021382751247327157
+Real training,Backdoor,proto,xnet,3,0.0021382751247327157
+Real training,Backdoor,proto,trunk-2,3,0.0021382751247327157
+Real training,Backdoor,proto,emcon,3,0.0021382751247327157
+Real training,Backdoor,proto,egp,3,0.0021382751247327157
+Real training,Backdoor,proto,rdp,3,0.0021382751247327157
+Real training,Backdoor,proto,aris,3,0.0021382751247327157
+Real training,Backdoor,proto,ddp,3,0.0021382751247327157
+Real training,Backdoor,proto,iso-tp4,3,0.0021382751247327157
+Real training,Backdoor,proto,visa,3,0.0021382751247327157
+Real training,Backdoor,proto,vrrp,3,0.0021382751247327157
+Real training,Backdoor,proto,isis,3,0.0021382751247327157
+Real training,Backdoor,proto,merit-inp,3,0.0021382751247327157
+Real training,Backdoor,proto,micp,3,0.0021382751247327157
+Real training,Backdoor,proto,vmtp,3,0.0021382751247327157
+Real training,Backdoor,proto,cftp,3,0.0021382751247327157
+Real training,Backdoor,proto,a/n,3,0.0021382751247327157
+Real training,Backdoor,proto,i-nlsp,3,0.0021382751247327157
+Real training,Backdoor,proto,st2,3,0.0021382751247327157
+Real training,Backdoor,proto,pgm,3,0.0021382751247327157
+Real training,Backdoor,proto,skip,3,0.0021382751247327157
+Real training,Backdoor,proto,mfe-nsp,3,0.0021382751247327157
+Real training,Backdoor,proto,nvp,3,0.0021382751247327157
+Real training,Backdoor,proto,3pc,3,0.0021382751247327157
+Real training,Backdoor,proto,ggp,3,0.0021382751247327157
+Real training,Backdoor,proto,ipnip,2,0.0014255167498218105
+Real training,Backdoor,proto,ttp,2,0.0014255167498218105
+Real training,Backdoor,proto,secure-vmtp,2,0.0014255167498218105
+Real training,Backdoor,proto,pnni,2,0.0014255167498218105
+Real training,Backdoor,proto,larp,2,0.0014255167498218105
+Real training,Backdoor,proto,zero,2,0.0014255167498218105
+Real training,Backdoor,proto,scps,2,0.0014255167498218105
+Real training,Backdoor,proto,mux,2,0.0014255167498218105
+Real training,Backdoor,proto,ipv6-frag,2,0.0014255167498218105
+Real training,Backdoor,proto,ipv6-opts,2,0.0014255167498218105
+Real training,Backdoor,proto,sat-expak,2,0.0014255167498218105
+Real training,Backdoor,proto,cbt,2,0.0014255167498218105
+Real training,Backdoor,proto,igp,1,0.0007127583749109052
+Real training,Backdoor,service,-,1321,0.9415538132573058
+Real training,Backdoor,service,http,71,0.05060584461867427
+Real training,Backdoor,service,irc,8,0.005702066999287242
+Real training,Backdoor,service,ftp,3,0.0021382751247327157
+Real training,Backdoor,state,INT,1097,0.781895937277263
+Real training,Backdoor,state,FIN,225,0.16037063435495366
+Real training,Backdoor,state,CON,44,0.03136136849607983
+Real training,Backdoor,state,REQ,37,0.026372059871703494
+Real training,Shellcode,proto,udp,462,0.5110619469026548
+Real training,Shellcode,proto,tcp,442,0.4889380530973451
+Real training,Shellcode,service,-,904,1.0
+Real training,Shellcode,state,INT,462,0.5110619469026548
+Real training,Shellcode,state,FIN,442,0.4889380530973451
+Real training,Worms,proto,tcp,95,0.8796296296296297
+Real training,Worms,proto,udp,13,0.12037037037037036
+Real training,Worms,service,http,94,0.8703703703703703
+Real training,Worms,service,-,14,0.12962962962962962
+Real training,Worms,state,FIN,93,0.8611111111111112
+Real training,Worms,state,INT,13,0.12037037037037036
+Real training,Worms,state,CON,2,0.018518518518518517
+CTGAN before,Analysis,proto,tcp,709,0.4495878249841471
+CTGAN before,Analysis,proto,unas,188,0.1192136968928345
+CTGAN before,Analysis,proto,udp,179,0.11350665821179455
+CTGAN before,Analysis,proto,arp,70,0.04438807863031072
+CTGAN before,Analysis,proto,icmp,26,0.016487000634115408
+CTGAN before,Analysis,proto,ospf,18,0.011414077362079899
+CTGAN before,Analysis,proto,sctp,13,0.008243500317057704
+CTGAN before,Analysis,proto,ipv6-route,11,0.006975269499048827
+CTGAN before,Analysis,proto,rsvp,11,0.006975269499048827
+CTGAN before,Analysis,proto,wb-expak,10,0.0063411540900443885
+CTGAN before,Analysis,proto,gre,9,0.0057070386810399495
+CTGAN before,Analysis,proto,cphb,9,0.0057070386810399495
+CTGAN before,Analysis,proto,mobile,9,0.0057070386810399495
+CTGAN before,Analysis,proto,idpr,7,0.004438807863031071
+CTGAN before,Analysis,proto,i-nlsp,6,0.003804692454026633
+CTGAN before,Analysis,proto,iso-ip,6,0.003804692454026633
+CTGAN before,Analysis,proto,il,6,0.003804692454026633
+CTGAN before,Analysis,proto,ax.25,6,0.003804692454026633
+CTGAN before,Analysis,proto,bbn-rcc,6,0.003804692454026633
+CTGAN before,Analysis,proto,leaf-1,6,0.003804692454026633
+CTGAN before,Analysis,proto,3pc,6,0.003804692454026633
+CTGAN before,Analysis,proto,sprite-rpc,6,0.003804692454026633
+CTGAN before,Analysis,proto,irtp,5,0.0031705770450221942
+CTGAN before,Analysis,proto,netblt,5,0.0031705770450221942
+CTGAN before,Analysis,proto,zero,5,0.0031705770450221942
+CTGAN before,Analysis,proto,nsfnet-igp,5,0.0031705770450221942
+CTGAN before,Analysis,proto,ipv6,5,0.0031705770450221942
+CTGAN before,Analysis,proto,br-sat-mon,5,0.0031705770450221942
+CTGAN before,Analysis,proto,tp++,5,0.0031705770450221942
+CTGAN before,Analysis,proto,dcn,5,0.0031705770450221942
+CTGAN before,Analysis,proto,hmp,5,0.0031705770450221942
+CTGAN before,Analysis,proto,crtp,5,0.0031705770450221942
+CTGAN before,Analysis,proto,ddx,5,0.0031705770450221942
+CTGAN before,Analysis,proto,egp,5,0.0031705770450221942
+CTGAN before,Analysis,proto,ipv6-frag,5,0.0031705770450221942
+CTGAN before,Analysis,proto,igp,5,0.0031705770450221942
+CTGAN before,Analysis,proto,idpr-cmtp,5,0.0031705770450221942
+CTGAN before,Analysis,proto,pipe,4,0.0025364616360177552
+CTGAN before,Analysis,proto,rvd,4,0.0025364616360177552
+CTGAN before,Analysis,proto,merit-inp,4,0.0025364616360177552
+CTGAN before,Analysis,proto,fire,4,0.0025364616360177552
+CTGAN before,Analysis,proto,sat-expak,4,0.0025364616360177552
+CTGAN before,Analysis,proto,ipx-n-ip,4,0.0025364616360177552
+CTGAN before,Analysis,proto,iplt,4,0.0025364616360177552
+CTGAN before,Analysis,proto,cftp,4,0.0025364616360177552
+CTGAN before,Analysis,proto,ptp,4,0.0025364616360177552
+CTGAN before,Analysis,proto,etherip,4,0.0025364616360177552
+CTGAN before,Analysis,proto,encap,4,0.0025364616360177552
+CTGAN before,Analysis,proto,sdrp,4,0.0025364616360177552
+CTGAN before,Analysis,proto,ttp,4,0.0025364616360177552
+CTGAN before,Analysis,proto,leaf-2,3,0.0019023462270133164
+CTGAN before,Analysis,proto,idrp,3,0.0019023462270133164
+CTGAN before,Analysis,proto,ggp,3,0.0019023462270133164
+CTGAN before,Analysis,proto,gmtp,3,0.0019023462270133164
+CTGAN before,Analysis,proto,wb-mon,3,0.0019023462270133164
+CTGAN before,Analysis,proto,pup,3,0.0019023462270133164
+CTGAN before,Analysis,proto,ddp,3,0.0019023462270133164
+CTGAN before,Analysis,proto,aes-sp3-d,3,0.0019023462270133164
+CTGAN before,Analysis,proto,aris,3,0.0019023462270133164
+CTGAN before,Analysis,proto,compaq-peer,3,0.0019023462270133164
+CTGAN before,Analysis,proto,ipv6-no,3,0.0019023462270133164
+CTGAN before,Analysis,proto,ipip,3,0.0019023462270133164
+CTGAN before,Analysis,proto,bna,3,0.0019023462270133164
+CTGAN before,Analysis,proto,ip,3,0.0019023462270133164
+CTGAN before,Analysis,proto,pvp,3,0.0019023462270133164
+CTGAN before,Analysis,proto,mhrp,3,0.0019023462270133164
+CTGAN before,Analysis,proto,kryptolan,3,0.0019023462270133164
+CTGAN before,Analysis,proto,nvp,3,0.0019023462270133164
+CTGAN before,Analysis,proto,sep,3,0.0019023462270133164
+CTGAN before,Analysis,proto,sccopmce,2,0.0012682308180088776
+CTGAN before,Analysis,proto,argus,2,0.0012682308180088776
+CTGAN before,Analysis,proto,srp,2,0.0012682308180088776
+CTGAN before,Analysis,proto,a/n,2,0.0012682308180088776
+CTGAN before,Analysis,proto,xnet,2,0.0012682308180088776
+CTGAN before,Analysis,proto,narp,2,0.0012682308180088776
+CTGAN before,Analysis,proto,qnx,2,0.0012682308180088776
+CTGAN before,Analysis,proto,mfe-nsp,2,0.0012682308180088776
+CTGAN before,Analysis,proto,swipe,2,0.0012682308180088776
+CTGAN before,Analysis,proto,visa,2,0.0012682308180088776
+CTGAN before,Analysis,proto,chaos,2,0.0012682308180088776
+CTGAN before,Analysis,proto,mtp,2,0.0012682308180088776
+CTGAN before,Analysis,proto,fc,2,0.0012682308180088776
+CTGAN before,Analysis,proto,pnni,2,0.0012682308180088776
+CTGAN before,Analysis,proto,snp,2,0.0012682308180088776
+CTGAN before,Analysis,proto,stp,2,0.0012682308180088776
+CTGAN before,Analysis,proto,isis,2,0.0012682308180088776
+CTGAN before,Analysis,proto,ipcomp,2,0.0012682308180088776
+CTGAN before,Analysis,proto,xns-idp,2,0.0012682308180088776
+CTGAN before,Analysis,proto,cpnx,2,0.0012682308180088776
+CTGAN before,Analysis,proto,ifmp,2,0.0012682308180088776
+CTGAN before,Analysis,proto,prm,2,0.0012682308180088776
+CTGAN before,Analysis,proto,xtp,2,0.0012682308180088776
+CTGAN before,Analysis,proto,st2,2,0.0012682308180088776
+CTGAN before,Analysis,proto,tlsp,2,0.0012682308180088776
+CTGAN before,Analysis,proto,ipcv,1,0.0006341154090044388
+CTGAN before,Analysis,proto,ipv6-opts,1,0.0006341154090044388
+CTGAN before,Analysis,proto,skip,1,0.0006341154090044388
+CTGAN before,Analysis,proto,crudp,1,0.0006341154090044388
+CTGAN before,Analysis,proto,vmtp,1,0.0006341154090044388
+CTGAN before,Analysis,proto,pgm,1,0.0006341154090044388
+CTGAN before,Analysis,proto,igmp,1,0.0006341154090044388
+CTGAN before,Analysis,proto,micp,1,0.0006341154090044388
+CTGAN before,Analysis,proto,sps,1,0.0006341154090044388
+CTGAN before,Analysis,proto,vrrp,1,0.0006341154090044388
+CTGAN before,Analysis,proto,wsn,1,0.0006341154090044388
+CTGAN before,Analysis,proto,larp,1,0.0006341154090044388
+CTGAN before,Analysis,proto,ippc,1,0.0006341154090044388
+CTGAN before,Analysis,proto,smp,1,0.0006341154090044388
+CTGAN before,Analysis,proto,iatp,1,0.0006341154090044388
+CTGAN before,Analysis,proto,trunk-1,1,0.0006341154090044388
+CTGAN before,Analysis,proto,ipnip,1,0.0006341154090044388
+CTGAN before,Analysis,proto,vines,1,0.0006341154090044388
+CTGAN before,Analysis,proto,ib,1,0.0006341154090044388
+CTGAN before,Analysis,proto,any,1,0.0006341154090044388
+CTGAN before,Analysis,proto,pim,1,0.0006341154090044388
+CTGAN before,Analysis,proto,sat-mon,1,0.0006341154090044388
+CTGAN before,Analysis,proto,tcf,1,0.0006341154090044388
+CTGAN before,Analysis,proto,rdp,1,0.0006341154090044388
+CTGAN before,Analysis,proto,trunk-2,1,0.0006341154090044388
+CTGAN before,Analysis,proto,secure-vmtp,1,0.0006341154090044388
+CTGAN before,Analysis,service,-,1354,0.8585922637920101
+CTGAN before,Analysis,service,http,89,0.05643627140139505
+CTGAN before,Analysis,service,dns,50,0.03170577045022194
+CTGAN before,Analysis,service,ftp,36,0.022828154724159798
+CTGAN before,Analysis,service,smtp,24,0.015218769816106531
+CTGAN before,Analysis,service,ftp-data,7,0.004438807863031071
+CTGAN before,Analysis,service,pop3,4,0.0025364616360177552
+CTGAN before,Analysis,service,ssh,4,0.0025364616360177552
+CTGAN before,Analysis,service,ssl,3,0.0019023462270133164
+CTGAN before,Analysis,service,radius,3,0.0019023462270133164
+CTGAN before,Analysis,service,snmp,2,0.0012682308180088776
+CTGAN before,Analysis,service,dhcp,1,0.0006341154090044388
+CTGAN before,Analysis,state,INT,765,0.4850982878883957
+CTGAN before,Analysis,state,FIN,618,0.3918833227647432
+CTGAN before,Analysis,state,CON,115,0.07292327203551047
+CTGAN before,Analysis,state,REQ,61,0.03868103994927077
+CTGAN before,Analysis,state,RST,9,0.0057070386810399495
+CTGAN before,Analysis,state,no,4,0.0025364616360177552
+CTGAN before,Analysis,state,URN,3,0.0019023462270133164
+CTGAN before,Analysis,state,PAR,1,0.0006341154090044388
+CTGAN before,Analysis,state,ECO,1,0.0006341154090044388
+CTGAN before,Backdoor,proto,tcp,632,0.4504632929436921
+CTGAN before,Backdoor,proto,udp,405,0.2886671418389166
+CTGAN before,Backdoor,proto,unas,86,0.06129722024233785
+CTGAN before,Backdoor,proto,ospf,26,0.018531717747683536
+CTGAN before,Backdoor,proto,arp,23,0.01639344262295082
+CTGAN before,Backdoor,proto,icmp,12,0.008553100498930863
+CTGAN before,Backdoor,proto,sctp,11,0.007840342124019958
+CTGAN before,Backdoor,proto,wb-expak,6,0.0042765502494654314
+CTGAN before,Backdoor,proto,wsn,5,0.003563791874554526
+CTGAN before,Backdoor,proto,any,5,0.003563791874554526
+CTGAN before,Backdoor,proto,il,5,0.003563791874554526
+CTGAN before,Backdoor,proto,aris,5,0.003563791874554526
+CTGAN before,Backdoor,proto,ax.25,5,0.003563791874554526
+CTGAN before,Backdoor,proto,ipv6,5,0.003563791874554526
+CTGAN before,Backdoor,proto,iso-ip,5,0.003563791874554526
+CTGAN before,Backdoor,proto,sprite-rpc,5,0.003563791874554526
+CTGAN before,Backdoor,proto,idpr,4,0.002851033499643621
+CTGAN before,Backdoor,proto,a/n,4,0.002851033499643621
+CTGAN before,Backdoor,proto,ttp,4,0.002851033499643621
+CTGAN before,Backdoor,proto,rvd,4,0.002851033499643621
+CTGAN before,Backdoor,proto,rsvp,4,0.002851033499643621
+CTGAN before,Backdoor,proto,ipx-n-ip,4,0.002851033499643621
+CTGAN before,Backdoor,proto,swipe,4,0.002851033499643621
+CTGAN before,Backdoor,proto,cphb,4,0.002851033499643621
+CTGAN before,Backdoor,proto,stp,3,0.0021382751247327157
+CTGAN before,Backdoor,proto,mhrp,3,0.0021382751247327157
+CTGAN before,Backdoor,proto,pgm,3,0.0021382751247327157
+CTGAN before,Backdoor,proto,bbn-rcc,3,0.0021382751247327157
+CTGAN before,Backdoor,proto,compaq-peer,3,0.0021382751247327157
+CTGAN before,Backdoor,proto,ipv6-opts,3,0.0021382751247327157
+CTGAN before,Backdoor,proto,crudp,3,0.0021382751247327157
+CTGAN before,Backdoor,proto,st2,3,0.0021382751247327157
+CTGAN before,Backdoor,proto,ipnip,3,0.0021382751247327157
+CTGAN before,Backdoor,proto,sccopmce,3,0.0021382751247327157
+CTGAN before,Backdoor,proto,merit-inp,3,0.0021382751247327157
+CTGAN before,Backdoor,proto,pim,3,0.0021382751247327157
+CTGAN before,Backdoor,proto,sdrp,2,0.0014255167498218105
+CTGAN before,Backdoor,proto,kryptolan,2,0.0014255167498218105
+CTGAN before,Backdoor,proto,bna,2,0.0014255167498218105
+CTGAN before,Backdoor,proto,chaos,2,0.0014255167498218105
+CTGAN before,Backdoor,proto,aes-sp3-d,2,0.0014255167498218105
+CTGAN before,Backdoor,proto,cpnx,2,0.0014255167498218105
+CTGAN before,Backdoor,proto,sm,2,0.0014255167498218105
+CTGAN before,Backdoor,proto,crtp,2,0.0014255167498218105
+CTGAN before,Backdoor,proto,trunk-2,2,0.0014255167498218105
+CTGAN before,Backdoor,proto,idpr-cmtp,2,0.0014255167498218105
+CTGAN before,Backdoor,proto,leaf-1,2,0.0014255167498218105
+CTGAN before,Backdoor,proto,wb-mon,2,0.0014255167498218105
+CTGAN before,Backdoor,proto,ifmp,2,0.0014255167498218105
+CTGAN before,Backdoor,proto,sat-mon,2,0.0014255167498218105
+CTGAN before,Backdoor,proto,3pc,2,0.0014255167498218105
+CTGAN before,Backdoor,proto,tlsp,2,0.0014255167498218105
+CTGAN before,Backdoor,proto,cbt,2,0.0014255167498218105
+CTGAN before,Backdoor,proto,encap,2,0.0014255167498218105
+CTGAN before,Backdoor,proto,fc,2,0.0014255167498218105
+CTGAN before,Backdoor,proto,br-sat-mon,2,0.0014255167498218105
+CTGAN before,Backdoor,proto,gre,2,0.0014255167498218105
+CTGAN before,Backdoor,proto,ptp,2,0.0014255167498218105
+CTGAN before,Backdoor,proto,hmp,2,0.0014255167498218105
+CTGAN before,Backdoor,proto,visa,2,0.0014255167498218105
+CTGAN before,Backdoor,proto,nsfnet-igp,2,0.0014255167498218105
+CTGAN before,Backdoor,proto,ippc,2,0.0014255167498218105
+CTGAN before,Backdoor,proto,iplt,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,mtp,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,iatp,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,pup,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,nvp,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,ipcomp,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,ggp,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,narp,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,vrrp,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,skip,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,etherip,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,smp,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,idrp,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,xtp,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,secure-vmtp,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,xns-idp,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,tp++,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,pri-enc,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,qnx,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,eigrp,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,igp,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,ip,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,pipe,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,ipv6-no,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,egp,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,sps,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,tcf,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,pvp,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,ddx,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,vines,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,ipip,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,iso-tp4,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,prm,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,netblt,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,fire,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,ipv6-route,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,argus,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,irtp,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,pnni,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,mobile,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,uti,1,0.0007127583749109052
+CTGAN before,Backdoor,proto,sat-expak,1,0.0007127583749109052
+CTGAN before,Backdoor,service,-,1230,0.8766928011404134
+CTGAN before,Backdoor,service,ftp,50,0.03563791874554526
+CTGAN before,Backdoor,service,dns,44,0.03136136849607983
+CTGAN before,Backdoor,service,http,37,0.026372059871703494
+CTGAN before,Backdoor,service,smtp,20,0.014255167498218105
+CTGAN before,Backdoor,service,ssh,9,0.006414825374198147
+CTGAN before,Backdoor,service,pop3,7,0.004989308624376337
+CTGAN before,Backdoor,service,radius,2,0.0014255167498218105
+CTGAN before,Backdoor,service,dhcp,2,0.0014255167498218105
+CTGAN before,Backdoor,service,snmp,1,0.0007127583749109052
+CTGAN before,Backdoor,service,ftp-data,1,0.0007127583749109052
+CTGAN before,Backdoor,state,INT,684,0.48752672843905914
+CTGAN before,Backdoor,state,FIN,554,0.3948681397006415
+CTGAN before,Backdoor,state,CON,77,0.0548823948681397
+CTGAN before,Backdoor,state,REQ,69,0.04918032786885246
+CTGAN before,Backdoor,state,ECO,7,0.004989308624376337
+CTGAN before,Backdoor,state,RST,7,0.004989308624376337
+CTGAN before,Backdoor,state,PAR,3,0.0021382751247327157
+CTGAN before,Backdoor,state,URN,1,0.0007127583749109052
+CTGAN before,Backdoor,state,no,1,0.0007127583749109052
+CTGAN before,Shellcode,proto,tcp,262,0.7572254335260116
+CTGAN before,Shellcode,proto,udp,29,0.0838150289017341
+CTGAN before,Shellcode,proto,icmp,20,0.057803468208092484
+CTGAN before,Shellcode,proto,ospf,18,0.05202312138728324
+CTGAN before,Shellcode,proto,sctp,4,0.011560693641618497
+CTGAN before,Shellcode,proto,unas,3,0.008670520231213872
+CTGAN before,Shellcode,proto,ipx-n-ip,2,0.005780346820809248
+CTGAN before,Shellcode,proto,arp,2,0.005780346820809248
+CTGAN before,Shellcode,proto,br-sat-mon,1,0.002890173410404624
+CTGAN before,Shellcode,proto,sm,1,0.002890173410404624
+CTGAN before,Shellcode,proto,any,1,0.002890173410404624
+CTGAN before,Shellcode,proto,ip,1,0.002890173410404624
+CTGAN before,Shellcode,proto,bbn-rcc,1,0.002890173410404624
+CTGAN before,Shellcode,proto,skip,1,0.002890173410404624
+CTGAN before,Shellcode,service,-,266,0.7687861271676301
+CTGAN before,Shellcode,service,smtp,42,0.12138728323699421
+CTGAN before,Shellcode,service,http,18,0.05202312138728324
+CTGAN before,Shellcode,service,ftp,9,0.02601156069364162
+CTGAN before,Shellcode,service,ssh,3,0.008670520231213872
+CTGAN before,Shellcode,service,pop3,3,0.008670520231213872
+CTGAN before,Shellcode,service,dns,3,0.008670520231213872
+CTGAN before,Shellcode,service,radius,1,0.002890173410404624
+CTGAN before,Shellcode,service,ftp-data,1,0.002890173410404624
+CTGAN before,Shellcode,state,FIN,255,0.7369942196531792
+CTGAN before,Shellcode,state,INT,41,0.11849710982658959
+CTGAN before,Shellcode,state,CON,20,0.057803468208092484
+CTGAN before,Shellcode,state,REQ,19,0.05491329479768786
+CTGAN before,Shellcode,state,ECO,10,0.028901734104046242
+CTGAN before,Shellcode,state,RST,1,0.002890173410404624
+CTGAN before,Worms,proto,tcp,15,0.8333333333333334
+CTGAN before,Worms,proto,udp,2,0.1111111111111111
+CTGAN before,Worms,proto,unas,1,0.05555555555555555
+CTGAN before,Worms,service,-,13,0.7222222222222222
+CTGAN before,Worms,service,ftp,1,0.05555555555555555
+CTGAN before,Worms,service,http,1,0.05555555555555555
+CTGAN before,Worms,service,pop3,1,0.05555555555555555
+CTGAN before,Worms,service,ssh,1,0.05555555555555555
+CTGAN before,Worms,service,ftp-data,1,0.05555555555555555
+CTGAN before,Worms,state,FIN,15,0.8333333333333334
+CTGAN before,Worms,state,REQ,1,0.05555555555555555
+CTGAN before,Worms,state,CON,1,0.05555555555555555
+CTGAN before,Worms,state,INT,1,0.05555555555555555
+CTGAN after,Analysis,proto,tcp,709,0.4495878249841471
+CTGAN after,Analysis,proto,unas,188,0.1192136968928345
+CTGAN after,Analysis,proto,udp,179,0.11350665821179455
+CTGAN after,Analysis,proto,arp,70,0.04438807863031072
+CTGAN after,Analysis,proto,icmp,26,0.016487000634115408
+CTGAN after,Analysis,proto,ospf,18,0.011414077362079899
+CTGAN after,Analysis,proto,sctp,13,0.008243500317057704
+CTGAN after,Analysis,proto,ipv6-route,11,0.006975269499048827
+CTGAN after,Analysis,proto,rsvp,11,0.006975269499048827
+CTGAN after,Analysis,proto,wb-expak,10,0.0063411540900443885
+CTGAN after,Analysis,proto,gre,9,0.0057070386810399495
+CTGAN after,Analysis,proto,cphb,9,0.0057070386810399495
+CTGAN after,Analysis,proto,mobile,9,0.0057070386810399495
+CTGAN after,Analysis,proto,idpr,7,0.004438807863031071
+CTGAN after,Analysis,proto,i-nlsp,6,0.003804692454026633
+CTGAN after,Analysis,proto,iso-ip,6,0.003804692454026633
+CTGAN after,Analysis,proto,il,6,0.003804692454026633
+CTGAN after,Analysis,proto,ax.25,6,0.003804692454026633
+CTGAN after,Analysis,proto,bbn-rcc,6,0.003804692454026633
+CTGAN after,Analysis,proto,leaf-1,6,0.003804692454026633
+CTGAN after,Analysis,proto,3pc,6,0.003804692454026633
+CTGAN after,Analysis,proto,sprite-rpc,6,0.003804692454026633
+CTGAN after,Analysis,proto,irtp,5,0.0031705770450221942
+CTGAN after,Analysis,proto,netblt,5,0.0031705770450221942
+CTGAN after,Analysis,proto,zero,5,0.0031705770450221942
+CTGAN after,Analysis,proto,nsfnet-igp,5,0.0031705770450221942
+CTGAN after,Analysis,proto,ipv6,5,0.0031705770450221942
+CTGAN after,Analysis,proto,br-sat-mon,5,0.0031705770450221942
+CTGAN after,Analysis,proto,tp++,5,0.0031705770450221942
+CTGAN after,Analysis,proto,dcn,5,0.0031705770450221942
+CTGAN after,Analysis,proto,hmp,5,0.0031705770450221942
+CTGAN after,Analysis,proto,crtp,5,0.0031705770450221942
+CTGAN after,Analysis,proto,ddx,5,0.0031705770450221942
+CTGAN after,Analysis,proto,egp,5,0.0031705770450221942
+CTGAN after,Analysis,proto,ipv6-frag,5,0.0031705770450221942
+CTGAN after,Analysis,proto,igp,5,0.0031705770450221942
+CTGAN after,Analysis,proto,idpr-cmtp,5,0.0031705770450221942
+CTGAN after,Analysis,proto,pipe,4,0.0025364616360177552
+CTGAN after,Analysis,proto,rvd,4,0.0025364616360177552
+CTGAN after,Analysis,proto,merit-inp,4,0.0025364616360177552
+CTGAN after,Analysis,proto,fire,4,0.0025364616360177552
+CTGAN after,Analysis,proto,sat-expak,4,0.0025364616360177552
+CTGAN after,Analysis,proto,ipx-n-ip,4,0.0025364616360177552
+CTGAN after,Analysis,proto,iplt,4,0.0025364616360177552
+CTGAN after,Analysis,proto,cftp,4,0.0025364616360177552
+CTGAN after,Analysis,proto,ptp,4,0.0025364616360177552
+CTGAN after,Analysis,proto,etherip,4,0.0025364616360177552
+CTGAN after,Analysis,proto,encap,4,0.0025364616360177552
+CTGAN after,Analysis,proto,sdrp,4,0.0025364616360177552
+CTGAN after,Analysis,proto,ttp,4,0.0025364616360177552
+CTGAN after,Analysis,proto,leaf-2,3,0.0019023462270133164
+CTGAN after,Analysis,proto,idrp,3,0.0019023462270133164
+CTGAN after,Analysis,proto,ggp,3,0.0019023462270133164
+CTGAN after,Analysis,proto,gmtp,3,0.0019023462270133164
+CTGAN after,Analysis,proto,wb-mon,3,0.0019023462270133164
+CTGAN after,Analysis,proto,pup,3,0.0019023462270133164
+CTGAN after,Analysis,proto,ddp,3,0.0019023462270133164
+CTGAN after,Analysis,proto,aes-sp3-d,3,0.0019023462270133164
+CTGAN after,Analysis,proto,aris,3,0.0019023462270133164
+CTGAN after,Analysis,proto,compaq-peer,3,0.0019023462270133164
+CTGAN after,Analysis,proto,ipv6-no,3,0.0019023462270133164
+CTGAN after,Analysis,proto,ipip,3,0.0019023462270133164
+CTGAN after,Analysis,proto,bna,3,0.0019023462270133164
+CTGAN after,Analysis,proto,ip,3,0.0019023462270133164
+CTGAN after,Analysis,proto,pvp,3,0.0019023462270133164
+CTGAN after,Analysis,proto,mhrp,3,0.0019023462270133164
+CTGAN after,Analysis,proto,kryptolan,3,0.0019023462270133164
+CTGAN after,Analysis,proto,nvp,3,0.0019023462270133164
+CTGAN after,Analysis,proto,sep,3,0.0019023462270133164
+CTGAN after,Analysis,proto,sccopmce,2,0.0012682308180088776
+CTGAN after,Analysis,proto,argus,2,0.0012682308180088776
+CTGAN after,Analysis,proto,srp,2,0.0012682308180088776
+CTGAN after,Analysis,proto,a/n,2,0.0012682308180088776
+CTGAN after,Analysis,proto,xnet,2,0.0012682308180088776
+CTGAN after,Analysis,proto,narp,2,0.0012682308180088776
+CTGAN after,Analysis,proto,qnx,2,0.0012682308180088776
+CTGAN after,Analysis,proto,mfe-nsp,2,0.0012682308180088776
+CTGAN after,Analysis,proto,swipe,2,0.0012682308180088776
+CTGAN after,Analysis,proto,visa,2,0.0012682308180088776
+CTGAN after,Analysis,proto,chaos,2,0.0012682308180088776
+CTGAN after,Analysis,proto,mtp,2,0.0012682308180088776
+CTGAN after,Analysis,proto,fc,2,0.0012682308180088776
+CTGAN after,Analysis,proto,pnni,2,0.0012682308180088776
+CTGAN after,Analysis,proto,snp,2,0.0012682308180088776
+CTGAN after,Analysis,proto,stp,2,0.0012682308180088776
+CTGAN after,Analysis,proto,isis,2,0.0012682308180088776
+CTGAN after,Analysis,proto,ipcomp,2,0.0012682308180088776
+CTGAN after,Analysis,proto,xns-idp,2,0.0012682308180088776
+CTGAN after,Analysis,proto,cpnx,2,0.0012682308180088776
+CTGAN after,Analysis,proto,ifmp,2,0.0012682308180088776
+CTGAN after,Analysis,proto,prm,2,0.0012682308180088776
+CTGAN after,Analysis,proto,xtp,2,0.0012682308180088776
+CTGAN after,Analysis,proto,st2,2,0.0012682308180088776
+CTGAN after,Analysis,proto,tlsp,2,0.0012682308180088776
+CTGAN after,Analysis,proto,ipcv,1,0.0006341154090044388
+CTGAN after,Analysis,proto,ipv6-opts,1,0.0006341154090044388
+CTGAN after,Analysis,proto,skip,1,0.0006341154090044388
+CTGAN after,Analysis,proto,crudp,1,0.0006341154090044388
+CTGAN after,Analysis,proto,vmtp,1,0.0006341154090044388
+CTGAN after,Analysis,proto,pgm,1,0.0006341154090044388
+CTGAN after,Analysis,proto,igmp,1,0.0006341154090044388
+CTGAN after,Analysis,proto,micp,1,0.0006341154090044388
+CTGAN after,Analysis,proto,sps,1,0.0006341154090044388
+CTGAN after,Analysis,proto,vrrp,1,0.0006341154090044388
+CTGAN after,Analysis,proto,wsn,1,0.0006341154090044388
+CTGAN after,Analysis,proto,larp,1,0.0006341154090044388
+CTGAN after,Analysis,proto,ippc,1,0.0006341154090044388
+CTGAN after,Analysis,proto,smp,1,0.0006341154090044388
+CTGAN after,Analysis,proto,iatp,1,0.0006341154090044388
+CTGAN after,Analysis,proto,trunk-1,1,0.0006341154090044388
+CTGAN after,Analysis,proto,ipnip,1,0.0006341154090044388
+CTGAN after,Analysis,proto,vines,1,0.0006341154090044388
+CTGAN after,Analysis,proto,ib,1,0.0006341154090044388
+CTGAN after,Analysis,proto,any,1,0.0006341154090044388
+CTGAN after,Analysis,proto,pim,1,0.0006341154090044388
+CTGAN after,Analysis,proto,sat-mon,1,0.0006341154090044388
+CTGAN after,Analysis,proto,tcf,1,0.0006341154090044388
+CTGAN after,Analysis,proto,rdp,1,0.0006341154090044388
+CTGAN after,Analysis,proto,trunk-2,1,0.0006341154090044388
+CTGAN after,Analysis,proto,secure-vmtp,1,0.0006341154090044388
+CTGAN after,Analysis,service,-,1354,0.8585922637920101
+CTGAN after,Analysis,service,http,89,0.05643627140139505
+CTGAN after,Analysis,service,dns,50,0.03170577045022194
+CTGAN after,Analysis,service,ftp,36,0.022828154724159798
+CTGAN after,Analysis,service,smtp,24,0.015218769816106531
+CTGAN after,Analysis,service,ftp-data,7,0.004438807863031071
+CTGAN after,Analysis,service,pop3,4,0.0025364616360177552
+CTGAN after,Analysis,service,ssh,4,0.0025364616360177552
+CTGAN after,Analysis,service,ssl,3,0.0019023462270133164
+CTGAN after,Analysis,service,radius,3,0.0019023462270133164
+CTGAN after,Analysis,service,snmp,2,0.0012682308180088776
+CTGAN after,Analysis,service,dhcp,1,0.0006341154090044388
+CTGAN after,Analysis,state,INT,765,0.4850982878883957
+CTGAN after,Analysis,state,FIN,618,0.3918833227647432
+CTGAN after,Analysis,state,CON,115,0.07292327203551047
+CTGAN after,Analysis,state,REQ,61,0.03868103994927077
+CTGAN after,Analysis,state,RST,9,0.0057070386810399495
+CTGAN after,Analysis,state,no,4,0.0025364616360177552
+CTGAN after,Analysis,state,URN,3,0.0019023462270133164
+CTGAN after,Analysis,state,PAR,1,0.0006341154090044388
+CTGAN after,Analysis,state,ECO,1,0.0006341154090044388
+CTGAN after,Backdoor,proto,tcp,632,0.4504632929436921
+CTGAN after,Backdoor,proto,udp,405,0.2886671418389166
+CTGAN after,Backdoor,proto,unas,86,0.06129722024233785
+CTGAN after,Backdoor,proto,ospf,26,0.018531717747683536
+CTGAN after,Backdoor,proto,arp,23,0.01639344262295082
+CTGAN after,Backdoor,proto,icmp,12,0.008553100498930863
+CTGAN after,Backdoor,proto,sctp,11,0.007840342124019958
+CTGAN after,Backdoor,proto,wb-expak,6,0.0042765502494654314
+CTGAN after,Backdoor,proto,wsn,5,0.003563791874554526
+CTGAN after,Backdoor,proto,any,5,0.003563791874554526
+CTGAN after,Backdoor,proto,il,5,0.003563791874554526
+CTGAN after,Backdoor,proto,aris,5,0.003563791874554526
+CTGAN after,Backdoor,proto,ax.25,5,0.003563791874554526
+CTGAN after,Backdoor,proto,ipv6,5,0.003563791874554526
+CTGAN after,Backdoor,proto,iso-ip,5,0.003563791874554526
+CTGAN after,Backdoor,proto,sprite-rpc,5,0.003563791874554526
+CTGAN after,Backdoor,proto,idpr,4,0.002851033499643621
+CTGAN after,Backdoor,proto,a/n,4,0.002851033499643621
+CTGAN after,Backdoor,proto,ttp,4,0.002851033499643621
+CTGAN after,Backdoor,proto,rvd,4,0.002851033499643621
+CTGAN after,Backdoor,proto,rsvp,4,0.002851033499643621
+CTGAN after,Backdoor,proto,ipx-n-ip,4,0.002851033499643621
+CTGAN after,Backdoor,proto,swipe,4,0.002851033499643621
+CTGAN after,Backdoor,proto,cphb,4,0.002851033499643621
+CTGAN after,Backdoor,proto,stp,3,0.0021382751247327157
+CTGAN after,Backdoor,proto,mhrp,3,0.0021382751247327157
+CTGAN after,Backdoor,proto,pgm,3,0.0021382751247327157
+CTGAN after,Backdoor,proto,bbn-rcc,3,0.0021382751247327157
+CTGAN after,Backdoor,proto,compaq-peer,3,0.0021382751247327157
+CTGAN after,Backdoor,proto,ipv6-opts,3,0.0021382751247327157
+CTGAN after,Backdoor,proto,crudp,3,0.0021382751247327157
+CTGAN after,Backdoor,proto,st2,3,0.0021382751247327157
+CTGAN after,Backdoor,proto,ipnip,3,0.0021382751247327157
+CTGAN after,Backdoor,proto,sccopmce,3,0.0021382751247327157
+CTGAN after,Backdoor,proto,merit-inp,3,0.0021382751247327157
+CTGAN after,Backdoor,proto,pim,3,0.0021382751247327157
+CTGAN after,Backdoor,proto,sdrp,2,0.0014255167498218105
+CTGAN after,Backdoor,proto,kryptolan,2,0.0014255167498218105
+CTGAN after,Backdoor,proto,bna,2,0.0014255167498218105
+CTGAN after,Backdoor,proto,chaos,2,0.0014255167498218105
+CTGAN after,Backdoor,proto,aes-sp3-d,2,0.0014255167498218105
+CTGAN after,Backdoor,proto,cpnx,2,0.0014255167498218105
+CTGAN after,Backdoor,proto,sm,2,0.0014255167498218105
+CTGAN after,Backdoor,proto,crtp,2,0.0014255167498218105
+CTGAN after,Backdoor,proto,trunk-2,2,0.0014255167498218105
+CTGAN after,Backdoor,proto,idpr-cmtp,2,0.0014255167498218105
+CTGAN after,Backdoor,proto,leaf-1,2,0.0014255167498218105
+CTGAN after,Backdoor,proto,wb-mon,2,0.0014255167498218105
+CTGAN after,Backdoor,proto,ifmp,2,0.0014255167498218105
+CTGAN after,Backdoor,proto,sat-mon,2,0.0014255167498218105
+CTGAN after,Backdoor,proto,3pc,2,0.0014255167498218105
+CTGAN after,Backdoor,proto,tlsp,2,0.0014255167498218105
+CTGAN after,Backdoor,proto,cbt,2,0.0014255167498218105
+CTGAN after,Backdoor,proto,encap,2,0.0014255167498218105
+CTGAN after,Backdoor,proto,fc,2,0.0014255167498218105
+CTGAN after,Backdoor,proto,br-sat-mon,2,0.0014255167498218105
+CTGAN after,Backdoor,proto,gre,2,0.0014255167498218105
+CTGAN after,Backdoor,proto,ptp,2,0.0014255167498218105
+CTGAN after,Backdoor,proto,hmp,2,0.0014255167498218105
+CTGAN after,Backdoor,proto,visa,2,0.0014255167498218105
+CTGAN after,Backdoor,proto,nsfnet-igp,2,0.0014255167498218105
+CTGAN after,Backdoor,proto,ippc,2,0.0014255167498218105
+CTGAN after,Backdoor,proto,iplt,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,mtp,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,iatp,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,pup,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,nvp,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,ipcomp,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,ggp,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,narp,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,vrrp,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,skip,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,etherip,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,smp,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,idrp,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,xtp,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,secure-vmtp,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,xns-idp,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,tp++,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,pri-enc,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,qnx,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,eigrp,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,igp,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,ip,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,pipe,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,ipv6-no,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,egp,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,sps,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,tcf,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,pvp,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,ddx,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,vines,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,ipip,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,iso-tp4,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,prm,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,netblt,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,fire,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,ipv6-route,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,argus,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,irtp,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,pnni,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,mobile,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,uti,1,0.0007127583749109052
+CTGAN after,Backdoor,proto,sat-expak,1,0.0007127583749109052
+CTGAN after,Backdoor,service,-,1230,0.8766928011404134
+CTGAN after,Backdoor,service,ftp,50,0.03563791874554526
+CTGAN after,Backdoor,service,dns,44,0.03136136849607983
+CTGAN after,Backdoor,service,http,37,0.026372059871703494
+CTGAN after,Backdoor,service,smtp,20,0.014255167498218105
+CTGAN after,Backdoor,service,ssh,9,0.006414825374198147
+CTGAN after,Backdoor,service,pop3,7,0.004989308624376337
+CTGAN after,Backdoor,service,radius,2,0.0014255167498218105
+CTGAN after,Backdoor,service,dhcp,2,0.0014255167498218105
+CTGAN after,Backdoor,service,snmp,1,0.0007127583749109052
+CTGAN after,Backdoor,service,ftp-data,1,0.0007127583749109052
+CTGAN after,Backdoor,state,INT,684,0.48752672843905914
+CTGAN after,Backdoor,state,FIN,554,0.3948681397006415
+CTGAN after,Backdoor,state,CON,77,0.0548823948681397
+CTGAN after,Backdoor,state,REQ,69,0.04918032786885246
+CTGAN after,Backdoor,state,ECO,7,0.004989308624376337
+CTGAN after,Backdoor,state,RST,7,0.004989308624376337
+CTGAN after,Backdoor,state,PAR,3,0.0021382751247327157
+CTGAN after,Backdoor,state,URN,1,0.0007127583749109052
+CTGAN after,Backdoor,state,no,1,0.0007127583749109052
+CTGAN after,Shellcode,proto,tcp,262,0.7572254335260116
+CTGAN after,Shellcode,proto,udp,29,0.0838150289017341
+CTGAN after,Shellcode,proto,icmp,20,0.057803468208092484
+CTGAN after,Shellcode,proto,ospf,18,0.05202312138728324
+CTGAN after,Shellcode,proto,sctp,4,0.011560693641618497
+CTGAN after,Shellcode,proto,unas,3,0.008670520231213872
+CTGAN after,Shellcode,proto,ipx-n-ip,2,0.005780346820809248
+CTGAN after,Shellcode,proto,arp,2,0.005780346820809248
+CTGAN after,Shellcode,proto,br-sat-mon,1,0.002890173410404624
+CTGAN after,Shellcode,proto,sm,1,0.002890173410404624
+CTGAN after,Shellcode,proto,any,1,0.002890173410404624
+CTGAN after,Shellcode,proto,ip,1,0.002890173410404624
+CTGAN after,Shellcode,proto,bbn-rcc,1,0.002890173410404624
+CTGAN after,Shellcode,proto,skip,1,0.002890173410404624
+CTGAN after,Shellcode,service,-,266,0.7687861271676301
+CTGAN after,Shellcode,service,smtp,42,0.12138728323699421
+CTGAN after,Shellcode,service,http,18,0.05202312138728324
+CTGAN after,Shellcode,service,ftp,9,0.02601156069364162
+CTGAN after,Shellcode,service,ssh,3,0.008670520231213872
+CTGAN after,Shellcode,service,pop3,3,0.008670520231213872
+CTGAN after,Shellcode,service,dns,3,0.008670520231213872
+CTGAN after,Shellcode,service,radius,1,0.002890173410404624
+CTGAN after,Shellcode,service,ftp-data,1,0.002890173410404624
+CTGAN after,Shellcode,state,FIN,255,0.7369942196531792
+CTGAN after,Shellcode,state,INT,41,0.11849710982658959
+CTGAN after,Shellcode,state,CON,20,0.057803468208092484
+CTGAN after,Shellcode,state,REQ,19,0.05491329479768786
+CTGAN after,Shellcode,state,ECO,10,0.028901734104046242
+CTGAN after,Shellcode,state,RST,1,0.002890173410404624
+CTGAN after,Worms,proto,tcp,15,0.8333333333333334
+CTGAN after,Worms,proto,udp,2,0.1111111111111111
+CTGAN after,Worms,proto,unas,1,0.05555555555555555
+CTGAN after,Worms,service,-,13,0.7222222222222222
+CTGAN after,Worms,service,ftp,1,0.05555555555555555
+CTGAN after,Worms,service,http,1,0.05555555555555555
+CTGAN after,Worms,service,pop3,1,0.05555555555555555
+CTGAN after,Worms,service,ssh,1,0.05555555555555555
+CTGAN after,Worms,service,ftp-data,1,0.05555555555555555
+CTGAN after,Worms,state,FIN,15,0.8333333333333334
+CTGAN after,Worms,state,REQ,1,0.05555555555555555
+CTGAN after,Worms,state,CON,1,0.05555555555555555
+CTGAN after,Worms,state,INT,1,0.05555555555555555
+SMOTENC original,Analysis,proto,unas,949,0.6017755231452124
+SMOTENC original,Analysis,proto,tcp,417,0.264426125554851
+SMOTENC original,Analysis,proto,ospf,50,0.03170577045022194
+SMOTENC original,Analysis,proto,egp,12,0.007609384908053266
+SMOTENC original,Analysis,proto,st2,8,0.0050729232720355105
+SMOTENC original,Analysis,proto,sctp,8,0.0050729232720355105
+SMOTENC original,Analysis,proto,any,8,0.0050729232720355105
+SMOTENC original,Analysis,proto,bbn-rcc,7,0.004438807863031071
+SMOTENC original,Analysis,proto,il,5,0.0031705770450221942
+SMOTENC original,Analysis,proto,ipv6,5,0.0031705770450221942
+SMOTENC original,Analysis,proto,fc,5,0.0031705770450221942
+SMOTENC original,Analysis,proto,idpr-cmtp,5,0.0031705770450221942
+SMOTENC original,Analysis,proto,emcon,5,0.0031705770450221942
+SMOTENC original,Analysis,proto,xns-idp,4,0.0025364616360177552
+SMOTENC original,Analysis,proto,rsvp,4,0.0025364616360177552
+SMOTENC original,Analysis,proto,leaf-2,4,0.0025364616360177552
+SMOTENC original,Analysis,proto,argus,4,0.0025364616360177552
+SMOTENC original,Analysis,proto,dcn,4,0.0025364616360177552
+SMOTENC original,Analysis,proto,cbt,3,0.0019023462270133164
+SMOTENC original,Analysis,proto,iso-tp4,3,0.0019023462270133164
+SMOTENC original,Analysis,proto,ib,3,0.0019023462270133164
+SMOTENC original,Analysis,proto,ipcv,3,0.0019023462270133164
+SMOTENC original,Analysis,proto,sat-expak,2,0.0012682308180088776
+SMOTENC original,Analysis,proto,ip,2,0.0012682308180088776
+SMOTENC original,Analysis,proto,snp,2,0.0012682308180088776
+SMOTENC original,Analysis,proto,wb-expak,2,0.0012682308180088776
+SMOTENC original,Analysis,proto,irtp,2,0.0012682308180088776
+SMOTENC original,Analysis,proto,compaq-peer,2,0.0012682308180088776
+SMOTENC original,Analysis,proto,prm,2,0.0012682308180088776
+SMOTENC original,Analysis,proto,netblt,2,0.0012682308180088776
+SMOTENC original,Analysis,proto,igp,2,0.0012682308180088776
+SMOTENC original,Analysis,proto,ipv6-route,2,0.0012682308180088776
+SMOTENC original,Analysis,proto,narp,2,0.0012682308180088776
+SMOTENC original,Analysis,proto,ipx-n-ip,2,0.0012682308180088776
+SMOTENC original,Analysis,proto,mfe-nsp,2,0.0012682308180088776
+SMOTENC original,Analysis,proto,trunk-2,2,0.0012682308180088776
+SMOTENC original,Analysis,proto,ddx,2,0.0012682308180088776
+SMOTENC original,Analysis,proto,iatp,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,trunk-1,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,chaos,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,ipcomp,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,crtp,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,uti,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,kryptolan,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,mux,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,pup,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,mtp,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,sat-mon,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,pim,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,wsn,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,stp,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,nvp,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,hmp,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,pvp,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,qnx,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,wb-mon,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,aris,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,sdrp,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,iplt,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,ttp,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,fire,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,vines,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,cphb,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,sun-nd,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,ipv6-opts,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,ipip,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,ggp,1,0.0006341154090044388
+SMOTENC original,Analysis,proto,gre,1,0.0006341154090044388
+SMOTENC original,Analysis,service,-,1160,0.735573874445149
+SMOTENC original,Analysis,service,http,416,0.2637920101458465
+SMOTENC original,Analysis,service,smtp,1,0.0006341154090044388
+SMOTENC original,Analysis,state,INT,1145,0.7260621433100825
+SMOTENC original,Analysis,state,FIN,417,0.264426125554851
+SMOTENC original,Analysis,state,REQ,15,0.009511731135066582
+SMOTENC original,Backdoor,proto,unas,813,0.579472558802566
+SMOTENC original,Backdoor,proto,tcp,201,0.14326443335709194
+SMOTENC original,Backdoor,proto,ospf,123,0.08766928011404133
+SMOTENC original,Backdoor,proto,sctp,38,0.0270848182466144
+SMOTENC original,Backdoor,proto,udp,22,0.015680684248039915
+SMOTENC original,Backdoor,proto,any,10,0.007127583749109052
+SMOTENC original,Backdoor,proto,pim,9,0.006414825374198147
+SMOTENC original,Backdoor,proto,ipcomp,8,0.005702066999287242
+SMOTENC original,Backdoor,proto,argus,7,0.004989308624376337
+SMOTENC original,Backdoor,proto,br-sat-mon,6,0.0042765502494654314
+SMOTENC original,Backdoor,proto,ggp,6,0.0042765502494654314
+SMOTENC original,Backdoor,proto,ipv6-route,6,0.0042765502494654314
+SMOTENC original,Backdoor,proto,swipe,6,0.0042765502494654314
+SMOTENC original,Backdoor,proto,cphb,5,0.003563791874554526
+SMOTENC original,Backdoor,proto,tp++,5,0.003563791874554526
+SMOTENC original,Backdoor,proto,ipv6,5,0.003563791874554526
+SMOTENC original,Backdoor,proto,pup,5,0.003563791874554526
+SMOTENC original,Backdoor,proto,ifmp,4,0.002851033499643621
+SMOTENC original,Backdoor,proto,compaq-peer,4,0.002851033499643621
+SMOTENC original,Backdoor,proto,sun-nd,4,0.002851033499643621
+SMOTENC original,Backdoor,proto,sps,4,0.002851033499643621
+SMOTENC original,Backdoor,proto,sdrp,4,0.002851033499643621
+SMOTENC original,Backdoor,proto,iatp,4,0.002851033499643621
+SMOTENC original,Backdoor,proto,uti,4,0.002851033499643621
+SMOTENC original,Backdoor,proto,wb-mon,4,0.002851033499643621
+SMOTENC original,Backdoor,proto,leaf-2,3,0.0021382751247327157
+SMOTENC original,Backdoor,proto,iplt,3,0.0021382751247327157
+SMOTENC original,Backdoor,proto,mobile,3,0.0021382751247327157
+SMOTENC original,Backdoor,proto,pvp,3,0.0021382751247327157
+SMOTENC original,Backdoor,proto,gmtp,3,0.0021382751247327157
+SMOTENC original,Backdoor,proto,kryptolan,3,0.0021382751247327157
+SMOTENC original,Backdoor,proto,emcon,3,0.0021382751247327157
+SMOTENC original,Backdoor,proto,gre,3,0.0021382751247327157
+SMOTENC original,Backdoor,proto,il,3,0.0021382751247327157
+SMOTENC original,Backdoor,proto,xns-idp,3,0.0021382751247327157
+SMOTENC original,Backdoor,proto,chaos,3,0.0021382751247327157
+SMOTENC original,Backdoor,proto,ipx-n-ip,3,0.0021382751247327157
+SMOTENC original,Backdoor,proto,ptp,3,0.0021382751247327157
+SMOTENC original,Backdoor,proto,merit-inp,3,0.0021382751247327157
+SMOTENC original,Backdoor,proto,snp,3,0.0021382751247327157
+SMOTENC original,Backdoor,proto,rsvp,2,0.0014255167498218105
+SMOTENC original,Backdoor,proto,xnet,2,0.0014255167498218105
+SMOTENC original,Backdoor,proto,nvp,2,0.0014255167498218105
+SMOTENC original,Backdoor,proto,cftp,2,0.0014255167498218105
+SMOTENC original,Backdoor,proto,stp,2,0.0014255167498218105
+SMOTENC original,Backdoor,proto,rdp,2,0.0014255167498218105
+SMOTENC original,Backdoor,proto,ddp,2,0.0014255167498218105
+SMOTENC original,Backdoor,proto,sccopmce,2,0.0014255167498218105
+SMOTENC original,Backdoor,proto,ttp,2,0.0014255167498218105
+SMOTENC original,Backdoor,proto,3pc,2,0.0014255167498218105
+SMOTENC original,Backdoor,proto,l2tp,2,0.0014255167498218105
+SMOTENC original,Backdoor,proto,visa,2,0.0014255167498218105
+SMOTENC original,Backdoor,proto,a/n,2,0.0014255167498218105
+SMOTENC original,Backdoor,proto,idpr,2,0.0014255167498218105
+SMOTENC original,Backdoor,proto,aris,1,0.0007127583749109052
+SMOTENC original,Backdoor,proto,mtp,1,0.0007127583749109052
+SMOTENC original,Backdoor,proto,i-nlsp,1,0.0007127583749109052
+SMOTENC original,Backdoor,proto,ddx,1,0.0007127583749109052
+SMOTENC original,Backdoor,proto,pgm,1,0.0007127583749109052
+SMOTENC original,Backdoor,proto,ipcv,1,0.0007127583749109052
+SMOTENC original,Backdoor,proto,netblt,1,0.0007127583749109052
+SMOTENC original,Backdoor,proto,qnx,1,0.0007127583749109052
+SMOTENC original,Backdoor,proto,prm,1,0.0007127583749109052
+SMOTENC original,Backdoor,proto,sat-mon,1,0.0007127583749109052
+SMOTENC original,Backdoor,proto,encap,1,0.0007127583749109052
+SMOTENC original,Backdoor,proto,wb-expak,1,0.0007127583749109052
+SMOTENC original,Backdoor,proto,bbn-rcc,1,0.0007127583749109052
+SMOTENC original,Backdoor,proto,vmtp,1,0.0007127583749109052
+SMOTENC original,Backdoor,proto,crtp,1,0.0007127583749109052
+SMOTENC original,Backdoor,proto,hmp,1,0.0007127583749109052
+SMOTENC original,Backdoor,proto,sep,1,0.0007127583749109052
+SMOTENC original,Backdoor,proto,isis,1,0.0007127583749109052
+SMOTENC original,Backdoor,proto,sm,1,0.0007127583749109052
+SMOTENC original,Backdoor,proto,nsfnet-igp,1,0.0007127583749109052
+SMOTENC original,Backdoor,proto,egp,1,0.0007127583749109052
+SMOTENC original,Backdoor,proto,micp,1,0.0007127583749109052
+SMOTENC original,Backdoor,proto,idpr-cmtp,1,0.0007127583749109052
+SMOTENC original,Backdoor,service,-,1347,0.9600855310049893
+SMOTENC original,Backdoor,service,http,56,0.03991446899501069
+SMOTENC original,Backdoor,state,INT,1122,0.7997148966500356
+SMOTENC original,Backdoor,state,FIN,201,0.14326443335709194
+SMOTENC original,Backdoor,state,REQ,40,0.02851033499643621
+SMOTENC original,Backdoor,state,CON,40,0.02851033499643621
+SMOTENC original,Shellcode,proto,tcp,469,0.5188053097345132
+SMOTENC original,Shellcode,proto,udp,435,0.4811946902654867
+SMOTENC original,Shellcode,service,-,904,1.0
+SMOTENC original,Shellcode,state,FIN,469,0.5188053097345132
+SMOTENC original,Shellcode,state,INT,435,0.4811946902654867
+SMOTENC original,Worms,proto,tcp,91,0.8425925925925926
+SMOTENC original,Worms,proto,udp,17,0.1574074074074074
+SMOTENC original,Worms,service,http,91,0.8425925925925926
+SMOTENC original,Worms,service,-,17,0.1574074074074074
+SMOTENC original,Worms,state,FIN,91,0.8425925925925926
+SMOTENC original,Worms,state,INT,17,0.1574074074074074
+SMOTENC audit repaired,Analysis,proto,unas,949,0.6017755231452124
+SMOTENC audit repaired,Analysis,proto,tcp,417,0.264426125554851
+SMOTENC audit repaired,Analysis,proto,ospf,50,0.03170577045022194
+SMOTENC audit repaired,Analysis,proto,egp,12,0.007609384908053266
+SMOTENC audit repaired,Analysis,proto,st2,8,0.0050729232720355105
+SMOTENC audit repaired,Analysis,proto,sctp,8,0.0050729232720355105
+SMOTENC audit repaired,Analysis,proto,any,8,0.0050729232720355105
+SMOTENC audit repaired,Analysis,proto,bbn-rcc,7,0.004438807863031071
+SMOTENC audit repaired,Analysis,proto,il,5,0.0031705770450221942
+SMOTENC audit repaired,Analysis,proto,ipv6,5,0.0031705770450221942
+SMOTENC audit repaired,Analysis,proto,fc,5,0.0031705770450221942
+SMOTENC audit repaired,Analysis,proto,idpr-cmtp,5,0.0031705770450221942
+SMOTENC audit repaired,Analysis,proto,emcon,5,0.0031705770450221942
+SMOTENC audit repaired,Analysis,proto,xns-idp,4,0.0025364616360177552
+SMOTENC audit repaired,Analysis,proto,rsvp,4,0.0025364616360177552
+SMOTENC audit repaired,Analysis,proto,leaf-2,4,0.0025364616360177552
+SMOTENC audit repaired,Analysis,proto,argus,4,0.0025364616360177552
+SMOTENC audit repaired,Analysis,proto,dcn,4,0.0025364616360177552
+SMOTENC audit repaired,Analysis,proto,cbt,3,0.0019023462270133164
+SMOTENC audit repaired,Analysis,proto,iso-tp4,3,0.0019023462270133164
+SMOTENC audit repaired,Analysis,proto,ib,3,0.0019023462270133164
+SMOTENC audit repaired,Analysis,proto,ipcv,3,0.0019023462270133164
+SMOTENC audit repaired,Analysis,proto,sat-expak,2,0.0012682308180088776
+SMOTENC audit repaired,Analysis,proto,ip,2,0.0012682308180088776
+SMOTENC audit repaired,Analysis,proto,snp,2,0.0012682308180088776
+SMOTENC audit repaired,Analysis,proto,wb-expak,2,0.0012682308180088776
+SMOTENC audit repaired,Analysis,proto,irtp,2,0.0012682308180088776
+SMOTENC audit repaired,Analysis,proto,compaq-peer,2,0.0012682308180088776
+SMOTENC audit repaired,Analysis,proto,prm,2,0.0012682308180088776
+SMOTENC audit repaired,Analysis,proto,netblt,2,0.0012682308180088776
+SMOTENC audit repaired,Analysis,proto,igp,2,0.0012682308180088776
+SMOTENC audit repaired,Analysis,proto,ipv6-route,2,0.0012682308180088776
+SMOTENC audit repaired,Analysis,proto,narp,2,0.0012682308180088776
+SMOTENC audit repaired,Analysis,proto,ipx-n-ip,2,0.0012682308180088776
+SMOTENC audit repaired,Analysis,proto,mfe-nsp,2,0.0012682308180088776
+SMOTENC audit repaired,Analysis,proto,trunk-2,2,0.0012682308180088776
+SMOTENC audit repaired,Analysis,proto,ddx,2,0.0012682308180088776
+SMOTENC audit repaired,Analysis,proto,iatp,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,trunk-1,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,chaos,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,ipcomp,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,crtp,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,uti,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,kryptolan,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,mux,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,pup,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,mtp,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,sat-mon,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,pim,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,wsn,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,stp,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,nvp,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,hmp,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,pvp,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,qnx,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,wb-mon,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,aris,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,sdrp,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,iplt,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,ttp,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,fire,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,vines,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,cphb,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,sun-nd,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,ipv6-opts,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,ipip,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,ggp,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,proto,gre,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,service,-,1160,0.735573874445149
+SMOTENC audit repaired,Analysis,service,http,416,0.2637920101458465
+SMOTENC audit repaired,Analysis,service,smtp,1,0.0006341154090044388
+SMOTENC audit repaired,Analysis,state,INT,1145,0.7260621433100825
+SMOTENC audit repaired,Analysis,state,FIN,417,0.264426125554851
+SMOTENC audit repaired,Analysis,state,REQ,15,0.009511731135066582
+SMOTENC audit repaired,Backdoor,proto,unas,813,0.579472558802566
+SMOTENC audit repaired,Backdoor,proto,tcp,201,0.14326443335709194
+SMOTENC audit repaired,Backdoor,proto,ospf,123,0.08766928011404133
+SMOTENC audit repaired,Backdoor,proto,sctp,38,0.0270848182466144
+SMOTENC audit repaired,Backdoor,proto,udp,22,0.015680684248039915
+SMOTENC audit repaired,Backdoor,proto,any,10,0.007127583749109052
+SMOTENC audit repaired,Backdoor,proto,pim,9,0.006414825374198147
+SMOTENC audit repaired,Backdoor,proto,ipcomp,8,0.005702066999287242
+SMOTENC audit repaired,Backdoor,proto,argus,7,0.004989308624376337
+SMOTENC audit repaired,Backdoor,proto,br-sat-mon,6,0.0042765502494654314
+SMOTENC audit repaired,Backdoor,proto,ggp,6,0.0042765502494654314
+SMOTENC audit repaired,Backdoor,proto,ipv6-route,6,0.0042765502494654314
+SMOTENC audit repaired,Backdoor,proto,swipe,6,0.0042765502494654314
+SMOTENC audit repaired,Backdoor,proto,cphb,5,0.003563791874554526
+SMOTENC audit repaired,Backdoor,proto,tp++,5,0.003563791874554526
+SMOTENC audit repaired,Backdoor,proto,ipv6,5,0.003563791874554526
+SMOTENC audit repaired,Backdoor,proto,pup,5,0.003563791874554526
+SMOTENC audit repaired,Backdoor,proto,ifmp,4,0.002851033499643621
+SMOTENC audit repaired,Backdoor,proto,compaq-peer,4,0.002851033499643621
+SMOTENC audit repaired,Backdoor,proto,sun-nd,4,0.002851033499643621
+SMOTENC audit repaired,Backdoor,proto,sps,4,0.002851033499643621
+SMOTENC audit repaired,Backdoor,proto,sdrp,4,0.002851033499643621
+SMOTENC audit repaired,Backdoor,proto,iatp,4,0.002851033499643621
+SMOTENC audit repaired,Backdoor,proto,uti,4,0.002851033499643621
+SMOTENC audit repaired,Backdoor,proto,wb-mon,4,0.002851033499643621
+SMOTENC audit repaired,Backdoor,proto,leaf-2,3,0.0021382751247327157
+SMOTENC audit repaired,Backdoor,proto,iplt,3,0.0021382751247327157
+SMOTENC audit repaired,Backdoor,proto,mobile,3,0.0021382751247327157
+SMOTENC audit repaired,Backdoor,proto,pvp,3,0.0021382751247327157
+SMOTENC audit repaired,Backdoor,proto,gmtp,3,0.0021382751247327157
+SMOTENC audit repaired,Backdoor,proto,kryptolan,3,0.0021382751247327157
+SMOTENC audit repaired,Backdoor,proto,emcon,3,0.0021382751247327157
+SMOTENC audit repaired,Backdoor,proto,gre,3,0.0021382751247327157
+SMOTENC audit repaired,Backdoor,proto,il,3,0.0021382751247327157
+SMOTENC audit repaired,Backdoor,proto,xns-idp,3,0.0021382751247327157
+SMOTENC audit repaired,Backdoor,proto,chaos,3,0.0021382751247327157
+SMOTENC audit repaired,Backdoor,proto,ipx-n-ip,3,0.0021382751247327157
+SMOTENC audit repaired,Backdoor,proto,ptp,3,0.0021382751247327157
+SMOTENC audit repaired,Backdoor,proto,merit-inp,3,0.0021382751247327157
+SMOTENC audit repaired,Backdoor,proto,snp,3,0.0021382751247327157
+SMOTENC audit repaired,Backdoor,proto,rsvp,2,0.0014255167498218105
+SMOTENC audit repaired,Backdoor,proto,xnet,2,0.0014255167498218105
+SMOTENC audit repaired,Backdoor,proto,nvp,2,0.0014255167498218105
+SMOTENC audit repaired,Backdoor,proto,cftp,2,0.0014255167498218105
+SMOTENC audit repaired,Backdoor,proto,stp,2,0.0014255167498218105
+SMOTENC audit repaired,Backdoor,proto,rdp,2,0.0014255167498218105
+SMOTENC audit repaired,Backdoor,proto,ddp,2,0.0014255167498218105
+SMOTENC audit repaired,Backdoor,proto,sccopmce,2,0.0014255167498218105
+SMOTENC audit repaired,Backdoor,proto,ttp,2,0.0014255167498218105
+SMOTENC audit repaired,Backdoor,proto,3pc,2,0.0014255167498218105
+SMOTENC audit repaired,Backdoor,proto,l2tp,2,0.0014255167498218105
+SMOTENC audit repaired,Backdoor,proto,visa,2,0.0014255167498218105
+SMOTENC audit repaired,Backdoor,proto,a/n,2,0.0014255167498218105
+SMOTENC audit repaired,Backdoor,proto,idpr,2,0.0014255167498218105
+SMOTENC audit repaired,Backdoor,proto,aris,1,0.0007127583749109052
+SMOTENC audit repaired,Backdoor,proto,mtp,1,0.0007127583749109052
+SMOTENC audit repaired,Backdoor,proto,i-nlsp,1,0.0007127583749109052
+SMOTENC audit repaired,Backdoor,proto,ddx,1,0.0007127583749109052
+SMOTENC audit repaired,Backdoor,proto,pgm,1,0.0007127583749109052
+SMOTENC audit repaired,Backdoor,proto,ipcv,1,0.0007127583749109052
+SMOTENC audit repaired,Backdoor,proto,netblt,1,0.0007127583749109052
+SMOTENC audit repaired,Backdoor,proto,qnx,1,0.0007127583749109052
+SMOTENC audit repaired,Backdoor,proto,prm,1,0.0007127583749109052
+SMOTENC audit repaired,Backdoor,proto,sat-mon,1,0.0007127583749109052
+SMOTENC audit repaired,Backdoor,proto,encap,1,0.0007127583749109052
+SMOTENC audit repaired,Backdoor,proto,wb-expak,1,0.0007127583749109052
+SMOTENC audit repaired,Backdoor,proto,bbn-rcc,1,0.0007127583749109052
+SMOTENC audit repaired,Backdoor,proto,vmtp,1,0.0007127583749109052
+SMOTENC audit repaired,Backdoor,proto,crtp,1,0.0007127583749109052
+SMOTENC audit repaired,Backdoor,proto,hmp,1,0.0007127583749109052
+SMOTENC audit repaired,Backdoor,proto,sep,1,0.0007127583749109052
+SMOTENC audit repaired,Backdoor,proto,isis,1,0.0007127583749109052
+SMOTENC audit repaired,Backdoor,proto,sm,1,0.0007127583749109052
+SMOTENC audit repaired,Backdoor,proto,nsfnet-igp,1,0.0007127583749109052
+SMOTENC audit repaired,Backdoor,proto,egp,1,0.0007127583749109052
+SMOTENC audit repaired,Backdoor,proto,micp,1,0.0007127583749109052
+SMOTENC audit repaired,Backdoor,proto,idpr-cmtp,1,0.0007127583749109052
+SMOTENC audit repaired,Backdoor,service,-,1347,0.9600855310049893
+SMOTENC audit repaired,Backdoor,service,http,56,0.03991446899501069
+SMOTENC audit repaired,Backdoor,state,INT,1122,0.7997148966500356
+SMOTENC audit repaired,Backdoor,state,FIN,201,0.14326443335709194
+SMOTENC audit repaired,Backdoor,state,REQ,40,0.02851033499643621
+SMOTENC audit repaired,Backdoor,state,CON,40,0.02851033499643621
+SMOTENC audit repaired,Shellcode,proto,tcp,469,0.5188053097345132
+SMOTENC audit repaired,Shellcode,proto,udp,435,0.4811946902654867
+SMOTENC audit repaired,Shellcode,service,-,904,1.0
+SMOTENC audit repaired,Shellcode,state,FIN,469,0.5188053097345132
+SMOTENC audit repaired,Shellcode,state,INT,435,0.4811946902654867
+SMOTENC audit repaired,Worms,proto,tcp,91,0.8425925925925926
+SMOTENC audit repaired,Worms,proto,udp,17,0.1574074074074074
+SMOTENC audit repaired,Worms,service,http,91,0.8425925925925926
+SMOTENC audit repaired,Worms,service,-,17,0.1574074074074074
+SMOTENC audit repaired,Worms,state,FIN,91,0.8425925925925926
+SMOTENC audit repaired,Worms,state,INT,17,0.1574074074074074

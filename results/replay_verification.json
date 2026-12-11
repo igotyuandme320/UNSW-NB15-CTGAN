@@ -1,0 +1,14 @@
+{
+  "saved_formal_model_reloaded": true,
+  "no_retraining": true,
+  "all_candidate_hashes_equal": true,
+  "accepted_and_raw_sample_values_exactly_equal": true,
+  "formal_model_hash_unchanged": true,
+  "candidate_files": {
+    "candidates_Backdoor.csv": "5459a64d11a3571c810b03df53bc94d6a32dcb96a7a74abceebcd59d8a8023fd",
+    "candidates_Worms.csv": "4c108bd7bd860eb4a82adcbd4c6990d827c81a253cc40e9b14e4a1f07bbc8100",
+    "candidates_Shellcode.csv": "5a55e33d44b8c4dbabf4c6c47b9e523e84aacc0cb40106fe25a2c7882e8af376",
+    "candidates_Analysis.csv": "4047935d08e0cd38a3349f5ed2a195ef9fe7dccea8caba92875cfed465aa15de"
+  },
+  "note": "Original measured sampling timing and canonical samples restored after replay; CSV flag dtype formatting may differ."
+}

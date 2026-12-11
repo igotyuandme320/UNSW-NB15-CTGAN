@@ -1,0 +1,641 @@
+method,attack_cat,feature,quantile,value,rows
+Real training,Analysis,spkts,0.0,1.0,1577
+Real training,Analysis,spkts,0.01,2.0,1577
+Real training,Analysis,spkts,0.25,2.0,1577
+Real training,Analysis,spkts,0.5,2.0,1577
+Real training,Analysis,spkts,0.75,10.0,1577
+Real training,Analysis,spkts,0.95,12.0,1577
+Real training,Analysis,spkts,0.99,54.0,1577
+Real training,Analysis,spkts,1.0,250.0,1577
+Real training,Analysis,dpkts,0.0,0.0,1577
+Real training,Analysis,dpkts,0.01,0.0,1577
+Real training,Analysis,dpkts,0.25,0.0,1577
+Real training,Analysis,dpkts,0.5,0.0,1577
+Real training,Analysis,dpkts,0.75,8.0,1577
+Real training,Analysis,dpkts,0.95,10.0,1577
+Real training,Analysis,dpkts,0.99,16.0,1577
+Real training,Analysis,dpkts,1.0,24.0,1577
+Real training,Analysis,sbytes,0.0,60.0,1577
+Real training,Analysis,sbytes,0.01,180.0,1577
+Real training,Analysis,sbytes,0.25,200.0,1577
+Real training,Analysis,sbytes,0.5,200.0,1577
+Real training,Analysis,sbytes,0.75,808.0,1577
+Real training,Analysis,sbytes,0.95,920.0,1577
+Real training,Analysis,sbytes,0.99,11348.480000000018,1577
+Real training,Analysis,sbytes,1.0,248562.0,1577
+Real training,Analysis,dbytes,0.0,0.0,1577
+Real training,Analysis,dbytes,0.01,0.0,1577
+Real training,Analysis,dbytes,0.25,0.0,1577
+Real training,Analysis,dbytes,0.5,0.0,1577
+Real training,Analysis,dbytes,0.75,1070.0,1577
+Real training,Analysis,dbytes,0.95,1326.3999999999996,1577
+Real training,Analysis,dbytes,0.99,1471.2800000000002,1577
+Real training,Analysis,dbytes,1.0,14384.0,1577
+Real training,Backdoor,spkts,0.0,1.0,1403
+Real training,Backdoor,spkts,0.01,2.0,1403
+Real training,Backdoor,spkts,0.25,2.0,1403
+Real training,Backdoor,spkts,0.5,2.0,1403
+Real training,Backdoor,spkts,0.75,4.0,1403
+Real training,Backdoor,spkts,0.95,28.0,1403
+Real training,Backdoor,spkts,0.99,81.96000000000004,1403
+Real training,Backdoor,spkts,1.0,250.0,1403
+Real training,Backdoor,dpkts,0.0,0.0,1403
+Real training,Backdoor,dpkts,0.01,0.0,1403
+Real training,Backdoor,dpkts,0.25,0.0,1403
+Real training,Backdoor,dpkts,0.5,0.0,1403
+Real training,Backdoor,dpkts,0.75,0.0,1403
+Real training,Backdoor,dpkts,0.95,8.0,1403
+Real training,Backdoor,dpkts,0.99,18.0,1403
+Real training,Backdoor,dpkts,1.0,48.0,1403
+Real training,Backdoor,sbytes,0.0,60.0,1403
+Real training,Backdoor,sbytes,0.01,76.0,1403
+Real training,Backdoor,sbytes,0.25,200.0,1403
+Real training,Backdoor,sbytes,0.5,200.0,1403
+Real training,Backdoor,sbytes,0.75,364.0,1403
+Real training,Backdoor,sbytes,0.95,3434.3999999999705,1403
+Real training,Backdoor,sbytes,0.99,19040.0,1403
+Real training,Backdoor,sbytes,1.0,248562.0,1403
+Real training,Backdoor,dbytes,0.0,0.0,1403
+Real training,Backdoor,dbytes,0.01,0.0,1403
+Real training,Backdoor,dbytes,0.25,0.0,1403
+Real training,Backdoor,dbytes,0.5,0.0,1403
+Real training,Backdoor,dbytes,0.75,0.0,1403
+Real training,Backdoor,dbytes,0.95,564.0,1403
+Real training,Backdoor,dbytes,0.99,7556.280000000007,1403
+Real training,Backdoor,dbytes,1.0,43418.0,1403
+Real training,Shellcode,spkts,0.0,2.0,904
+Real training,Shellcode,spkts,0.01,2.0,904
+Real training,Shellcode,spkts,0.25,2.0,904
+Real training,Shellcode,spkts,0.5,2.0,904
+Real training,Shellcode,spkts,0.75,10.0,904
+Real training,Shellcode,spkts,0.95,10.0,904
+Real training,Shellcode,spkts,0.99,10.0,904
+Real training,Shellcode,spkts,1.0,10.0,904
+Real training,Shellcode,dpkts,0.0,0.0,904
+Real training,Shellcode,dpkts,0.01,0.0,904
+Real training,Shellcode,dpkts,0.25,0.0,904
+Real training,Shellcode,dpkts,0.5,0.0,904
+Real training,Shellcode,dpkts,0.75,6.0,904
+Real training,Shellcode,dpkts,0.95,8.0,904
+Real training,Shellcode,dpkts,0.99,8.0,904
+Real training,Shellcode,dpkts,1.0,8.0,904
+Real training,Shellcode,sbytes,0.0,102.0,904
+Real training,Shellcode,sbytes,0.01,112.0,904
+Real training,Shellcode,sbytes,0.25,246.0,904
+Real training,Shellcode,sbytes,0.5,536.0,904
+Real training,Shellcode,sbytes,0.75,697.0,904
+Real training,Shellcode,sbytes,0.95,1078.0,904
+Real training,Shellcode,sbytes,0.99,1474.0,904
+Real training,Shellcode,sbytes,1.0,1862.0,904
+Real training,Shellcode,dbytes,0.0,0.0,904
+Real training,Shellcode,dbytes,0.01,0.0,904
+Real training,Shellcode,dbytes,0.25,0.0,904
+Real training,Shellcode,dbytes,0.5,0.0,904
+Real training,Shellcode,dbytes,0.75,268.0,904
+Real training,Shellcode,dbytes,0.95,354.0,904
+Real training,Shellcode,dbytes,0.99,354.0,904
+Real training,Shellcode,dbytes,1.0,354.0,904
+Real training,Worms,spkts,0.0,2.0,108
+Real training,Worms,spkts,0.01,2.0,108
+Real training,Worms,spkts,0.25,10.0,108
+Real training,Worms,spkts,0.5,10.0,108
+Real training,Worms,spkts,0.75,10.0,108
+Real training,Worms,spkts,0.95,67.29999999999998,108
+Real training,Worms,spkts,0.99,114.0,108
+Real training,Worms,spkts,1.0,116.0,108
+Real training,Worms,dpkts,0.0,0.0,108
+Real training,Worms,dpkts,0.01,0.0,108
+Real training,Worms,dpkts,0.25,6.0,108
+Real training,Worms,dpkts,0.5,6.0,108
+Real training,Worms,dpkts,0.75,8.0,108
+Real training,Worms,dpkts,0.95,370.0,108
+Real training,Worms,dpkts,0.99,693.4399999999999,108
+Real training,Worms,dpkts,1.0,698.0,108
+Real training,Worms,sbytes,0.0,92.0,108
+Real training,Worms,sbytes,0.01,92.0,108
+Real training,Worms,sbytes,0.25,1292.0,108
+Real training,Worms,sbytes,0.5,1302.0,108
+Real training,Worms,sbytes,0.75,1481.0,108
+Real training,Worms,sbytes,0.95,5153.3,108
+Real training,Worms,sbytes,0.99,8682.0,108
+Real training,Worms,sbytes,1.0,78481.0,108
+Real training,Worms,dbytes,0.0,0.0,108
+Real training,Worms,dbytes,0.01,0.0,108
+Real training,Worms,dbytes,0.25,268.0,108
+Real training,Worms,dbytes,0.5,268.0,108
+Real training,Worms,dbytes,0.75,354.0,108
+Real training,Worms,dbytes,0.95,482324.6,108
+Real training,Worms,dbytes,0.99,915082.57,108
+Real training,Worms,dbytes,1.0,915302.0,108
+CTGAN before,Analysis,spkts,0.0,-3.0,1577
+CTGAN before,Analysis,spkts,0.01,-1.0,1577
+CTGAN before,Analysis,spkts,0.25,4.0,1577
+CTGAN before,Analysis,spkts,0.5,6.0,1577
+CTGAN before,Analysis,spkts,0.75,9.0,1577
+CTGAN before,Analysis,spkts,0.95,54.0,1577
+CTGAN before,Analysis,spkts,0.99,77.48000000000002,1577
+CTGAN before,Analysis,spkts,1.0,469.0,1577
+CTGAN before,Analysis,dpkts,0.0,0.0,1577
+CTGAN before,Analysis,dpkts,0.01,0.0,1577
+CTGAN before,Analysis,dpkts,0.25,0.0,1577
+CTGAN before,Analysis,dpkts,0.5,1.0,1577
+CTGAN before,Analysis,dpkts,0.75,10.0,1577
+CTGAN before,Analysis,dpkts,0.95,26.0,1577
+CTGAN before,Analysis,dpkts,0.99,51.0,1577
+CTGAN before,Analysis,dpkts,1.0,321.0,1577
+CTGAN before,Analysis,sbytes,0.0,-858.0,1577
+CTGAN before,Analysis,sbytes,0.01,-458.12,1577
+CTGAN before,Analysis,sbytes,0.25,133.0,1577
+CTGAN before,Analysis,sbytes,0.5,410.0,1577
+CTGAN before,Analysis,sbytes,0.75,730.0,1577
+CTGAN before,Analysis,sbytes,0.95,9241.999999999789,1577
+CTGAN before,Analysis,sbytes,0.99,44180.24000000003,1577
+CTGAN before,Analysis,sbytes,1.0,173659.0,1577
+CTGAN before,Analysis,dbytes,0.0,-762.0,1577
+CTGAN before,Analysis,dbytes,0.01,-504.08,1577
+CTGAN before,Analysis,dbytes,0.25,72.0,1577
+CTGAN before,Analysis,dbytes,0.5,331.0,1577
+CTGAN before,Analysis,dbytes,0.75,612.0,1577
+CTGAN before,Analysis,dbytes,0.95,1252.399999999995,1577
+CTGAN before,Analysis,dbytes,0.99,7806.96,1577
+CTGAN before,Analysis,dbytes,1.0,528554.0,1577
+CTGAN before,Backdoor,spkts,0.0,-4.0,1403
+CTGAN before,Backdoor,spkts,0.01,-2.0,1403
+CTGAN before,Backdoor,spkts,0.25,3.0,1403
+CTGAN before,Backdoor,spkts,0.5,6.0,1403
+CTGAN before,Backdoor,spkts,0.75,9.0,1403
+CTGAN before,Backdoor,spkts,0.95,51.899999999999864,1403
+CTGAN before,Backdoor,spkts,0.99,68.96000000000004,1403
+CTGAN before,Backdoor,spkts,1.0,460.0,1403
+CTGAN before,Backdoor,dpkts,0.0,0.0,1403
+CTGAN before,Backdoor,dpkts,0.01,0.0,1403
+CTGAN before,Backdoor,dpkts,0.25,0.0,1403
+CTGAN before,Backdoor,dpkts,0.5,0.0,1403
+CTGAN before,Backdoor,dpkts,0.75,9.0,1403
+CTGAN before,Backdoor,dpkts,0.95,27.0,1403
+CTGAN before,Backdoor,dpkts,0.99,54.98000000000002,1403
+CTGAN before,Backdoor,dpkts,1.0,307.0,1403
+CTGAN before,Backdoor,sbytes,0.0,-595.0,1403
+CTGAN before,Backdoor,sbytes,0.01,-368.98,1403
+CTGAN before,Backdoor,sbytes,0.25,256.5,1403
+CTGAN before,Backdoor,sbytes,0.5,540.0,1403
+CTGAN before,Backdoor,sbytes,0.75,849.0,1403
+CTGAN before,Backdoor,sbytes,0.95,2092.5999999999804,1403
+CTGAN before,Backdoor,sbytes,0.99,47769.30000000004,1403
+CTGAN before,Backdoor,sbytes,1.0,231735.0,1403
+CTGAN before,Backdoor,dbytes,0.0,-1106.0,1403
+CTGAN before,Backdoor,dbytes,0.01,-502.78000000000003,1403
+CTGAN before,Backdoor,dbytes,0.25,87.0,1403
+CTGAN before,Backdoor,dbytes,0.5,346.0,1403
+CTGAN before,Backdoor,dbytes,0.75,660.5,1403
+CTGAN before,Backdoor,dbytes,0.95,1097.299999999999,1403
+CTGAN before,Backdoor,dbytes,0.99,6551.42,1403
+CTGAN before,Backdoor,dbytes,1.0,618512.0,1403
+CTGAN before,Shellcode,spkts,0.0,0.0,346
+CTGAN before,Shellcode,spkts,0.01,1.0,346
+CTGAN before,Shellcode,spkts,0.25,7.0,346
+CTGAN before,Shellcode,spkts,0.5,16.5,346
+CTGAN before,Shellcode,spkts,0.75,52.0,346
+CTGAN before,Shellcode,spkts,0.95,70.75,346
+CTGAN before,Shellcode,spkts,0.99,126.30000000000007,346
+CTGAN before,Shellcode,spkts,1.0,481.0,346
+CTGAN before,Shellcode,dpkts,0.0,0.0,346
+CTGAN before,Shellcode,dpkts,0.01,0.0,346
+CTGAN before,Shellcode,dpkts,0.25,7.0,346
+CTGAN before,Shellcode,dpkts,0.5,9.0,346
+CTGAN before,Shellcode,dpkts,0.75,11.0,346
+CTGAN before,Shellcode,dpkts,0.95,45.75,346
+CTGAN before,Shellcode,dpkts,0.99,148.85000000000053,346
+CTGAN before,Shellcode,dpkts,1.0,292.0,346
+CTGAN before,Shellcode,sbytes,0.0,-479.0,346
+CTGAN before,Shellcode,sbytes,0.01,-391.75,346
+CTGAN before,Shellcode,sbytes,0.25,355.25,346
+CTGAN before,Shellcode,sbytes,0.5,708.0,346
+CTGAN before,Shellcode,sbytes,0.75,1620.0,346
+CTGAN before,Shellcode,sbytes,0.95,43964.0,346
+CTGAN before,Shellcode,sbytes,0.99,146227.30000000005,346
+CTGAN before,Shellcode,sbytes,1.0,170796.0,346
+CTGAN before,Shellcode,dbytes,0.0,-579.0,346
+CTGAN before,Shellcode,dbytes,0.01,-330.09999999999997,346
+CTGAN before,Shellcode,dbytes,0.25,218.5,346
+CTGAN before,Shellcode,dbytes,0.5,432.0,346
+CTGAN before,Shellcode,dbytes,0.75,810.5,346
+CTGAN before,Shellcode,dbytes,0.95,1889.0,346
+CTGAN before,Shellcode,dbytes,0.99,9089.650000000003,346
+CTGAN before,Shellcode,dbytes,1.0,435195.0,346
+CTGAN before,Worms,spkts,0.0,5.0,18
+CTGAN before,Worms,spkts,0.01,5.17,18
+CTGAN before,Worms,spkts,0.25,8.0,18
+CTGAN before,Worms,spkts,0.5,10.0,18
+CTGAN before,Worms,spkts,0.75,34.75,18
+CTGAN before,Worms,spkts,0.95,47.04999999999999,18
+CTGAN before,Worms,spkts,0.99,51.80999999999999,18
+CTGAN before,Worms,spkts,1.0,53.0,18
+CTGAN before,Worms,dpkts,0.0,0.0,18
+CTGAN before,Worms,dpkts,0.01,0.8500000000000001,18
+CTGAN before,Worms,dpkts,0.25,9.0,18
+CTGAN before,Worms,dpkts,0.5,11.0,18
+CTGAN before,Worms,dpkts,0.75,20.25,18
+CTGAN before,Worms,dpkts,0.95,36.34999999999999,18
+CTGAN before,Worms,dpkts,0.99,42.469999999999985,18
+CTGAN before,Worms,dpkts,1.0,44.0,18
+CTGAN before,Worms,sbytes,0.0,-106.0,18
+CTGAN before,Worms,sbytes,0.01,-63.16,18
+CTGAN before,Worms,sbytes,0.25,695.0,18
+CTGAN before,Worms,sbytes,0.5,892.0,18
+CTGAN before,Worms,sbytes,0.75,1186.0,18
+CTGAN before,Worms,sbytes,0.95,6535.299999999951,18
+CTGAN before,Worms,sbytes,0.99,29928.65999999994,18
+CTGAN before,Worms,sbytes,1.0,35777.0,18
+CTGAN before,Worms,dbytes,0.0,-111.0,18
+CTGAN before,Worms,dbytes,0.01,-95.87,18
+CTGAN before,Worms,dbytes,0.25,458.75,18
+CTGAN before,Worms,dbytes,0.5,758.5,18
+CTGAN before,Worms,dbytes,0.75,1117.75,18
+CTGAN before,Worms,dbytes,0.95,33205.04999999977,18
+CTGAN before,Worms,dbytes,0.99,144879.4099999997,18
+CTGAN before,Worms,dbytes,1.0,172798.0,18
+CTGAN after,Analysis,spkts,0.0,0.0,1577
+CTGAN after,Analysis,spkts,0.01,0.0,1577
+CTGAN after,Analysis,spkts,0.25,4.0,1577
+CTGAN after,Analysis,spkts,0.5,6.0,1577
+CTGAN after,Analysis,spkts,0.75,9.0,1577
+CTGAN after,Analysis,spkts,0.95,54.0,1577
+CTGAN after,Analysis,spkts,0.99,77.48000000000002,1577
+CTGAN after,Analysis,spkts,1.0,469.0,1577
+CTGAN after,Analysis,dpkts,0.0,0.0,1577
+CTGAN after,Analysis,dpkts,0.01,0.0,1577
+CTGAN after,Analysis,dpkts,0.25,0.0,1577
+CTGAN after,Analysis,dpkts,0.5,1.0,1577
+CTGAN after,Analysis,dpkts,0.75,10.0,1577
+CTGAN after,Analysis,dpkts,0.95,26.0,1577
+CTGAN after,Analysis,dpkts,0.99,51.0,1577
+CTGAN after,Analysis,dpkts,1.0,321.0,1577
+CTGAN after,Analysis,sbytes,0.0,0.0,1577
+CTGAN after,Analysis,sbytes,0.01,0.0,1577
+CTGAN after,Analysis,sbytes,0.25,133.0,1577
+CTGAN after,Analysis,sbytes,0.5,410.0,1577
+CTGAN after,Analysis,sbytes,0.75,730.0,1577
+CTGAN after,Analysis,sbytes,0.95,9241.999999999789,1577
+CTGAN after,Analysis,sbytes,0.99,44180.24000000003,1577
+CTGAN after,Analysis,sbytes,1.0,173659.0,1577
+CTGAN after,Analysis,dbytes,0.0,0.0,1577
+CTGAN after,Analysis,dbytes,0.01,0.0,1577
+CTGAN after,Analysis,dbytes,0.25,72.0,1577
+CTGAN after,Analysis,dbytes,0.5,331.0,1577
+CTGAN after,Analysis,dbytes,0.75,612.0,1577
+CTGAN after,Analysis,dbytes,0.95,1252.399999999995,1577
+CTGAN after,Analysis,dbytes,0.99,7806.96,1577
+CTGAN after,Analysis,dbytes,1.0,528554.0,1577
+CTGAN after,Backdoor,spkts,0.0,0.0,1403
+CTGAN after,Backdoor,spkts,0.01,0.0,1403
+CTGAN after,Backdoor,spkts,0.25,3.0,1403
+CTGAN after,Backdoor,spkts,0.5,6.0,1403
+CTGAN after,Backdoor,spkts,0.75,9.0,1403
+CTGAN after,Backdoor,spkts,0.95,51.899999999999864,1403
+CTGAN after,Backdoor,spkts,0.99,68.96000000000004,1403
+CTGAN after,Backdoor,spkts,1.0,460.0,1403
+CTGAN after,Backdoor,dpkts,0.0,0.0,1403
+CTGAN after,Backdoor,dpkts,0.01,0.0,1403
+CTGAN after,Backdoor,dpkts,0.25,0.0,1403
+CTGAN after,Backdoor,dpkts,0.5,0.0,1403
+CTGAN after,Backdoor,dpkts,0.75,9.0,1403
+CTGAN after,Backdoor,dpkts,0.95,27.0,1403
+CTGAN after,Backdoor,dpkts,0.99,54.98000000000002,1403
+CTGAN after,Backdoor,dpkts,1.0,307.0,1403
+CTGAN after,Backdoor,sbytes,0.0,0.0,1403
+CTGAN after,Backdoor,sbytes,0.01,0.0,1403
+CTGAN after,Backdoor,sbytes,0.25,256.5,1403
+CTGAN after,Backdoor,sbytes,0.5,540.0,1403
+CTGAN after,Backdoor,sbytes,0.75,849.0,1403
+CTGAN after,Backdoor,sbytes,0.95,2092.5999999999804,1403
+CTGAN after,Backdoor,sbytes,0.99,47769.30000000004,1403
+CTGAN after,Backdoor,sbytes,1.0,231735.0,1403
+CTGAN after,Backdoor,dbytes,0.0,0.0,1403
+CTGAN after,Backdoor,dbytes,0.01,0.0,1403
+CTGAN after,Backdoor,dbytes,0.25,87.0,1403
+CTGAN after,Backdoor,dbytes,0.5,346.0,1403
+CTGAN after,Backdoor,dbytes,0.75,660.5,1403
+CTGAN after,Backdoor,dbytes,0.95,1097.299999999999,1403
+CTGAN after,Backdoor,dbytes,0.99,6551.42,1403
+CTGAN after,Backdoor,dbytes,1.0,618512.0,1403
+CTGAN after,Shellcode,spkts,0.0,0.0,346
+CTGAN after,Shellcode,spkts,0.01,1.0,346
+CTGAN after,Shellcode,spkts,0.25,7.0,346
+CTGAN after,Shellcode,spkts,0.5,16.5,346
+CTGAN after,Shellcode,spkts,0.75,52.0,346
+CTGAN after,Shellcode,spkts,0.95,70.75,346
+CTGAN after,Shellcode,spkts,0.99,126.30000000000007,346
+CTGAN after,Shellcode,spkts,1.0,481.0,346
+CTGAN after,Shellcode,dpkts,0.0,0.0,346
+CTGAN after,Shellcode,dpkts,0.01,0.0,346
+CTGAN after,Shellcode,dpkts,0.25,7.0,346
+CTGAN after,Shellcode,dpkts,0.5,9.0,346
+CTGAN after,Shellcode,dpkts,0.75,11.0,346
+CTGAN after,Shellcode,dpkts,0.95,45.75,346
+CTGAN after,Shellcode,dpkts,0.99,148.85000000000053,346
+CTGAN after,Shellcode,dpkts,1.0,292.0,346
+CTGAN after,Shellcode,sbytes,0.0,0.0,346
+CTGAN after,Shellcode,sbytes,0.01,0.0,346
+CTGAN after,Shellcode,sbytes,0.25,355.25,346
+CTGAN after,Shellcode,sbytes,0.5,708.0,346
+CTGAN after,Shellcode,sbytes,0.75,1620.0,346
+CTGAN after,Shellcode,sbytes,0.95,43964.0,346
+CTGAN after,Shellcode,sbytes,0.99,146227.30000000005,346
+CTGAN after,Shellcode,sbytes,1.0,170796.0,346
+CTGAN after,Shellcode,dbytes,0.0,0.0,346
+CTGAN after,Shellcode,dbytes,0.01,0.0,346
+CTGAN after,Shellcode,dbytes,0.25,218.5,346
+CTGAN after,Shellcode,dbytes,0.5,432.0,346
+CTGAN after,Shellcode,dbytes,0.75,810.5,346
+CTGAN after,Shellcode,dbytes,0.95,1889.0,346
+CTGAN after,Shellcode,dbytes,0.99,9089.650000000003,346
+CTGAN after,Shellcode,dbytes,1.0,435195.0,346
+CTGAN after,Worms,spkts,0.0,5.0,18
+CTGAN after,Worms,spkts,0.01,5.17,18
+CTGAN after,Worms,spkts,0.25,8.0,18
+CTGAN after,Worms,spkts,0.5,10.0,18
+CTGAN after,Worms,spkts,0.75,34.75,18
+CTGAN after,Worms,spkts,0.95,47.04999999999999,18
+CTGAN after,Worms,spkts,0.99,51.80999999999999,18
+CTGAN after,Worms,spkts,1.0,53.0,18
+CTGAN after,Worms,dpkts,0.0,0.0,18
+CTGAN after,Worms,dpkts,0.01,0.8500000000000001,18
+CTGAN after,Worms,dpkts,0.25,9.0,18
+CTGAN after,Worms,dpkts,0.5,11.0,18
+CTGAN after,Worms,dpkts,0.75,20.25,18
+CTGAN after,Worms,dpkts,0.95,36.34999999999999,18
+CTGAN after,Worms,dpkts,0.99,42.469999999999985,18
+CTGAN after,Worms,dpkts,1.0,44.0,18
+CTGAN after,Worms,sbytes,0.0,0.0,18
+CTGAN after,Worms,sbytes,0.01,24.82,18
+CTGAN after,Worms,sbytes,0.25,695.0,18
+CTGAN after,Worms,sbytes,0.5,892.0,18
+CTGAN after,Worms,sbytes,0.75,1186.0,18
+CTGAN after,Worms,sbytes,0.95,6535.299999999951,18
+CTGAN after,Worms,sbytes,0.99,29928.65999999994,18
+CTGAN after,Worms,sbytes,1.0,35777.0,18
+CTGAN after,Worms,dbytes,0.0,0.0,18
+CTGAN after,Worms,dbytes,0.01,0.0,18
+CTGAN after,Worms,dbytes,0.25,458.75,18
+CTGAN after,Worms,dbytes,0.5,758.5,18
+CTGAN after,Worms,dbytes,0.75,1117.75,18
+CTGAN after,Worms,dbytes,0.95,33205.04999999977,18
+CTGAN after,Worms,dbytes,0.99,144879.4099999997,18
+CTGAN after,Worms,dbytes,1.0,172798.0,18
+SMOTENC original,Analysis,spkts,0.0,1.1262537827926131,1577
+SMOTENC original,Analysis,spkts,0.01,2.0,1577
+SMOTENC original,Analysis,spkts,0.25,2.0,1577
+SMOTENC original,Analysis,spkts,0.5,2.0,1577
+SMOTENC original,Analysis,spkts,0.75,10.0,1577
+SMOTENC original,Analysis,spkts,0.95,11.996992186360142,1577
+SMOTENC original,Analysis,spkts,0.99,58.99707332194491,1577
+SMOTENC original,Analysis,spkts,1.0,235.040628837614,1577
+SMOTENC original,Analysis,dpkts,0.0,0.0,1577
+SMOTENC original,Analysis,dpkts,0.01,0.0,1577
+SMOTENC original,Analysis,dpkts,0.25,0.0,1577
+SMOTENC original,Analysis,dpkts,0.5,0.0,1577
+SMOTENC original,Analysis,dpkts,0.75,8.0,1577
+SMOTENC original,Analysis,dpkts,0.95,10.0,1577
+SMOTENC original,Analysis,dpkts,0.99,14.198296821483012,1577
+SMOTENC original,Analysis,dpkts,1.0,22.38277068514746,1577
+SMOTENC original,Analysis,sbytes,0.0,77.67552959096611,1577
+SMOTENC original,Analysis,sbytes,0.01,180.0,1577
+SMOTENC original,Analysis,sbytes,0.25,200.0,1577
+SMOTENC original,Analysis,sbytes,0.5,200.0,1577
+SMOTENC original,Analysis,sbytes,0.75,808.3138440726361,1577
+SMOTENC original,Analysis,sbytes,0.95,920.7999999999993,1577
+SMOTENC original,Analysis,sbytes,0.99,14315.288243546294,1577
+SMOTENC original,Analysis,sbytes,1.0,232677.43890040877,1577
+SMOTENC original,Analysis,dbytes,0.0,0.0,1577
+SMOTENC original,Analysis,dbytes,0.01,0.0,1577
+SMOTENC original,Analysis,dbytes,0.25,0.0,1577
+SMOTENC original,Analysis,dbytes,0.5,0.0,1577
+SMOTENC original,Analysis,dbytes,0.75,1067.244375572967,1577
+SMOTENC original,Analysis,dbytes,0.95,1306.6476598719612,1577
+SMOTENC original,Analysis,dbytes,0.99,1462.8309366600033,1577
+SMOTENC original,Analysis,dbytes,1.0,10781.453975729386,1577
+SMOTENC original,Backdoor,spkts,0.0,1.0,1403
+SMOTENC original,Backdoor,spkts,0.01,2.0,1403
+SMOTENC original,Backdoor,spkts,0.25,2.0,1403
+SMOTENC original,Backdoor,spkts,0.5,2.0,1403
+SMOTENC original,Backdoor,spkts,0.75,4.0,1403
+SMOTENC original,Backdoor,spkts,0.95,40.0,1403
+SMOTENC original,Backdoor,spkts,0.99,73.56235944564875,1403
+SMOTENC original,Backdoor,spkts,1.0,223.88191567887,1403
+SMOTENC original,Backdoor,dpkts,0.0,0.0,1403
+SMOTENC original,Backdoor,dpkts,0.01,0.0,1403
+SMOTENC original,Backdoor,dpkts,0.25,0.0,1403
+SMOTENC original,Backdoor,dpkts,0.5,0.0,1403
+SMOTENC original,Backdoor,dpkts,0.75,0.0,1403
+SMOTENC original,Backdoor,dpkts,0.95,8.732376728093419,1403
+SMOTENC original,Backdoor,dpkts,0.99,16.39332826575738,1403
+SMOTENC original,Backdoor,dpkts,1.0,47.33261377167008,1403
+SMOTENC original,Backdoor,sbytes,0.0,60.0,1403
+SMOTENC original,Backdoor,sbytes,0.01,76.0,1403
+SMOTENC original,Backdoor,sbytes,0.25,200.0,1403
+SMOTENC original,Backdoor,sbytes,0.5,200.0,1403
+SMOTENC original,Backdoor,sbytes,0.75,364.0,1403
+SMOTENC original,Backdoor,sbytes,0.95,4713.13793710245,1403
+SMOTENC original,Backdoor,sbytes,0.99,19182.059552064853,1403
+SMOTENC original,Backdoor,sbytes,1.0,220828.594517928,1403
+SMOTENC original,Backdoor,dbytes,0.0,0.0,1403
+SMOTENC original,Backdoor,dbytes,0.01,0.0,1403
+SMOTENC original,Backdoor,dbytes,0.25,0.0,1403
+SMOTENC original,Backdoor,dbytes,0.5,0.0,1403
+SMOTENC original,Backdoor,dbytes,0.75,0.0,1403
+SMOTENC original,Backdoor,dbytes,0.95,564.0,1403
+SMOTENC original,Backdoor,dbytes,0.99,3511.249969756596,1403
+SMOTENC original,Backdoor,dbytes,1.0,43353.2373194273,1403
+SMOTENC original,Shellcode,spkts,0.0,2.0,904
+SMOTENC original,Shellcode,spkts,0.01,2.0,904
+SMOTENC original,Shellcode,spkts,0.25,2.0,904
+SMOTENC original,Shellcode,spkts,0.5,10.0,904
+SMOTENC original,Shellcode,spkts,0.75,10.0,904
+SMOTENC original,Shellcode,spkts,0.95,10.0,904
+SMOTENC original,Shellcode,spkts,0.99,10.0,904
+SMOTENC original,Shellcode,spkts,1.0,10.0,904
+SMOTENC original,Shellcode,dpkts,0.0,0.0,904
+SMOTENC original,Shellcode,dpkts,0.01,0.0,904
+SMOTENC original,Shellcode,dpkts,0.25,0.0,904
+SMOTENC original,Shellcode,dpkts,0.5,6.0,904
+SMOTENC original,Shellcode,dpkts,0.75,6.15037042571841,904
+SMOTENC original,Shellcode,dpkts,0.95,8.0,904
+SMOTENC original,Shellcode,dpkts,0.99,8.0,904
+SMOTENC original,Shellcode,dpkts,1.0,8.0,904
+SMOTENC original,Shellcode,sbytes,0.0,102.0,904
+SMOTENC original,Shellcode,sbytes,0.01,112.1030074139515,904
+SMOTENC original,Shellcode,sbytes,0.25,247.09437116074514,904
+SMOTENC original,Shellcode,sbytes,0.5,575.2526839241036,904
+SMOTENC original,Shellcode,sbytes,0.75,710.3770688456682,904
+SMOTENC original,Shellcode,sbytes,0.95,1012.9304099908076,904
+SMOTENC original,Shellcode,sbytes,0.99,1463.6500024278773,904
+SMOTENC original,Shellcode,sbytes,1.0,1862.0,904
+SMOTENC original,Shellcode,dbytes,0.0,0.0,904
+SMOTENC original,Shellcode,dbytes,0.01,0.0,904
+SMOTENC original,Shellcode,dbytes,0.25,0.0,904
+SMOTENC original,Shellcode,dbytes,0.5,268.0,904
+SMOTENC original,Shellcode,dbytes,0.75,274.46592830589134,904
+SMOTENC original,Shellcode,dbytes,0.95,354.0,904
+SMOTENC original,Shellcode,dbytes,0.99,354.0,904
+SMOTENC original,Shellcode,dbytes,1.0,354.0,904
+SMOTENC original,Worms,spkts,0.0,2.0,108
+SMOTENC original,Worms,spkts,0.01,2.0,108
+SMOTENC original,Worms,spkts,0.25,10.0,108
+SMOTENC original,Worms,spkts,0.5,10.0,108
+SMOTENC original,Worms,spkts,0.75,10.0,108
+SMOTENC original,Worms,spkts,0.95,66.0,108
+SMOTENC original,Worms,spkts,0.99,67.93625145738238,108
+SMOTENC original,Worms,spkts,1.0,73.46533512826292,108
+SMOTENC original,Worms,dpkts,0.0,0.0,108
+SMOTENC original,Worms,dpkts,0.01,0.0,108
+SMOTENC original,Worms,dpkts,0.25,6.0,108
+SMOTENC original,Worms,dpkts,0.5,6.378016151830706,108
+SMOTENC original,Worms,dpkts,0.75,8.0,108
+SMOTENC original,Worms,dpkts,0.95,360.1052779463372,108
+SMOTENC original,Worms,dpkts,0.99,369.89083374665915,108
+SMOTENC original,Worms,dpkts,1.0,415.8802448387671,108
+SMOTENC original,Worms,sbytes,0.0,92.0,108
+SMOTENC original,Worms,sbytes,0.01,92.0,108
+SMOTENC original,Worms,sbytes,0.25,1250.3583583005257,108
+SMOTENC original,Worms,sbytes,0.5,1299.1934126043598,108
+SMOTENC original,Worms,sbytes,0.75,1960.5885596282583,108
+SMOTENC original,Worms,sbytes,0.95,3224.3121345879335,108
+SMOTENC original,Worms,sbytes,0.99,9512.553563012574,108
+SMOTENC original,Worms,sbytes,1.0,47226.182895962775,108
+SMOTENC original,Worms,dbytes,0.0,0.0,108
+SMOTENC original,Worms,dbytes,0.01,0.0,108
+SMOTENC original,Worms,dbytes,0.25,268.0,108
+SMOTENC original,Worms,dbytes,0.5,284.2546945287195,108
+SMOTENC original,Worms,dbytes,0.75,354.0,108
+SMOTENC original,Worms,dbytes,0.95,481901.11846761045,108
+SMOTENC original,Worms,dbytes,0.99,482313.1760908708,108
+SMOTENC original,Worms,dbytes,1.0,552283.8629001594,108
+SMOTENC audit repaired,Analysis,spkts,0.0,1.0,1577
+SMOTENC audit repaired,Analysis,spkts,0.01,2.0,1577
+SMOTENC audit repaired,Analysis,spkts,0.25,2.0,1577
+SMOTENC audit repaired,Analysis,spkts,0.5,2.0,1577
+SMOTENC audit repaired,Analysis,spkts,0.75,10.0,1577
+SMOTENC audit repaired,Analysis,spkts,0.95,12.0,1577
+SMOTENC audit repaired,Analysis,spkts,0.99,59.0,1577
+SMOTENC audit repaired,Analysis,spkts,1.0,235.0,1577
+SMOTENC audit repaired,Analysis,dpkts,0.0,0.0,1577
+SMOTENC audit repaired,Analysis,dpkts,0.01,0.0,1577
+SMOTENC audit repaired,Analysis,dpkts,0.25,0.0,1577
+SMOTENC audit repaired,Analysis,dpkts,0.5,0.0,1577
+SMOTENC audit repaired,Analysis,dpkts,0.75,8.0,1577
+SMOTENC audit repaired,Analysis,dpkts,0.95,10.0,1577
+SMOTENC audit repaired,Analysis,dpkts,0.99,14.0,1577
+SMOTENC audit repaired,Analysis,dpkts,1.0,22.0,1577
+SMOTENC audit repaired,Analysis,sbytes,0.0,78.0,1577
+SMOTENC audit repaired,Analysis,sbytes,0.01,180.0,1577
+SMOTENC audit repaired,Analysis,sbytes,0.25,200.0,1577
+SMOTENC audit repaired,Analysis,sbytes,0.5,200.0,1577
+SMOTENC audit repaired,Analysis,sbytes,0.75,808.0,1577
+SMOTENC audit repaired,Analysis,sbytes,0.95,920.7999999999993,1577
+SMOTENC audit repaired,Analysis,sbytes,0.99,14315.200000000004,1577
+SMOTENC audit repaired,Analysis,sbytes,1.0,232677.0,1577
+SMOTENC audit repaired,Analysis,dbytes,0.0,0.0,1577
+SMOTENC audit repaired,Analysis,dbytes,0.01,0.0,1577
+SMOTENC audit repaired,Analysis,dbytes,0.25,0.0,1577
+SMOTENC audit repaired,Analysis,dbytes,0.5,0.0,1577
+SMOTENC audit repaired,Analysis,dbytes,0.75,1067.0,1577
+SMOTENC audit repaired,Analysis,dbytes,0.95,1306.5999999999995,1577
+SMOTENC audit repaired,Analysis,dbytes,0.99,1462.8400000000001,1577
+SMOTENC audit repaired,Analysis,dbytes,1.0,10781.0,1577
+SMOTENC audit repaired,Backdoor,spkts,0.0,1.0,1403
+SMOTENC audit repaired,Backdoor,spkts,0.01,2.0,1403
+SMOTENC audit repaired,Backdoor,spkts,0.25,2.0,1403
+SMOTENC audit repaired,Backdoor,spkts,0.5,2.0,1403
+SMOTENC audit repaired,Backdoor,spkts,0.75,4.0,1403
+SMOTENC audit repaired,Backdoor,spkts,0.95,40.0,1403
+SMOTENC audit repaired,Backdoor,spkts,0.99,73.98000000000002,1403
+SMOTENC audit repaired,Backdoor,spkts,1.0,224.0,1403
+SMOTENC audit repaired,Backdoor,dpkts,0.0,0.0,1403
+SMOTENC audit repaired,Backdoor,dpkts,0.01,0.0,1403
+SMOTENC audit repaired,Backdoor,dpkts,0.25,0.0,1403
+SMOTENC audit repaired,Backdoor,dpkts,0.5,0.0,1403
+SMOTENC audit repaired,Backdoor,dpkts,0.75,0.0,1403
+SMOTENC audit repaired,Backdoor,dpkts,0.95,9.0,1403
+SMOTENC audit repaired,Backdoor,dpkts,0.99,16.0,1403
+SMOTENC audit repaired,Backdoor,dpkts,1.0,47.0,1403
+SMOTENC audit repaired,Backdoor,sbytes,0.0,60.0,1403
+SMOTENC audit repaired,Backdoor,sbytes,0.01,76.0,1403
+SMOTENC audit repaired,Backdoor,sbytes,0.25,200.0,1403
+SMOTENC audit repaired,Backdoor,sbytes,0.5,200.0,1403
+SMOTENC audit repaired,Backdoor,sbytes,0.75,364.0,1403
+SMOTENC audit repaired,Backdoor,sbytes,0.95,4712.899999999989,1403
+SMOTENC audit repaired,Backdoor,sbytes,0.99,19182.060000000005,1403
+SMOTENC audit repaired,Backdoor,sbytes,1.0,220829.0,1403
+SMOTENC audit repaired,Backdoor,dbytes,0.0,0.0,1403
+SMOTENC audit repaired,Backdoor,dbytes,0.01,0.0,1403
+SMOTENC audit repaired,Backdoor,dbytes,0.25,0.0,1403
+SMOTENC audit repaired,Backdoor,dbytes,0.5,0.0,1403
+SMOTENC audit repaired,Backdoor,dbytes,0.75,0.0,1403
+SMOTENC audit repaired,Backdoor,dbytes,0.95,564.0,1403
+SMOTENC audit repaired,Backdoor,dbytes,0.99,3511.3800000000024,1403
+SMOTENC audit repaired,Backdoor,dbytes,1.0,43353.0,1403
+SMOTENC audit repaired,Shellcode,spkts,0.0,2.0,904
+SMOTENC audit repaired,Shellcode,spkts,0.01,2.0,904
+SMOTENC audit repaired,Shellcode,spkts,0.25,2.0,904
+SMOTENC audit repaired,Shellcode,spkts,0.5,10.0,904
+SMOTENC audit repaired,Shellcode,spkts,0.75,10.0,904
+SMOTENC audit repaired,Shellcode,spkts,0.95,10.0,904
+SMOTENC audit repaired,Shellcode,spkts,0.99,10.0,904
+SMOTENC audit repaired,Shellcode,spkts,1.0,10.0,904
+SMOTENC audit repaired,Shellcode,dpkts,0.0,0.0,904
+SMOTENC audit repaired,Shellcode,dpkts,0.01,0.0,904
+SMOTENC audit repaired,Shellcode,dpkts,0.25,0.0,904
+SMOTENC audit repaired,Shellcode,dpkts,0.5,6.0,904
+SMOTENC audit repaired,Shellcode,dpkts,0.75,6.0,904
+SMOTENC audit repaired,Shellcode,dpkts,0.95,8.0,904
+SMOTENC audit repaired,Shellcode,dpkts,0.99,8.0,904
+SMOTENC audit repaired,Shellcode,dpkts,1.0,8.0,904
+SMOTENC audit repaired,Shellcode,sbytes,0.0,102.0,904
+SMOTENC audit repaired,Shellcode,sbytes,0.01,112.03,904
+SMOTENC audit repaired,Shellcode,sbytes,0.25,246.75,904
+SMOTENC audit repaired,Shellcode,sbytes,0.5,575.5,904
+SMOTENC audit repaired,Shellcode,sbytes,0.75,710.25,904
+SMOTENC audit repaired,Shellcode,sbytes,0.95,1012.6499999999992,904
+SMOTENC audit repaired,Shellcode,sbytes,0.99,1463.91,904
+SMOTENC audit repaired,Shellcode,sbytes,1.0,1862.0,904
+SMOTENC audit repaired,Shellcode,dbytes,0.0,0.0,904
+SMOTENC audit repaired,Shellcode,dbytes,0.01,0.0,904
+SMOTENC audit repaired,Shellcode,dbytes,0.25,0.0,904
+SMOTENC audit repaired,Shellcode,dbytes,0.5,268.0,904
+SMOTENC audit repaired,Shellcode,dbytes,0.75,274.25,904
+SMOTENC audit repaired,Shellcode,dbytes,0.95,354.0,904
+SMOTENC audit repaired,Shellcode,dbytes,0.99,354.0,904
+SMOTENC audit repaired,Shellcode,dbytes,1.0,354.0,904
+SMOTENC audit repaired,Worms,spkts,0.0,2.0,108
+SMOTENC audit repaired,Worms,spkts,0.01,2.0,108
+SMOTENC audit repaired,Worms,spkts,0.25,10.0,108
+SMOTENC audit repaired,Worms,spkts,0.5,10.0,108
+SMOTENC audit repaired,Worms,spkts,0.75,10.0,108
+SMOTENC audit repaired,Worms,spkts,0.95,66.0,108
+SMOTENC audit repaired,Worms,spkts,0.99,68.0,108
+SMOTENC audit repaired,Worms,spkts,1.0,73.0,108
+SMOTENC audit repaired,Worms,dpkts,0.0,0.0,108
+SMOTENC audit repaired,Worms,dpkts,0.01,0.0,108
+SMOTENC audit repaired,Worms,dpkts,0.25,6.0,108
+SMOTENC audit repaired,Worms,dpkts,0.5,6.0,108
+SMOTENC audit repaired,Worms,dpkts,0.75,8.0,108
+SMOTENC audit repaired,Worms,dpkts,0.95,360.0,108
+SMOTENC audit repaired,Worms,dpkts,0.99,369.86,108
+SMOTENC audit repaired,Worms,dpkts,1.0,416.0,108
+SMOTENC audit repaired,Worms,sbytes,0.0,92.0,108
+SMOTENC audit repaired,Worms,sbytes,0.01,92.0,108
+SMOTENC audit repaired,Worms,sbytes,0.25,1250.25,108
+SMOTENC audit repaired,Worms,sbytes,0.5,1299.0,108
+SMOTENC audit repaired,Worms,sbytes,0.75,1961.0,108
+SMOTENC audit repaired,Worms,sbytes,0.95,3224.3999999999996,108
+SMOTENC audit repaired,Worms,sbytes,0.99,9512.779999999952,108
+SMOTENC audit repaired,Worms,sbytes,1.0,47226.0,108
+SMOTENC audit repaired,Worms,dbytes,0.0,0.0,108
+SMOTENC audit repaired,Worms,dbytes,0.01,0.0,108
+SMOTENC audit repaired,Worms,dbytes,0.25,268.0,108
+SMOTENC audit repaired,Worms,dbytes,0.5,284.0,108
+SMOTENC audit repaired,Worms,dbytes,0.75,354.0,108
+SMOTENC audit repaired,Worms,dbytes,0.95,481901.1,108
+SMOTENC audit repaired,Worms,dbytes,0.99,482312.92,108
+SMOTENC audit repaired,Worms,dbytes,1.0,552284.0,108
