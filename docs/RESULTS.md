@@ -1,6 +1,12 @@
 # Member B: measured CTGAN experiment
 
-**Quota status: PARTIAL, fixed candidate caps reached.** The formal model completed all 50 epochs. Actual accepted synthetic rows: **3344**, requested: 3992, shortfall: **648**. Counts (accepted/requested): Analysis 1577/1577, Backdoor 1403/1403, Shellcode 346/904, Worms 18/108. The evaluated augmented set has **143518 rows**. No caps were raised, labels reassigned or training rows copied to fill missing quotas. Thus the requested equal-quota CTGAN/SMOTENC comparison was not fully achieved; reported scores evaluate the actual underfilled CTGAN augmentation and cannot establish a matched-augmentation-budget advantage.
+**Quota status: complete.** The formal model completed all 50 epochs. Actual accepted synthetic rows: **3992**, requested: 3992, shortfall: **0**. Counts (accepted/requested): Analysis 1577/1577, Backdoor 1403/1403, Shellcode 904/904, Worms 108/108. The evaluated augmented set has **144166 rows**. All four requested quotas are complete, so CTGAN and SMOTENC now have the same augmentation counts. Generated classes were never reassigned and training rows were never copied to fill quotas.
+
+## Sampling correction and provenance
+
+Version 1 is superseded and preserved under `archive/v1/` and the immutable `member-c-handoff-v1` Release. CTGAN 0.12.1's named-condition helper indexed its zero-filled matrix-start array instead of its conditional-start array. On this fitted model the attack-class block starts at 161, while v1 activated positions in the protocol block. The training sampler used the correct conditional offsets, so its original 50-epoch fitted model was retained unchanged. Version 2 uses a small, tested generation-only adapter and regenerates all four classes with seed 42. It does not relabel outputs or alter fitted weights. Regression tests reproduce the upstream failure and verify the fix, including unchanged training conditions. See `results/conditioning_bug_reproduction.json`, `results/conditioning_audit.json` and `src/test_conditioning.py`.
+
+After the offset correction, the initial 20,000-candidate Worms cap yielded 69 actual Worms records. Before the final sampling pass the minimum candidate cap was registered as 100,000 to complete the user's requested quotas. This change was based on actual generated label counts, not validation scores. The model, its seed, RF and quality rules were unchanged. `results/sampling_protocol_v2.json` records this continuation; diagnostic intermediate outputs are retained locally.
 
 ## Fixed method (English)
 
@@ -19,24 +25,24 @@ All values below are percent; target-four F1 is an unweighted mean across Analys
 | Original | 82.295902 | 63.959900 | 53.777385 | 55.645812 | 80.749256 | 2.160678 | 29.179935 |
 | Class Weight | 79.278869 | 60.986078 | 57.890650 | 57.302570 | 80.716053 | 2.342464 | 29.741391 |
 | SMOTENC | 81.257998 | 58.534215 | 55.931310 | 55.020304 | 80.399705 | 2.228829 | 28.416104 |
-| CTGAN | 82.469360 | 63.708860 | 54.212296 | 55.929378 | 80.994712 | 2.134701 | 29.347267 |
+| CTGAN | 82.506327 | 66.071658 | 54.713320 | 56.715702 | 80.829679 | 2.137765 | 31.940328 |
 
-Actual training sizes (the CTGAN augmentation amount differs from SMOTENC):
+Actual training sizes:
 
 | method | training_rows | generated_rows | quota_status |
 |---|---|---|---|
 | Original | 140174 | 0 | not_applicable |
 | Class Weight | 140174 | 0 | not_applicable |
 | SMOTENC | 144166 | 3992 | complete |
-| CTGAN | 143518 | 3344 | partial_cap_reached |
+| CTGAN | 144166 | 3992 | complete |
 
 CTGAN minus each baseline, computed before rounding (percentage points):
 
 | baseline | ctgan_macro_f1 | baseline_macro_f1 | macro_f1_delta_percentage_points | target_four_f1_delta_percentage_points |
 |---|---|---|---|---|
-| Original | 0.559294 | 0.556458 | 0.283566 | 0.167331 |
-| Class Weight | 0.559294 | 0.573026 | -1.373191 | -0.394125 |
-| SMOTENC | 0.559294 | 0.550203 | 0.909074 | 0.931163 |
+| Original | 0.567157 | 0.556458 | 1.069890 | 2.760392 |
+| Class Weight | 0.567157 | 0.573026 | -0.586867 | 2.198937 |
+| SMOTENC | 0.567157 | 0.550203 | 1.695398 | 3.524224 |
 
 ## Target classes
 
@@ -56,55 +62,55 @@ Precision, recall and F1 below are percent. Hits are confusion-matrix diagonal c
 | SMOTENC | Backdoor | 9.100642 | 24.781341 | 13.312451 | 85 | 343.000000 |
 | SMOTENC | Shellcode | 57.333333 | 75.109170 | 65.028355 | 172 | 229.000000 |
 | SMOTENC | Worms | 22.222222 | 9.090909 | 12.903226 | 2 | 22.000000 |
-| CTGAN | Analysis | 59.375000 | 13.475177 | 21.965318 | 57 | 423.000000 |
-| CTGAN | Backdoor | 20.524017 | 13.702624 | 16.433566 | 47 | 343.000000 |
-| CTGAN | Shellcode | 65.800866 | 66.375546 | 66.086957 | 152 | 229.000000 |
-| CTGAN | Worms | 22.222222 | 9.090909 | 12.903226 | 2 | 22.000000 |
+| CTGAN | Analysis | 62.921348 | 13.238771 | 21.875000 | 56 | 423.000000 |
+| CTGAN | Backdoor | 25.257732 | 14.285714 | 18.249534 | 49 | 343.000000 |
+| CTGAN | Shellcode | 68.888889 | 67.685590 | 68.281938 | 155 | 229.000000 |
+| CTGAN | Worms | 33.333333 | 13.636364 | 19.354839 | 3 | 22.000000 |
 
 Per-class changes (percentage points):
 
 | attack_cat | baseline | precision_delta_pp | recall_delta_pp | f1_delta_pp |
 |---|---|---|---|---|
-| Analysis | Original | -1.494565 | 0.236407 | 0.217745 |
-| Analysis | Class Weight | 37.321768 | -0.236407 | 5.055697 |
-| Analysis | SMOTENC | 35.065608 | -7.328605 | -0.455064 |
-| Backdoor | Original | -2.975983 | 0.000000 | -0.877667 |
-| Backdoor | Class Weight | 12.214980 | -19.533528 | 3.139106 |
-| Backdoor | SMOTENC | 11.423375 | -11.078717 | 3.121115 |
-| Shellcode | Original | 0.467532 | 2.183406 | 1.329247 |
-| Shellcode | Class Weight | 4.036160 | 2.183406 | 3.131924 |
-| Shellcode | SMOTENC | 8.467532 | -8.733624 | 1.058601 |
-| Worms | Original | 0.000000 | 0.000000 | 0.000000 |
-| Worms | Class Weight | -22.222222 | -9.090909 | -12.903226 |
-| Worms | SMOTENC | 0.000000 | 0.000000 | 0.000000 |
+| Analysis | Original | 2.051783 | 0.000000 | 0.127427 |
+| Analysis | Class Weight | 40.868116 | -0.472813 | 4.965379 |
+| Analysis | SMOTENC | 38.611956 | -7.565012 | -0.545382 |
+| Backdoor | Original | 1.757732 | 0.583090 | 0.938301 |
+| Backdoor | Class Weight | 16.948694 | -18.950437 | 4.955074 |
+| Backdoor | SMOTENC | 16.157090 | -10.495627 | 4.937083 |
+| Shellcode | Original | 3.555556 | 3.493450 | 3.524229 |
+| Shellcode | Class Weight | 7.124183 | 3.493450 | 5.326906 |
+| Shellcode | SMOTENC | 11.555556 | -7.423581 | 3.253583 |
+| Worms | Original | 11.111111 | 4.545455 | 6.451613 |
+| Worms | Class Weight | -11.111111 | -4.545455 | -6.451613 |
+| Worms | SMOTENC | 11.111111 | 4.545455 | 6.451613 |
 
 ## Sampling and quality
 
-Actual conditional-label hit rates were Analysis 1.2659%, Backdoor 1.5620%, Shellcode 0.3827%, Worms 0.0900%. Among accepted records, 96.7703% had raw semantic-bound violations requiring repair. These are substantial generator-quality limitations despite zero final nonfinite/illegal/integer violations. Low conditional fidelity caused the Shellcode/Worms shortfalls. Distribution mismatches and substantial postprocessing limit how much the extra rows can represent their intended classes. The small target-four F1 change is an observation from this one run, not evidence that these quality issues caused a particular score change.
+Actual conditional-label hit rates were Analysis 9.2778%, Backdoor 11.3143%, Shellcode 2.1091%, Worms 0.3688%. Among accepted records, 96.4930% had raw semantic-bound violations requiring repair. These remain substantial generator-quality limitations despite zero final nonfinite/illegal/integer violations. Distribution mismatches and substantial postprocessing limit sample representativeness. Metric changes are observations from one fixed run; quality checks do not establish the cause of a particular score change.
 
 | attack_cat | quota | candidate_cap | candidates | label_hits | wrong_label_rejected | invalid_rejected | repaired_valid_candidates | valid_surplus_not_used | accepted | shortfall | seconds |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Analysis | 1577 | 157700 | 126000 | 1595 | 124405 | 0 | 1530 | 18 | 1577 | 0 | 10.600002 |
-| Backdoor | 1403 | 140300 | 92000 | 1437 | 90563 | 0 | 1402 | 34 | 1403 | 0 | 7.710279 |
-| Shellcode | 904 | 90400 | 90400 | 346 | 90054 | 0 | 337 | 0 | 346 | 558 | 7.654640 |
-| Worms | 108 | 20000 | 20000 | 18 | 19982 | 0 | 17 | 0 | 18 | 90 | 1.730533 |
+| Analysis | 1577 | 157700 | 18000 | 1670 | 16330 | 0 | 1599 | 93 | 1577 | 0 | 1.654318 |
+| Backdoor | 1403 | 140300 | 14000 | 1584 | 12416 | 0 | 1535 | 181 | 1403 | 0 | 1.108951 |
+| Shellcode | 904 | 100000 | 44000 | 928 | 43072 | 0 | 898 | 24 | 904 | 0 | 3.439237 |
+| Worms | 108 | 100000 | 32000 | 118 | 31882 | 0 | 112 | 10 | 108 | 0 | 2.525561 |
 
 Quality checks use the same rules for both methods and only 42 input columns for duplication/matching. The all-label-matched candidate stage includes records before any repair/rejection; the paired before/after stages correspond to the final accepted records. `synthetic_duplicate_rows_all` counts all members of within-class duplicate groups; `synthetic_duplicate_excess` counts the excess copies; the across-all-classes column additionally detects duplicates crossing class labels. Every raw candidate, including actual wrong-label outputs, is retained locally in `local/full/candidates_*.csv`; wrong labels are counted in `sampling.json` and excluded. SMOTENC's original exported samples were audited without changing A's baseline. Applying the same repairs to SMOTENC is an audit-only comparison, not a fourth rerun of A's RF.
 
 | method | stage | attack_cat | rows | missing_cells | missing_rows | nonfinite_numeric_cells | nonfinite_numeric_rows | illegal_category_cells | illegal_category_rows | negative_packet_byte_cells | negative_packet_byte_rows | negative_numeric_rows | semantic_bounds_violation_cells | semantic_bounds_violation_rows | empirical_outside_training_range_cells | empirical_outside_training_range_rows | noninteger_cells | noninteger_rows | synthetic_duplicate_rows_all | synthetic_duplicate_excess | synthetic_duplicate_rows_across_all_classes | real_training_exact_matches | real_training_exact_match_fraction | derived_label_mismatch_rows |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| CTGAN | all_label_matched_candidates_before_repair | Analysis | 1595 | 0 | 0 | 0 | 0 | 0 | 0 | 582 | 512 | 1530 | 7548 | 1530 | 7685 | 1537 | 0 | 0 | 0 | 0 | 0 | 0 | 0.000000 | 0 |
-| CTGAN | all_label_matched_candidates_before_repair | Backdoor | 1437 | 0 | 0 | 0 | 0 | 0 | 0 | 442 | 375 | 1402 | 6983 | 1402 | 7136 | 1406 | 0 | 0 | 0 | 0 | 0 | 0 | 0.000000 | 0 |
-| CTGAN | all_label_matched_candidates_before_repair | Shellcode | 346 | 0 | 0 | 0 | 0 | 0 | 0 | 64 | 56 | 337 | 1082 | 337 | 1139 | 338 | 0 | 0 | 0 | 0 | 0 | 0 | 0.000000 | 0 |
-| CTGAN | all_label_matched_candidates_before_repair | Worms | 18 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 3 | 17 | 51 | 17 | 54 | 18 | 0 | 0 | 0 | 0 | 0 | 0 | 0.000000 | 0 |
-| CTGAN | before_repair_paired_to_accepted | Analysis | 1577 | 0 | 0 | 0 | 0 | 0 | 0 | 576 | 507 | 1513 | 7470 | 1513 | 7605 | 1520 | 0 | 0 | 0 | 0 | 0 | 0 | 0.000000 | 0 |
-| CTGAN | before_repair_paired_to_accepted | Backdoor | 1403 | 0 | 0 | 0 | 0 | 0 | 0 | 429 | 363 | 1369 | 6808 | 1369 | 6958 | 1373 | 0 | 0 | 0 | 0 | 0 | 0 | 0.000000 | 0 |
-| CTGAN | before_repair_paired_to_accepted | Shellcode | 346 | 0 | 0 | 0 | 0 | 0 | 0 | 64 | 56 | 337 | 1082 | 337 | 1139 | 338 | 0 | 0 | 0 | 0 | 0 | 0 | 0.000000 | 0 |
-| CTGAN | before_repair_paired_to_accepted | Worms | 18 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 3 | 17 | 51 | 17 | 54 | 18 | 0 | 0 | 0 | 0 | 0 | 0 | 0.000000 | 0 |
-| CTGAN | after_repair_evaluated | Analysis | 1577 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 415 | 390 | 0 | 0 | 0 | 0 | 0 | 0 | 0.000000 | 0 |
-| CTGAN | after_repair_evaluated | Backdoor | 1403 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 323 | 293 | 0 | 0 | 0 | 0 | 0 | 0 | 0.000000 | 0 |
-| CTGAN | after_repair_evaluated | Shellcode | 346 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 84 | 76 | 0 | 0 | 0 | 0 | 0 | 0 | 0.000000 | 0 |
-| CTGAN | after_repair_evaluated | Worms | 18 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0.000000 | 0 |
+| CTGAN | all_label_matched_candidates_before_repair | Analysis | 1670 | 0 | 0 | 0 | 0 | 0 | 0 | 826 | 679 | 1599 | 8552 | 1599 | 8724 | 1607 | 0 | 0 | 0 | 0 | 0 | 0 | 0.000000 | 0 |
+| CTGAN | all_label_matched_candidates_before_repair | Backdoor | 1584 | 0 | 0 | 0 | 0 | 0 | 0 | 668 | 546 | 1535 | 8043 | 1535 | 8187 | 1538 | 0 | 0 | 0 | 0 | 0 | 0 | 0.000000 | 0 |
+| CTGAN | all_label_matched_candidates_before_repair | Shellcode | 928 | 0 | 0 | 0 | 0 | 0 | 0 | 148 | 135 | 898 | 3098 | 898 | 3251 | 905 | 0 | 0 | 0 | 0 | 0 | 0 | 0.000000 | 0 |
+| CTGAN | all_label_matched_candidates_before_repair | Worms | 118 | 0 | 0 | 0 | 0 | 0 | 0 | 13 | 13 | 112 | 379 | 112 | 389 | 112 | 0 | 0 | 0 | 0 | 0 | 0 | 0.000000 | 0 |
+| CTGAN | before_repair_paired_to_accepted | Analysis | 1577 | 0 | 0 | 0 | 0 | 0 | 0 | 784 | 647 | 1514 | 8091 | 1514 | 8258 | 1522 | 0 | 0 | 0 | 0 | 0 | 0 | 0.000000 | 0 |
+| CTGAN | before_repair_paired_to_accepted | Backdoor | 1403 | 0 | 0 | 0 | 0 | 0 | 0 | 585 | 480 | 1360 | 7093 | 1360 | 7220 | 1363 | 0 | 0 | 0 | 0 | 0 | 0 | 0.000000 | 0 |
+| CTGAN | before_repair_paired_to_accepted | Shellcode | 904 | 0 | 0 | 0 | 0 | 0 | 0 | 140 | 128 | 875 | 3002 | 875 | 3155 | 882 | 0 | 0 | 0 | 0 | 0 | 0 | 0.000000 | 0 |
+| CTGAN | before_repair_paired_to_accepted | Worms | 108 | 0 | 0 | 0 | 0 | 0 | 0 | 11 | 11 | 103 | 348 | 103 | 358 | 103 | 0 | 0 | 0 | 0 | 0 | 0 | 0.000000 | 0 |
+| CTGAN | after_repair_evaluated | Analysis | 1577 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 494 | 453 | 0 | 0 | 0 | 0 | 0 | 0 | 0.000000 | 0 |
+| CTGAN | after_repair_evaluated | Backdoor | 1403 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 383 | 346 | 0 | 0 | 0 | 0 | 0 | 0 | 0.000000 | 0 |
+| CTGAN | after_repair_evaluated | Shellcode | 904 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 221 | 206 | 0 | 0 | 0 | 0 | 0 | 0 | 0.000000 | 0 |
+| CTGAN | after_repair_evaluated | Worms | 108 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 13 | 13 | 0 | 0 | 0 | 0 | 0 | 0 | 0.000000 | 0 |
 | SMOTENC | original_evaluated_by_A | Analysis | 1577 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 6523 | 1112 | 260 | 188 | 273 | 0 | 0.000000 | 0 |
 | SMOTENC | original_evaluated_by_A | Backdoor | 1403 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4957 | 1062 | 151 | 110 | 166 | 0 | 0.000000 | 0 |
 | SMOTENC | original_evaluated_by_A | Shellcode | 904 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4490 | 880 | 10 | 5 | 10 | 0 | 0.000000 | 0 |
@@ -129,11 +135,11 @@ Python 3.12.10, PyTorch 2.8.0, device `mps`, 8 CPU threads. Package lock and act
 | stage | seconds |
 |---|---|
 | gan_training_seconds | 1009.681863 |
-| sampling_seconds | 27.776049 |
-| quality_seconds | 2.163314 |
-| transform_seconds | 0.162454 |
-| rf_training_seconds | 18.834289 |
-| prediction_seconds | 0.046676 |
+| sampling_seconds | 8.797777 |
+| quality_seconds | 1.793120 |
+| transform_seconds | 0.162302 |
+| rf_training_seconds | 19.279318 |
+| prediction_seconds | 0.048829 |
 
 ## Local row-level delivery
 

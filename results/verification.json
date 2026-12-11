@@ -1,23 +1,23 @@
 {
   "verified": true,
   "formal_epochs": 50,
-  "quota_complete": false,
+  "quota_complete": true,
   "shortfalls": {
     "Analysis": 0,
     "Backdoor": 0,
-    "Shellcode": 558,
-    "Worms": 90
+    "Shellcode": 0,
+    "Worms": 0
   },
   "synthetic_shape": [
-    3344,
+    3992,
     44
   ],
   "augmented_shape": [
-    143518,
+    144166,
     44
   ],
   "validation_predictions": 35167,
-  "artifact_hashes_verified": 82,
+  "artifact_hashes_verified": 74,
   "original_order_and_actual_counts_verified": true,
   "note": "PASS verifies actual delivery; it does not imply requested quotas were reached."
 }

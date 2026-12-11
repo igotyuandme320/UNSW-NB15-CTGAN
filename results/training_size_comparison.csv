@@ -2,4 +2,4 @@ method,training_rows,generated_rows,quota_status
 Original,140174,0,not_applicable
 Class Weight,140174,0,not_applicable
 SMOTENC,144166,3992,complete
-CTGAN,143518,3344,partial_cap_reached
+CTGAN,144166,3992,complete

@@ -1,0 +1,53 @@
+{
+  "adapter": "conditional-offset-v1",
+  "category_cardinalities": [
+    133,
+    13,
+    9,
+    4,
+    2,
+    10
+  ],
+  "conditional_starts": [
+    0,
+    133,
+    146,
+    155,
+    159,
+    161
+  ],
+  "upstream_matrix_starts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "training_sampler_modified": false,
+  "generated_labels_reassigned": false,
+  "upstream_source": "https://github.com/sdv-dev/CTGAN/blob/v0.12.1/ctgan/data_sampler.py",
+  "target_conditions": [
+    {
+      "attack_cat": "Analysis",
+      "expected_active_index": 163,
+      "actual_active_index": 163
+    },
+    {
+      "attack_cat": "Backdoor",
+      "expected_active_index": 162,
+      "actual_active_index": 162
+    },
+    {
+      "attack_cat": "Shellcode",
+      "expected_active_index": 165,
+      "actual_active_index": 165
+    },
+    {
+      "attack_cat": "Worms",
+      "expected_active_index": 169,
+      "actual_active_index": 169
+    }
+  ],
+  "model_sha256": "69e25e838123a5ab25b1b21b5713f7694171c4e2db822b5d3bcf81364ec4d57f"
+}

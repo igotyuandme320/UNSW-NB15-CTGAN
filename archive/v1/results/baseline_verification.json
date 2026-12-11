@@ -1,0 +1,32 @@
+[
+  {
+    "method": "Original",
+    "predictions_rows": 35167,
+    "validation_row_order_verified": true,
+    "comparison_table_verified": true,
+    "saved_summary_verified": true,
+    "confusion_matrix_verified": true,
+    "per_class_metrics_verified": true,
+    "macro_f1_percent": 55.64581236279499
+  },
+  {
+    "method": "Class Weight",
+    "predictions_rows": 35167,
+    "validation_row_order_verified": true,
+    "comparison_table_verified": true,
+    "saved_summary_verified": true,
+    "confusion_matrix_verified": true,
+    "per_class_metrics_verified": true,
+    "macro_f1_percent": 57.30256958418879
+  },
+  {
+    "method": "SMOTENC",
+    "predictions_rows": 35167,
+    "validation_row_order_verified": true,
+    "comparison_table_verified": true,
+    "saved_summary_verified": true,
+    "confusion_matrix_verified": true,
+    "per_class_metrics_verified": true,
+    "macro_f1_percent": 55.020304420279956
+  }
+]

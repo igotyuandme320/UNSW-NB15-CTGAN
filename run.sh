@@ -10,8 +10,9 @@ UV_HTTP_TIMEOUT=60 UV_LINK_MODE=copy uv pip install --python .venv/bin/python --
 mkdir -p local/logs
 .venv/bin/python -u src/prepare.py --archive "$archive" 2>&1 | tee local/logs/prepare.log
 .venv/bin/python -u src/critical_checks.py 2>&1 | tee local/logs/critical_checks.log
-.venv/bin/python -u src/generate.py --mode smoke --device "$device" 2>&1 | tee local/logs/smoke.log
+.venv/bin/python -m unittest discover -s src -p 'test_*.py' -v
+.venv/bin/python -u src/generate.py --mode smoke --device "$device" 2>&1 | tee local/logs/smoke_v2.log
 .venv/bin/python -u src/generate.py --mode full --device "$device" 2>&1 | tee local/logs/full.log
-.venv/bin/python -u src/evaluate.py 2>&1 | tee local/logs/evaluate.log
+.venv/bin/python -u src/evaluate.py 2>&1 | tee local/logs/evaluate_v2_complete.log
 .venv/bin/python -u src/report.py
-.venv/bin/python -u src/verify.py
+.venv/bin/python -u src/verify.py --require-full-quotas

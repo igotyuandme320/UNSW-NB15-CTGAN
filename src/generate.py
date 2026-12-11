@@ -11,6 +11,7 @@ import numpy as np
 import pandas as pd
 import torch
 from ctgan import CTGAN
+from ctgan_conditioning import ADAPTER_VERSION, install_conditioning_fix
 from common import ROOT, LOCAL, A, RESULTS, CONFIG, CATEGORICAL, FLAGS, load_train, features, repair, save_json, sha, write_augmented_csv
 
 def seed_all(seed):
@@ -120,6 +121,14 @@ def main():
     else:
         model = CTGAN.load(out / 'ctgan_model.pkl')
         model.set_device(device)
+    conditioning = install_conditioning_fix(model)
+    conditioning['model_sha256'] = sha(out / 'ctgan_model.pkl')
+    save_json(out / 'conditioning_audit.json', conditioning)
+    if args.sample_only:
+        import json
+        env = json.loads((out / 'environment.json').read_text())
+    env['sampling_adapter'] = ADAPTER_VERSION
+    save_json(out / 'environment.json', env)
     seed_all(cfg['seed'])
     model.set_random_state(cfg['seed'])
     for old in out.glob('candidates_*.csv'):
@@ -146,7 +155,7 @@ def main():
             assert synthetic.shape == (3992, 44) and augmented.shape == (144166, 44)
         else:
             print(f'PARTIAL QUOTAS: fixed candidate caps reached; {status}', flush=True)
-        for name in ['environment.json', 'training.json', 'sampling.json', 'loss.csv', 'generation_status.json']:
+        for name in ['environment.json', 'training.json', 'sampling.json', 'loss.csv', 'generation_status.json', 'conditioning_audit.json']:
             (RESULTS / name).write_bytes((out / name).read_bytes())
     else:
         save_json(RESULTS / 'smoke.json', {'mode': 'smoke_only', 'epochs': 2, 'training_rows': len(train), 'synthetic_rows': len(synthetic), 'transformed_shape': list(xt.shape), 'sampling': stats})

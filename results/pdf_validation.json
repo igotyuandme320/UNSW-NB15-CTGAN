@@ -1,0 +1,10 @@
+{
+  "pages": 6,
+  "sha256": "b7d8f6dcfc5c6c488173bb27f7fb76d2085ec02d86e387ba4bcee04439bdddb7",
+  "bytes": 342286,
+  "renderer": "Poppler pdftoppm",
+  "all_six_rendered_pages_visually_checked": true,
+  "chinese_font_embedded": true,
+  "final_numbers_and_chinese_text_extraction_verified": true,
+  "no_clipping_or_overlap_observed": true
+}

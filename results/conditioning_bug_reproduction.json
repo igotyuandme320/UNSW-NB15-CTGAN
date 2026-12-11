@@ -1,0 +1,54 @@
+{
+  "matrix_st": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "cond_st": [
+    0,
+    133,
+    146,
+    155,
+    159,
+    161
+  ],
+  "n_categories": 171,
+  "classes": [
+    {
+      "attack_cat": "Analysis",
+      "discrete_column_id": 5,
+      "value_id": 2,
+      "actual_active_index": 2,
+      "expected_active_index": 163,
+      "correct": false
+    },
+    {
+      "attack_cat": "Backdoor",
+      "discrete_column_id": 5,
+      "value_id": 1,
+      "actual_active_index": 1,
+      "expected_active_index": 162,
+      "correct": false
+    },
+    {
+      "attack_cat": "Shellcode",
+      "discrete_column_id": 5,
+      "value_id": 4,
+      "actual_active_index": 4,
+      "expected_active_index": 165,
+      "correct": false
+    },
+    {
+      "attack_cat": "Worms",
+      "discrete_column_id": 5,
+      "value_id": 8,
+      "actual_active_index": 8,
+      "expected_active_index": 169,
+      "correct": false
+    }
+  ],
+  "model_sha256": "69e25e838123a5ab25b1b21b5713f7694171c4e2db822b5d3bcf81364ec4d57f"
+}

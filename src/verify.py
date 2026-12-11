@@ -1,5 +1,6 @@
 """Verify final artifacts, quotas, row order, metrics, and delivery hashes."""
 import json
+import argparse
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -7,6 +8,9 @@ from sklearn.metrics import f1_score, confusion_matrix
 from common import ROOT, LOCAL, RESULTS, CONFIG, load_train, sha, save_json, repair, A
 
 def main():
+    p = argparse.ArgumentParser()
+    p.add_argument('--require-full-quotas', action='store_true')
+    args = p.parse_args()
     training = json.loads((RESULTS / 'training.json').read_text())
     assert training['epochs_completed'] == 50 and training['rows'] == 140174 and training['mode'] == 'full'
     assert len(pd.read_csv(RESULTS / 'loss.csv')) == 50
@@ -53,6 +57,8 @@ def main():
         assert path.stat().st_size == row.bytes and sha(path) == row.sha256, f'Manifest mismatch: {row.path}'
     assert len(json.loads((RESULTS / 'baseline_verification.json').read_text())) == 3
     quota_complete = not any(r['shortfall'] for r in sampling['classes'])
+    if args.require_full_quotas:
+        assert quota_complete and synth.shape == (3992,44) and aug.shape == (144166,44)
     save_json(RESULTS / 'verification.json', {'verified': True, 'formal_epochs': 50, 'quota_complete': quota_complete, 'shortfalls': {r['attack_cat']: r['shortfall'] for r in sampling['classes']}, 'synthetic_shape': list(synth.shape), 'augmented_shape': list(aug.shape), 'validation_predictions': len(pred), 'artifact_hashes_verified': len(manifest), 'original_order_and_actual_counts_verified': True, 'note': 'PASS verifies actual delivery; it does not imply requested quotas were reached.'})
     print(f'PASS: 50 formal epochs; actual counts and original row order verified; quota_complete={quota_complete}; saved metrics; {len(manifest)} artifact hashes.')
 

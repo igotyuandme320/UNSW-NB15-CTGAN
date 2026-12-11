@@ -1,8 +1,8 @@
 {
-  "quota_complete": false,
+  "quota_complete": true,
   "requested_synthetic_rows": 3992,
-  "actual_synthetic_rows": 3344,
-  "shortfall": 648,
-  "actual_augmented_rows": 143518,
-  "action": "Evaluate actual accepted rows; fixed caps unchanged; no copying or relabeling"
+  "actual_synthetic_rows": 3992,
+  "shortfall": 0,
+  "actual_augmented_rows": 144166,
+  "action": "Evaluate actual accepted rows; never increase fixed caps or copy/relabel records"
 }

@@ -16,4 +16,5 @@ candidates_*.csv
 *.log
 .env
 .env.*
+tmp/
 

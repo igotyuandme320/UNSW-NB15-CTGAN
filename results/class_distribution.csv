@@ -7,5 +7,5 @@ Fuzzers,14437,0,14437
 Generic,31960,0,31960
 Normal,44809,0,44809
 Reconnaissance,8571,0,8571
-Shellcode,904,346,1250
-Worms,108,18,126
+Shellcode,904,904,1808
+Worms,108,108,216

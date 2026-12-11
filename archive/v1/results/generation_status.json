@@ -1,0 +1,8 @@
+{
+  "quota_complete": false,
+  "requested_synthetic_rows": 3992,
+  "actual_synthetic_rows": 3344,
+  "shortfall": 648,
+  "actual_augmented_rows": 143518,
+  "action": "Evaluate actual accepted rows; fixed caps unchanged; no copying or relabeling"
+}

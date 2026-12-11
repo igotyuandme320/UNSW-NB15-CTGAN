@@ -1,49 +1,49 @@
 method,attack_cat,feature,total_variation_distance
-CTGAN after,Analysis,proto,0.3899809765377299
-CTGAN before,Analysis,proto,0.3899809765377299
-SMOTENC audit repaired,Analysis,proto,0.25491439441978436
-SMOTENC original,Analysis,proto,0.25491439441978436
-CTGAN after,Analysis,service,0.21116043119847808
-CTGAN before,Analysis,service,0.21116043119847808
+CTGAN after,Analysis,proto,0.37666455294863666
+CTGAN before,Analysis,proto,0.37666455294863666
+SMOTENC audit repaired,Analysis,proto,0.2549143944197844
+SMOTENC original,Analysis,proto,0.2549143944197844
+CTGAN after,Analysis,service,0.21496512365250475
+CTGAN before,Analysis,service,0.21496512365250475
 SMOTENC audit repaired,Analysis,service,0.006975269499048826
 SMOTENC original,Analysis,service,0.006975269499048826
-CTGAN after,Analysis,state,0.2289156626506024
-CTGAN before,Analysis,state,0.2289156626506024
+CTGAN after,Analysis,state,0.2054533925174381
+CTGAN before,Analysis,state,0.2054533925174381
 SMOTENC audit repaired,Analysis,state,0.012048192771084348
 SMOTENC original,Analysis,state,0.012048192771084348
-CTGAN after,Backdoor,proto,0.594440484675695
-CTGAN before,Backdoor,proto,0.594440484675695
+CTGAN after,Backdoor,proto,0.5032074126870991
+CTGAN before,Backdoor,proto,0.5032074126870991
 SMOTENC audit repaired,Backdoor,proto,0.24946543121881687
 SMOTENC original,Backdoor,proto,0.24946543121881687
-CTGAN after,Backdoor,service,0.09479686386315044
-CTGAN before,Backdoor,service,0.09479686386315044
+CTGAN after,Backdoor,service,0.08766928011404138
+CTGAN before,Backdoor,service,0.08766928011404138
 SMOTENC audit repaired,Backdoor,service,0.0185317177476835
 SMOTENC original,Backdoor,service,0.0185317177476835
-CTGAN after,Backdoor,state,0.2943692088382039
-CTGAN before,Backdoor,state,0.2943692088382039
+CTGAN after,Backdoor,state,0.285816108339273
+CTGAN before,Backdoor,state,0.285816108339273
 SMOTENC audit repaired,Backdoor,state,0.019957234497505312
 SMOTENC original,Backdoor,state,0.019957234497505312
-CTGAN after,Shellcode,proto,0.42724691800092074
-CTGAN before,Shellcode,proto,0.42724691800092074
+CTGAN after,Shellcode,proto,0.420353982300885
+CTGAN before,Shellcode,proto,0.420353982300885
 SMOTENC audit repaired,Shellcode,proto,0.029867256637168105
 SMOTENC original,Shellcode,proto,0.029867256637168105
-CTGAN after,Shellcode,service,0.23121387283236997
-CTGAN before,Shellcode,service,0.23121387283236997
+CTGAN after,Shellcode,service,0.22013274336283184
+CTGAN before,Shellcode,service,0.22013274336283184
 SMOTENC audit repaired,Shellcode,service,0.0
 SMOTENC original,Shellcode,service,0.0
-CTGAN after,Shellcode,state,0.3925648370760653
-CTGAN before,Shellcode,state,0.3925648370760653
+CTGAN after,Shellcode,state,0.37389380530973454
+CTGAN before,Shellcode,state,0.37389380530973454
 SMOTENC audit repaired,Shellcode,state,0.029867256637168105
 SMOTENC original,Shellcode,state,0.029867256637168105
-CTGAN after,Worms,proto,0.055555555555555546
-CTGAN before,Worms,proto,0.055555555555555546
+CTGAN after,Worms,proto,0.12037037037037038
+CTGAN before,Worms,proto,0.12037037037037038
 SMOTENC audit repaired,Worms,proto,0.03703703703703707
 SMOTENC original,Worms,proto,0.03703703703703707
-CTGAN after,Worms,service,0.8148148148148149
-CTGAN before,Worms,service,0.8148148148148149
+CTGAN after,Worms,service,0.787037037037037
+CTGAN before,Worms,service,0.787037037037037
 SMOTENC audit repaired,Worms,service,0.02777777777777779
 SMOTENC original,Worms,service,0.02777777777777779
-CTGAN after,Worms,state,0.0925925925925926
-CTGAN before,Worms,state,0.0925925925925926
+CTGAN after,Worms,state,0.19444444444444448
+CTGAN before,Worms,state,0.19444444444444448
 SMOTENC audit repaired,Worms,state,0.037037037037037084
 SMOTENC original,Worms,state,0.037037037037037084

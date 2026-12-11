@@ -92,5 +92,6 @@
     "enable_gpu": true
   },
   "input_sha256": "3f87998c35ffdac7b2e525cb0db1517d1052f018544b2637fbcb7cc8b6892265",
-  "single_seed_determinism_note": "CPU and device RNGs seeded; MPS kernels need not be bit-identical across hardware/versions."
+  "single_seed_determinism_note": "CPU and device RNGs seeded; MPS kernels need not be bit-identical across hardware/versions.",
+  "sampling_adapter": "conditional-offset-v1"
 }

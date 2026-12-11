@@ -1,0 +1,10 @@
+{
+  "protocol": "Correct conditional offsets, then obtain the original four fixed quotas",
+  "seed": 42,
+  "model_retrained": false,
+  "model_selection_changed": false,
+  "minimum_candidates_cap": 100000,
+  "candidate_cap_multiplier": 100,
+  "reason": "After the offset repair, 20,000 Worms candidates yielded 69 actual Worms labels. Raise the preset candidate budget to complete the user-requested quota; validation scores are not an acceptance or selection rule.",
+  "earlier_fixed_cap_evaluation": "Retained locally under local/diagnostics/fixed_cap_20k; not the final benchmark."
+}

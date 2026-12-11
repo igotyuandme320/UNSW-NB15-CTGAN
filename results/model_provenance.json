@@ -1,0 +1,12 @@
+{
+  "original_training_commit": "8a5987971962ee85b735b0380c9399798044b06a",
+  "training_epochs": 50,
+  "model_sha256": "69e25e838123a5ab25b1b21b5713f7694171c4e2db822b5d3bcf81364ec4d57f",
+  "matches_archived_v1_model": true,
+  "generator_retrained_for_v2": false,
+  "sampling_only_correction": "conditional-offset-v1",
+  "regression_tests": {
+    "upstream_second_discrete_column_failed_as_expected": true,
+    "corrected_suite_passed": 3
+  }
+}

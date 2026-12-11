@@ -1,67 +1,60 @@
 # UNSW-NB15-CTGAN
 
-This directory contains the fixed-config CTGAN control for Member A's grouped training/validation split. The formal configuration is seed 42, 50 epochs, batch size 500, pac 10; one joint model uses all 140,174 training rows. The official test set is excluded. A separate two-epoch smoke run precedes formal training.
+## Completed v2 experiment
 
-**Measured quota shortfall:** all 50 formal epochs completed, but the fixed candidate caps produced 3,344 accepted rows (Analysis 1,577; Backdoor 1,403; Shellcode 346/904; Worms 18/108), leaving 648 rows unfilled. The evaluated augmented set has 143,518 rows. The requested 3,992-row synthetic / 144,166-row augmented delivery was not reached. Labels and caps were preserved. Scores describe this actual underfilled augmentation; a comparison at identical CTGAN/SMOTENC augmentation counts remains uncompleted.
+The corrected final run fills all four quotas: **3,992 × 44 synthetic rows** and **144,166 × 44 augmented training rows**. It reuses the unchanged seed-42, 50-epoch joint model trained on all 140,174 training rows (batch size 500, pac 10). A generation-only adapter corrects CTGAN 0.12.1 named-condition offsets. Actual output labels are always checked; no relabeling or copying fills quotas.
 
-Actual scores and limitations are in [docs/RESULTS.md](docs/RESULTS.md) and the [Chinese summary](docs/RESULTS_CN.md). Machine-readable comparison, per-class results, confusion matrices, quality audits, training losses, versions and timings are in [results/](results/).
+| Method | Accuracy | Macro F1 | Target Four Mean F1 |
+|---|---|---|---|
+| Original | 82.295902 | 55.645812 | 29.179935 |
+| Class Weight | 79.278869 | 57.302570 | 29.741391 |
+| SMOTENC | 81.257998 | 55.020304 | 28.416104 |
+| CTGAN | 82.506327 | 56.715702 | 31.940328 |
 
-## Member C handoff
+Scores are percent. The original three baselines are verified against A's saved predictions. Class Weight still has the highest ten-class Macro-F1. Worms hits: **3/22**. A single seed and substantial generation postprocessing limit conclusions.
 
-The [Member C handoff guide](handoff/member_c/README.md) links the [downloadable results Release](https://github.com/igotyuandme320/UNSW-NB15-CTGAN/releases/tag/member-c-handoff-v1). The bundle contains accepted synthetic rows, paired pre-repair rows, validation label predictions, aggregate results and runnable code. Use the separate evaluation dependency lock to rebuild the augmented training set from A's supplied inputs and verify all predictions without training CTGAN again. Actual quota shortfalls remain explicit. Real traffic rows, full augmented training tables and models stay outside Git and the Release.
+[Direct Member C PDF](output/pdf/Member_B_to_Member_C_CTGAN_v2.pdf) · [Member C handoff](handoff/member_c/README.md) · [Download v2 Release](https://github.com/igotyuandme320/UNSW-NB15-CTGAN/releases/tag/member-c-handoff-v2) · [Chinese measured report](docs/RESULTS_CN.md) · [English method and full tables](docs/RESULTS.md)
 
-## Reproduce from Member A's ZIP
+Version 1 is superseded because the upstream named-condition helper selected a protocol condition instead of the requested attack class. Its aggregates are retained in [archive/v1](archive/v1/README.md), and the v1 Release remains unchanged. The training sampler used correct offsets, so the original 50-epoch model was retained. The fix is covered by regression tests. Before the final pass, the minimum candidate cap was set to 100,000 based on label-hit counts; no validation-score model selection was used.
 
-Requirements: Python 3.12, [uv](https://docs.astral.sh/uv/), adequate disk/memory, and the original `GAN_NIDS_Member_A.zip` obtained separately. The original ZIP is never edited. From this directory, run:
+## Reproduce the experiment from A's ZIP
+
+Requires Python 3.12 and uv. From this directory:
 
 ```bash
 bash run.sh /path/to/GAN_NIDS_Member_A.zip
 ```
 
-Optional second argument `cpu`, `mps` or `cuda` fixes the device; the default `auto` selects CUDA, then Apple MPS, then CPU. A supported GPU is recommended for the full run. All stages run sequentially and errors stop the command. Reaching a fixed sampling cap is explicitly reported as a partial quota status; evaluation continues on actual accepted rows. Device-specific kernels may yield numerical differences despite fixed seeds. A rerun starts both CTGAN models from scratch and overwrites B's generated outputs.
+Optional second argument: auto, cpu, mps or cuda. This retrains CTGAN from scratch, runs the independent two-epoch smoke model, verifies conditional offsets, samples the fixed quotas, audits both CTGAN and SMOTENC, reuses A's 194-column preprocessor and evaluates the fixed 100-tree RF. Package versions are pinned. The installer defaults to the Tsinghua PyPI mirror; override MEMBER_B_PYPI_INDEX if needed. Device kernels may differ across systems despite fixed seeds.
 
-The installer defaults to the Tsinghua PyPI mirror used for the measured run. Set `MEMBER_B_PYPI_INDEX=https://pypi.org/simple` before the command to use the official index. All transitive versions are pinned in `requirements.lock`.
+To reproduce only RF evaluation from the published synthetic records, follow the handoff guide. It uses requirements-eval.lock and requires no PyTorch or CTGAN.
 
-Individual stages after installation:
+## Saved-model resampling
 
 ```bash
-.venv/bin/python src/prepare.py --archive /path/to/GAN_NIDS_Member_A.zip
-.venv/bin/python src/critical_checks.py
-.venv/bin/python -u src/generate.py --mode smoke
-.venv/bin/python -u src/generate.py --mode full
-.venv/bin/python -u src/evaluate.py
+.venv/bin/python -m unittest discover -s src -p 'test_*.py' -v
+.venv/bin/python src/generate.py --mode full --sample-only
+.venv/bin/python src/evaluate.py
 .venv/bin/python src/report.py
-.venv/bin/python src/verify.py
+.venv/bin/python src/verify.py --require-full-quotas
 ```
 
-To resample a saved formal model without retraining, use `src/generate.py --mode full --sample-only`; it resets the sampling seed. Re-evaluate and regenerate the manifest afterward.
+The adapter is installed at generation time. Always use the repository entry point for a saved checkpoint; plain upstream CTGAN.sample still has the named-condition offset defect in version 0.12.1.
 
-## Data and local delivery
+## PDF reproduction
 
-`src/prepare.py` extracts only A's scripts, split CSVs, fitted preprocessor, feature names, SMOTENC synthetic CSV and results. It does not extract official test files. It verifies the supplied SHA-256 values, shapes, class counts, exact 42-feature split intersection, duplicate groups, label conflicts and all 194 feature names. A's baseline scripts are retained under `local/member_a/`.
+```bash
+uv venv --python 3.12 .venv-pdf
+uv pip install --python .venv-pdf/bin/python -r requirements-pdf.lock
+.venv-pdf/bin/python src/make_member_c_pdf.py
+```
 
-Local artifacts are intentionally ignored by Git:
+The PDF uses an installed Unicode CJK font (Arial Unicode on the measured macOS environment). The delivered PDF embeds the font. Final pages were rendered with Poppler and visually checked; the standalone confusion-matrix figure is under output/figures.
 
-| Relative path | Contents |
-|---|---|
-| `local/member_a/` | Unmodified extracted A inputs and all three baseline results |
-| `local/smoke/` | Separate smoke model, loss and candidate/sample files |
-| `local/full/ctgan_model.pkl` | Formal trained generator |
-| `local/full/ctgan_random_forest.joblib` | Evaluated classifier |
-| `local/full/ctgan_synthetic.csv` | Actual accepted synthetic rows, A's 44-column order; measured 3,344 × 44 |
-| `local/full/train_ctgan.csv` | Original CSV bytes preserved as prefix; measured 143,518 × 44 |
-| `local/full/predictions.csv` | Validation row index, actual and predicted class |
-| `local/full/candidates_*.csv` | All candidate outputs with actual model labels |
-| `local/full/ctgan_before_repair.csv` | Raw counterpart of each accepted sample |
-| `local/logs/` | Installation, smoke, formal training and evaluation logs |
-| `local/DELIVERY_MANIFEST.csv` | Relative paths, byte sizes and SHA-256 |
+## Local artifacts and boundaries
 
-A copy of the artifact manifest is committed as `results/delivery_manifest.csv`. No real traffic rows, augmented training tables, models, environments, ZIPs, credentials or machine-specific absolute paths belong in Git. Summaries have no row-level traffic. A's input archive must be transferred separately; use the single command above to regenerate complete artifacts.
+Current models, candidate rows, accepted synthetic records, augmented training CSV and row predictions are under local/full. Canonical file sizes and SHA-256 are in results/delivery_manifest.csv and local/DELIVERY_MANIFEST.csv. Old row artifacts remain under local/archive/v1/full. Derived ZIPs and C's independent refit have separate manifests so checksums cannot recursively depend on the bundle itself.
 
-## Implementation sources
+Only synthetic rows, paired pre-repair rows and label-only validation predictions are attached to the private GitHub Release. Real traffic rows, complete augmented training tables, models, the A ZIP, environments, credentials and private machine paths are excluded. C reconstructs the augmented table from its own A archive and verifies its SHA-256. Official test data are never extracted or used.
 
-- Mature open-source implementation: [sdv-dev/CTGAN](https://github.com/sdv-dev/CTGAN), pinned to 0.12.1.
-- CTGAN supports Apple MPS in the selected release; see its [release history](https://github.com/sdv-dev/CTGAN/blob/v0.12.1/HISTORY.md).
-- A's existing preprocessor and RF evaluation logic are reused, with scikit-learn 1.6.1. `results/baseline_verification.json` records checks against saved A predictions.
-
-Per-column conversion rules are in `results/feature_schema.json`. Semantic nonnegativity/integer repairs are fixed from training fields. Empirical ranges are reported rather than used to select samples. The generated class is never reassigned to satisfy a requested condition. SMOTENC's original results remain unchanged; the additional repaired SMOTENC quality table is audit-only.
+Implementation: [sdv-dev/CTGAN](https://github.com/sdv-dev/CTGAN), pinned 0.12.1; inspect src/ctgan_conditioning.py and results/conditioning_audit.json for the narrow sampling correction.

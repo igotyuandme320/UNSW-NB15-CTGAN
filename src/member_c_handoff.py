@@ -5,6 +5,7 @@ import hashlib
 import io
 import json
 import subprocess
+import shutil
 import time
 from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
@@ -20,7 +21,7 @@ from evaluate import metrics
 HANDOFF = ROOT / 'handoff/member_c'
 PACKAGE_DIR = LOCAL / 'member_c_handoff'
 PACKAGE_NAME = 'UNSW-NB15-CTGAN-Member-C.zip'
-TAG = 'member-c-handoff-v1'
+TAG = 'member-c-handoff-v2'
 RELEASE_URL = f'https://github.com/igotyuandme320/UNSW-NB15-CTGAN/releases/tag/{TAG}'
 PAYLOAD = ['ctgan_synthetic.csv', 'ctgan_before_repair.csv', 'predictions.csv']
 A_INPUTS = ['data/splits/train.csv', 'data/splits/validation.csv', 'models/feature_preprocessor.joblib', 'data/transformed/feature_names.csv']
@@ -59,8 +60,8 @@ def pack():
     source_commit = subprocess.check_output(['git', 'log', '-1', '--format=%H', '--', 'results/ctgan/summary.csv'], cwd=ROOT, text=True).strip()
     synth = pd.read_csv(LOCAL / 'full/ctgan_synthetic.csv')
     summary = {
-        'schema_version': 1, 'experiment_source_commit': source_commit,
-        'experiment_date': '2026-12-11', 'handoff_date': '2026-12-12',
+        'schema_version': 2, 'experiment_source_commit': source_commit,
+        'experiment_date': '2026-12-12', 'model_training_date': '2026-12-11', 'handoff_date': '2026-12-12',
         'formal_epochs': 50, 'seed': 42, 'batch_size': 500, 'pac': 10,
         'synthetic_rows': len(synth), 'augmented_rows': status['actual_augmented_rows'],
         'validation_rows': 35167, 'quota_complete': status['quota_complete'], 'shortfall': status['shortfall'],
@@ -72,17 +73,19 @@ def pack():
         'ctgan_metrics': pd.read_csv(RESULTS / 'ctgan/summary.csv').iloc[0].to_dict(),
         'rf_parameters': json.loads((RESULTS / 'rf_parameters.json').read_text()),
         'scope': 'Synthetic records, label-only predictions, aggregate results and runnable code. Real traffic rows, full augmented training tables and models are not included.',
-        'interpretation': 'Underfilled fixed-cap augmentation; not a matched-quota CTGAN versus SMOTENC comparison. One seed only. Worms validation hits: 2/22.'
+        'interpretation': 'Corrected conditional-offset adapter; four target quotas equal SMOTENC. One fixed seed and substantial postprocessing still limit conclusions.',
+        'conditioning_audit': json.loads((RESULTS / 'conditioning_audit.json').read_text())
     }
     save_json(HANDOFF / 'summary.json', summary)
     files = {f'payload/{name}': (LOCAL / 'full' / name).read_bytes() for name in PAYLOAD}
     files['handoff_summary.json'] = (HANDOFF / 'summary.json').read_bytes()
     files['handoff/member_c/README.md'] = (HANDOFF / 'README.md').read_bytes()
     files['README_MEMBER_C.md'] = b'# Member B to Member C\n\nSee [the handoff guide](handoff/member_c/README.md) for measured results, quota shortfalls, payload columns, download verification and RF reproduction commands.\n\nThe complete per-file checksum list is MANIFEST.csv. Synthetic records and label-only predictions are under payload/.\n'
-    sources = [ROOT / n for n in ['README.md', 'run.sh', 'requirements.txt', 'requirements.lock', 'requirements-eval.txt', 'requirements-eval.lock']]
+    sources = [ROOT / n for n in ['README.md', 'run.sh', 'requirements.txt', 'requirements.lock', 'requirements-eval.txt', 'requirements-eval.lock', 'requirements-pdf.lock']]
     sources += list((ROOT / 'src').glob('*.py')) + list((ROOT / 'config').glob('*.json'))
     sources += list((ROOT / 'docs').glob('*.md'))
     sources += [p for p in RESULTS.rglob('*') if p.is_file() and p.suffix in ['.csv', '.json']]
+    sources += list((ROOT / 'output/pdf').glob('*.pdf'))
     for path in sources:
         files[path.relative_to(ROOT).as_posix()] = path.read_bytes()
     rows = [{'path': name, 'bytes': len(data), 'sha256': digest(data)} for name, data in sorted(files.items())]
@@ -101,9 +104,12 @@ def pack():
             z.writestr(info, data, compress_type=ZIP_DEFLATED, compresslevel=6)
     verified_summary, count = verify_bundle(path)
     assert verified_summary == summary
-    checksum = f'{sha(path)}  {PACKAGE_NAME}\n'
+    pdf_name = 'Member_B_to_Member_C_CTGAN_v2.pdf'
+    pdf = ROOT / 'output/pdf' / pdf_name
+    shutil.copyfile(pdf, PACKAGE_DIR / pdf_name)
+    checksum = f'{sha(path)}  {PACKAGE_NAME}\n{sha(pdf)}  {pdf_name}\n'
     (PACKAGE_DIR / 'SHA256SUMS').write_text(checksum)
-    save_json(HANDOFF / 'release.json', {'tag': TAG, 'url': RELEASE_URL, 'asset': PACKAGE_NAME, 'bytes': path.stat().st_size, 'sha256': sha(path), 'manifest_entries': count})
+    save_json(HANDOFF / 'release.json', {'tag': TAG, 'url': RELEASE_URL, 'asset': PACKAGE_NAME, 'bytes': path.stat().st_size, 'sha256': sha(path), 'manifest_entries': count, 'pdf_asset': pdf_name, 'pdf_bytes': pdf.stat().st_size, 'pdf_sha256': sha(pdf)})
     print(f'PACKED {path.relative_to(ROOT)}; {count} entries; SHA256 {sha(path)}', flush=True)
 
 def evaluate_bundle(path, archive):
