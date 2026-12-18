@@ -1,0 +1,15 @@
+{
+  "review": "Read-only methodological review completed",
+  "essential_guardrails": [
+    "outer-training-only scaler/model provenance",
+    "failed status for incomplete quotas",
+    "42 predictors excluding IDs and labels for overlap",
+    "IF score is not independent quality evidence",
+    "use four factorial arms for representation/ranking attribution",
+    "RF seeds are not GAN-seed replications"
+  ],
+  "additional_model_arm_required": false,
+  "initial_protocol_sha256": "5ee1c399eb69a66c7cc55e174bb873e034efcc8eb5a0f3faa5647bf8fcff5c50",
+  "final_plan_sha256": "8640e1c00312b466b8d4f19bfc429d0603c237dfe471f4c88ba5eba659fb9157",
+  "plan_amendment": "Only clarified reporting/implementation safeguards; experimental parameter JSON unchanged."
+}

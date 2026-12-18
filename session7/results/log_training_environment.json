@@ -1,0 +1,40 @@
+{
+  "python": "3.12.10",
+  "platform": "Darwin-arm64",
+  "device": "mps",
+  "packages": {
+    "torch": "2.8.0",
+    "ctgan": "0.12.1",
+    "rdt": "2.1.0",
+    "numpy": "2.0.2",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1"
+  },
+  "parameters": {
+    "embedding_dim": 128,
+    "generator_dim": [
+      256,
+      256
+    ],
+    "discriminator_dim": [
+      256,
+      256
+    ],
+    "generator_lr": 0.0002,
+    "generator_decay": 1e-06,
+    "discriminator_lr": 0.0002,
+    "discriminator_decay": 1e-06,
+    "batch_size": 500,
+    "discriminator_steps": 1,
+    "log_frequency": true,
+    "verbose": true,
+    "epochs": 50,
+    "pac": 10,
+    "enable_gpu": true
+  },
+  "seed": 42,
+  "input_sha256": "3f87998c35ffdac7b2e525cb0db1517d1052f018544b2637fbcb7cc8b6892265",
+  "protocol_sha256": "5ee1c399eb69a66c7cc55e174bb873e034efcc8eb5a0f3faa5647bf8fcff5c50",
+  "training_rows": 140174,
+  "representation": "log1p of 37 nonnegative numeric fields; flags and categorical columns preserved"
+}

@@ -1,0 +1,117 @@
+{
+  "classes": [
+    {
+      "representation": "log",
+      "attack_cat": "Analysis",
+      "candidates": 68000,
+      "candidate_cap": 3942500,
+      "actual_label_hits": 8067,
+      "nonfinite_or_illegal_rejected": 0,
+      "repaired_valid_candidates": 8067,
+      "real_feature_matches_rejected": 0,
+      "synthetic_duplicates_rejected": 0,
+      "pool_rows": 7885,
+      "pool_target": 7885,
+      "seconds": 7.477595790987834
+    },
+    {
+      "representation": "log",
+      "attack_cat": "Backdoor",
+      "candidates": 50000,
+      "candidate_cap": 3507500,
+      "actual_label_hits": 7153,
+      "nonfinite_or_illegal_rejected": 0,
+      "repaired_valid_candidates": 7153,
+      "real_feature_matches_rejected": 0,
+      "synthetic_duplicates_rejected": 0,
+      "pool_rows": 7015,
+      "pool_target": 7015,
+      "seconds": 5.439487125026062
+    },
+    {
+      "representation": "log",
+      "attack_cat": "Shellcode",
+      "candidates": 224000,
+      "candidate_cap": 2260000,
+      "actual_label_hits": 4544,
+      "nonfinite_or_illegal_rejected": 0,
+      "repaired_valid_candidates": 4544,
+      "real_feature_matches_rejected": 0,
+      "synthetic_duplicates_rejected": 0,
+      "pool_rows": 4520,
+      "pool_target": 4520,
+      "seconds": 24.7421773748938
+    },
+    {
+      "representation": "log",
+      "attack_cat": "Worms",
+      "candidates": 58000,
+      "candidate_cap": 1000000,
+      "actual_label_hits": 558,
+      "nonfinite_or_illegal_rejected": 0,
+      "repaired_valid_candidates": 558,
+      "real_feature_matches_rejected": 0,
+      "synthetic_duplicates_rejected": 0,
+      "pool_rows": 540,
+      "pool_target": 540,
+      "seconds": 6.398623708169907
+    }
+  ],
+  "seconds": 45.42224400001578,
+  "model_sha256": "c84bbfb2f413c360bb6a68da2f516e08f34e6adc537c112335bf02162579c265",
+  "device": "mps",
+  "conditioning": {
+    "adapter": "conditional-offset-v1",
+    "category_cardinalities": [
+      133,
+      13,
+      9,
+      4,
+      2,
+      10
+    ],
+    "conditional_starts": [
+      0,
+      133,
+      146,
+      155,
+      159,
+      161
+    ],
+    "upstream_matrix_starts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "training_sampler_modified": false,
+    "generated_labels_reassigned": false,
+    "upstream_source": "https://github.com/sdv-dev/CTGAN/blob/v0.12.1/ctgan/data_sampler.py",
+    "target_conditions": [
+      {
+        "attack_cat": "Analysis",
+        "expected_active_index": 163,
+        "actual_active_index": 163
+      },
+      {
+        "attack_cat": "Backdoor",
+        "expected_active_index": 162,
+        "actual_active_index": 162
+      },
+      {
+        "attack_cat": "Shellcode",
+        "expected_active_index": 165,
+        "actual_active_index": 165
+      },
+      {
+        "attack_cat": "Worms",
+        "expected_active_index": 169,
+        "actual_active_index": 169
+      }
+    ]
+  },
+  "validation_read": false,
+  "official_test_read": false
+}

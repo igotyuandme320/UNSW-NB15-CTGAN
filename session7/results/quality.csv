@@ -1,0 +1,41 @@
+method,stage,attack_cat,rows,missing_cells,missing_rows,nonfinite_numeric_cells,nonfinite_numeric_rows,illegal_category_cells,illegal_category_rows,negative_packet_byte_cells,negative_packet_byte_rows,negative_numeric_rows,semantic_bounds_violation_cells,semantic_bounds_violation_rows,empirical_outside_training_range_cells,empirical_outside_training_range_rows,noninteger_cells,noninteger_rows,synthetic_duplicate_rows_all,synthetic_duplicate_excess,synthetic_duplicate_rows_across_all_classes,real_training_exact_matches,real_training_exact_match_fraction,derived_label_mismatch_rows
+SMOTENC,final,Analysis,1577,0,0,0,0,0,0,0,0,0,0,0,0,0,6523,1112,260,188,273,0,0.0,0
+SMOTENC,final,Backdoor,1403,0,0,0,0,0,0,0,0,0,0,0,0,0,4957,1062,151,110,166,0,0.0,0
+SMOTENC,final,Shellcode,904,0,0,0,0,0,0,0,0,0,0,0,0,0,4490,880,10,5,10,0,0.0,0
+SMOTENC,final,Worms,108,0,0,0,0,0,0,0,0,0,0,0,0,0,752,106,0,0,0,0,0.0,0
+CTGAN v2,final,Analysis,1577,0,0,0,0,0,0,0,0,0,0,0,494,453,0,0,0,0,0,0,0.0,0
+CTGAN v2,final,Backdoor,1403,0,0,0,0,0,0,0,0,0,0,0,383,346,0,0,0,0,0,0,0.0,0
+CTGAN v2,final,Shellcode,904,0,0,0,0,0,0,0,0,0,0,0,221,206,0,0,0,0,0,0,0.0,0
+CTGAN v2,final,Worms,108,0,0,0,0,0,0,0,0,0,0,0,13,13,0,0,0,0,0,0,0.0,0
+Raw random5,final,Analysis,1577,0,0,0,0,0,0,0,0,0,0,0,491,453,0,0,0,0,0,0,0.0,0
+Raw random5,final,Backdoor,1403,0,0,0,0,0,0,0,0,0,0,0,405,367,0,0,0,0,0,0,0.0,0
+Raw random5,final,Shellcode,904,0,0,0,0,0,0,0,0,0,0,0,186,175,0,0,0,0,0,0,0.0,0
+Raw random5,final,Worms,108,0,0,0,0,0,0,0,0,0,0,0,15,14,0,0,0,0,0,0,0.0,0
+Raw random5,inverse_before_repair,Analysis,1577,0,0,0,0,0,0,779,646,1518,8330,1518,8502,1528,0,0,0,0,0,0,0.0,0
+Raw random5,inverse_before_repair,Backdoor,1403,0,0,0,0,0,0,577,478,1357,7062,1357,7217,1359,0,0,0,0,0,0,0.0,0
+Raw random5,inverse_before_repair,Shellcode,904,0,0,0,0,0,0,162,144,862,3172,862,3293,871,0,0,0,0,0,0,0.0,0
+Raw random5,inverse_before_repair,Worms,108,0,0,0,0,0,0,13,13,102,347,102,360,103,0,0,0,0,0,0,0.0,0
+Raw IF5,final,Analysis,1577,0,0,0,0,0,0,0,0,0,0,0,653,600,0,0,0,0,0,0,0.0,0
+Raw IF5,final,Backdoor,1403,0,0,0,0,0,0,0,0,0,0,0,649,567,0,0,0,0,0,0,0.0,0
+Raw IF5,final,Shellcode,904,0,0,0,0,0,0,0,0,0,0,0,238,220,0,0,0,0,0,0,0.0,0
+Raw IF5,final,Worms,108,0,0,0,0,0,0,0,0,0,0,0,17,17,0,0,0,0,0,0,0.0,0
+Raw IF5,inverse_before_repair,Analysis,1577,0,0,0,0,0,0,1363,1081,1577,12555,1577,12707,1577,0,0,0,0,0,0,0.0,0
+Raw IF5,inverse_before_repair,Backdoor,1403,0,0,0,0,0,0,1166,889,1403,11184,1403,11335,1403,0,0,0,0,0,0,0.0,0
+Raw IF5,inverse_before_repair,Shellcode,904,0,0,0,0,0,0,220,192,888,3866,888,4032,890,0,0,0,0,0,0,0.0,0
+Raw IF5,inverse_before_repair,Worms,108,0,0,0,0,0,0,2,2,103,202,103,218,104,0,0,0,0,0,0,0.0,0
+Log random5,final,Analysis,1577,0,0,0,0,0,0,0,0,0,0,0,443,359,0,0,0,0,0,0,0.0,0
+Log random5,final,Backdoor,1403,0,0,0,0,0,0,0,0,0,0,0,524,436,0,0,0,0,0,0,0.0,0
+Log random5,final,Shellcode,904,0,0,0,0,0,0,0,0,0,0,0,852,620,0,0,0,0,0,0,0.0,0
+Log random5,final,Worms,108,0,0,0,0,0,0,0,0,0,0,0,81,60,0,0,0,0,0,0,0.0,0
+Log random5,inverse_before_repair,Analysis,1577,0,0,0,0,0,0,1184,914,1531,13617,1536,15716,1577,40993,1577,0,0,0,0,0.0,0
+Log random5,inverse_before_repair,Backdoor,1403,0,0,0,0,0,0,936,686,1380,11796,1385,14867,1402,36467,1403,0,0,0,0,0.0,0
+Log random5,inverse_before_repair,Shellcode,904,0,0,0,0,0,0,193,168,807,3545,813,7008,903,23497,904,0,0,0,0,0.0,0
+Log random5,inverse_before_repair,Worms,108,0,0,0,0,0,0,13,10,98,417,99,842,108,2808,108,0,0,0,0,0.0,0
+Log IF5,final,Analysis,1577,0,0,0,0,0,0,0,0,0,0,0,2,2,0,0,0,0,0,0,0.0,0
+Log IF5,final,Backdoor,1403,0,0,0,0,0,0,0,0,0,0,0,10,10,0,0,0,0,0,0,0.0,0
+Log IF5,final,Shellcode,904,0,0,0,0,0,0,0,0,0,0,0,994,704,0,0,0,0,0,0,0.0,0
+Log IF5,final,Worms,108,0,0,0,0,0,0,0,0,0,0,0,115,79,0,0,0,0,0,0,0.0,0
+Log IF5,inverse_before_repair,Analysis,1577,0,0,0,0,0,0,1770,1312,1577,18840,1577,19385,1577,40984,1577,0,0,0,0,0.0,0
+Log IF5,inverse_before_repair,Backdoor,1403,0,0,0,0,0,0,1727,1216,1403,18709,1403,20092,1403,36466,1403,0,0,0,0,0.0,0
+Log IF5,inverse_before_repair,Shellcode,904,0,0,0,0,0,0,71,67,774,2482,796,7212,904,23496,904,0,0,0,0,0.0,0
+Log IF5,inverse_before_repair,Worms,108,0,0,0,0,0,0,0,0,68,122,72,701,108,2808,108,0,0,0,0,0.0,0

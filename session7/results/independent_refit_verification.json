@@ -1,0 +1,26 @@
+{
+  "slug": "log_IF",
+  "seed": 42,
+  "rf_fit_seconds": 24.771846041083336,
+  "generator_retrained": false,
+  "preprocessor_refit": false,
+  "all_predictions_equal": true,
+  "checks": [
+    {
+      "split": "validation",
+      "rows": 35167,
+      "changed_predictions": 0,
+      "exact_match": true,
+      "Macro F1": 0.5599725281407751,
+      "Accuracy": 0.8251770125401655
+    },
+    {
+      "split": "test_no_overlap",
+      "rows": 73791,
+      "changed_predictions": 0,
+      "exact_match": true,
+      "Macro F1": 0.4983521802420626,
+      "Accuracy": 0.7874537545229093
+    }
+  ]
+}

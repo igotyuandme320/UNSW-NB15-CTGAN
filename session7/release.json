@@ -1,0 +1,17 @@
+{
+  "tag": "session7-v1",
+  "assets": [
+    {
+      "name": "Session7_Report_Writer_Handoff.zip",
+      "bytes": 14148554,
+      "sha256": "b55603c64c671fe193e7bb20b1c100213ed7e8a4a69dfc8b7ebf3d633b59f999"
+    },
+    {
+      "name": "Session7_Report_Writer_Handoff.pdf",
+      "bytes": 287107,
+      "sha256": "c204eedefda4f600c4b92377748783b8048896a73878c40c5f259f1c95705d55"
+    }
+  ],
+  "manifest_entries": 218,
+  "only_synthetic_feature_rows_and_label_predictions": true
+}

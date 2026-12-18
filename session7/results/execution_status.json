@@ -1,0 +1,15 @@
+{
+  "methods": 8,
+  "rf_seeds": [
+    42,
+    43,
+    44
+  ],
+  "planned_runs_per_split": 24,
+  "recorded_run_rows": 48,
+  "new_gan_epochs": 50,
+  "generator_seeds_per_representation": 1,
+  "all_planned_arms_reported": true,
+  "official_test_used_for_selection": false,
+  "manifest_entries": 238
+}

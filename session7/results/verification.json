@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "log_gan_epochs": 50,
+  "unchanged_raw_gan": true,
+  "factorial_arms": 4,
+  "pool_rows_per_representation": 19960,
+  "synthetic_rows_per_arm": 3992,
+  "methods": 8,
+  "rf_seeds": [
+    42,
+    43,
+    44
+  ],
+  "verified_model_predictions_and_metrics": 48,
+  "official_test_overlap": 0,
+  "canonical_artifact_hashes": 238,
+  "user_existing_edits_preserved": true,
+  "gan_seeds_per_representation": 1
+}

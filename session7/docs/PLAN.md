@@ -20,15 +20,17 @@ Alternatives considered: increasing epochs alone adds cost without addressing re
 
 ## Implementation plan
 
-- [ ] Test log transform inversion, label preservation and deterministic top-quota/random selection.
-- [ ] Audit original input/model hashes and preserve pre-existing user edits.
-- [ ] Fit the full 50-epoch log model; save model, epochs, environment, losses and logs.
-- [ ] Create raw/log shared 5x pools; score only against real training rows; materialize four exact-quota ablations.
-- [ ] Fit/save all RF models and freeze file/model hashes before held-out reads.
-- [ ] Recompute all held-out metrics; verify seed-42 controls and absence of real-feature overlap.
-- [ ] Create tables, figures, a report-writer PDF of at least five pages, English method text and a 15-minute presentation outline.
-- [ ] Package synthetic rows/predictions/summaries/scripts with hashes; exclude real rows, full augmented tables, models and environments from Git/public assets.
-- [ ] Verify the package, preserve old v2 and user edits, and push a Session 7 branch and a downloadable handoff if access permits.
+- [x] Test log transform inversion, label preservation and deterministic top-quota/random selection.
+- [x] Audit original input/model hashes and preserve pre-existing user edits.
+- [x] Fit the full 50-epoch log model; save model, epochs, environment, losses and logs.
+- [x] Create raw/log shared 5x pools; score only against real training rows; materialize four exact-quota ablations.
+- [x] Fit/save all RF models and freeze file/model hashes before held-out reads.
+- [x] Recompute all held-out metrics; verify seed-42 controls and absence of real-feature overlap.
+- [x] Create tables, figures, a report-writer PDF of at least five pages, English method text and a 15-minute presentation outline.
+- [x] Package synthetic rows/predictions/summaries/scripts with hashes; exclude real rows, full augmented tables, models and environments from Git/public assets.
+- [x] Verify the package and preserve old v2 and user edits. Public delivery is recorded by the `exp/session7-improvements` branch and `session7-v1` Release rather than a local publication checkbox.
+
+Execution checkmarks were added after completion. The pre-evaluation plan remains in commit `bf9c4b2`; no experimental parameter in `config/protocol.json` changed during evaluation.
 
 ## Limits and reporting rule
 

@@ -1,0 +1,12 @@
+{
+  "protocol_sha256": "5ee1c399eb69a66c7cc55e174bb873e034efcc8eb5a0f3faa5647bf8fcff5c50",
+  "plan_sha256": "48c8fe0ab858fd73cbb65b1f1c708f1ca71833bc5e1ae3a9d21d8d24213679a3",
+  "baseline_model_sha256": "69e25e838123a5ab25b1b21b5713f7694171c4e2db822b5d3bcf81364ec4d57f",
+  "train_sha256": "3f87998c35ffdac7b2e525cb0db1517d1052f018544b2637fbcb7cc8b6892265",
+  "validation_sha256": "0fa6ca2cbc333b2c1bdb2d684d64801c82c05a9513f978b418469d06230ce7d1",
+  "preprocessor_sha256": "d94e45df7c9a0316035c84453ef5ce8a4b4743f10e5fce1511008dee789f0681",
+  "preexisting_changes": " M output/figures/confusion_matrix_v2.svg\n D output/pdf/Member_B_to_Member_C_CTGAN_v2.pdf\n M src/make_member_c_pdf.py\n?? \"output/pdf/\\345\\256\\236\\351\\252\\214\\347\\273\\223\\346\\236\\234.pdf\"\n",
+  "selection_reads_validation": false,
+  "selection_reads_official_test": false,
+  "previous_validation_already_seen": true
+}

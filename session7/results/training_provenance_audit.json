@@ -1,0 +1,8 @@
+{
+  "a_scaler_training_rows": 140174,
+  "mean_matches_training_only": true,
+  "categorical_vocabularies_equal_training_only": true,
+  "preprocessor_sha256": "d94e45df7c9a0316035c84453ef5ce8a4b4743f10e5fce1511008dee789f0681",
+  "raw_ctgan_sha256": "69e25e838123a5ab25b1b21b5713f7694171c4e2db822b5d3bcf81364ec4d57f",
+  "raw_model_environment_input_sha256": "3f87998c35ffdac7b2e525cb0db1517d1052f018544b2637fbcb7cc8b6892265"
+}

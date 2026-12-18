@@ -1,0 +1,22 @@
+[
+  {
+    "method": "Original",
+    "predictions_exactly_equal": true,
+    "rows": 35167
+  },
+  {
+    "method": "Class Weight",
+    "predictions_exactly_equal": true,
+    "rows": 35167
+  },
+  {
+    "method": "SMOTENC",
+    "predictions_exactly_equal": true,
+    "rows": 35167
+  },
+  {
+    "method": "CTGAN v2",
+    "predictions_exactly_equal": true,
+    "rows": 35167
+  }
+]

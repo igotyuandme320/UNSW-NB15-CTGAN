@@ -1,0 +1,7 @@
+{
+  "protocol_commit": "bf9c4b2b1476c5195a02e234983092b6c4209885",
+  "protocol_sha256": "5ee1c399eb69a66c7cc55e174bb873e034efcc8eb5a0f3faa5647bf8fcff5c50",
+  "new_log_training_protocol_sha256": "5ee1c399eb69a66c7cc55e174bb873e034efcc8eb5a0f3faa5647bf8fcff5c50",
+  "test_cache_absent_before_final_evaluation": true,
+  "no_heldout_scores_used_for_method_selection": true
+}
